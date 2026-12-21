@@ -8,6 +8,7 @@ import {
   Plane,
   WalletCards,
 } from 'lucide-react';
+import { PlaceList } from './components/PlaceList';
 import { TripSelector } from './components/TripSelector';
 import { useTripData } from './data/TripDataProvider';
 import type {
@@ -15,6 +16,7 @@ import type {
   CardsSection,
   ExpenseSection,
   GroupedDirectorySection,
+  Place,
   ShoppingBenefit,
   ShoppingSection,
   TripData,
@@ -369,7 +371,13 @@ function ExpenseView({ section }: { section: ExpenseSection }) {
   );
 }
 
-function SectionView({ section }: { section: TripSection }) {
+function SectionView({
+  section,
+  places,
+}: {
+  section: TripSection;
+  places?: Place[];
+}) {
   switch (section.type) {
     case 'cards':
       return (
@@ -389,6 +397,17 @@ function SectionView({ section }: { section: TripSection }) {
       return <ShoppingView section={section} />;
     case 'expense-table':
       return <ExpenseView section={section} />;
+    case 'map':
+      return (
+        <>
+          <SectionHeading
+            eyebrow={section.eyebrow}
+            title={section.title}
+            note={section.description}
+          />
+          <PlaceList placeIds={section.placeIds} places={places} />
+        </>
+      );
     default:
       return (
         <>
@@ -621,7 +640,7 @@ function TripView({ trip }: { trip: TripData }) {
           {activeSectionId === ITINERARY_ID ? (
             <ItineraryView trip={trip} />
           ) : activeSection ? (
-            <SectionView section={activeSection} />
+            <SectionView section={activeSection} places={trip.places} />
           ) : null}
         </section>
         <footer>

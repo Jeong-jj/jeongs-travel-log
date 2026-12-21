@@ -124,6 +124,7 @@ export interface Place {
     lng: number;
   };
   visited?: boolean;
+  description?: string;
   note?: string;
 }
 
@@ -242,10 +243,15 @@ export interface ExpenseSection extends SectionBase {
   items: ExpenseItem[];
 }
 
+export interface MapSection extends SectionBase {
+  type: 'map';
+  placeIds: string[];
+}
+
 export interface GenericSection extends SectionBase {
   type: Exclude<
     SectionType,
-    'cards' | 'grouped-directory' | 'shopping' | 'expense-table'
+    'cards' | 'grouped-directory' | 'shopping' | 'expense-table' | 'map'
   >;
   data: Record<string, unknown>;
 }
@@ -255,6 +261,7 @@ export type TripSection =
   | GroupedDirectorySection
   | ShoppingSection
   | ExpenseSection
+  | MapSection
   | GenericSection;
 
 export interface TripData {

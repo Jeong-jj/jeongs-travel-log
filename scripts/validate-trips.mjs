@@ -123,6 +123,13 @@ for (const entry of tripIndex.trips) {
         `${location}.placeId references missing place "${value.placeId}"`,
       );
     }
+    for (const placeId of value.placeIds ?? []) {
+      if (!placeIds.has(placeId)) {
+        failures.push(
+          `${location}.placeIds references missing place "${placeId}"`,
+        );
+      }
+    }
     for (const sourceId of value.sourceIds ?? []) {
       if (!sourceIds.has(sourceId)) {
         failures.push(

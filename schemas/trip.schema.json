@@ -242,6 +242,7 @@
           }
         },
         "visited": { "type": "boolean" },
+        "description": { "type": "string" },
         "note": { "type": "string" }
       }
     },
@@ -492,6 +493,25 @@
         }
       }
     },
+    "mapSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "navLabel", "title", "placeIds"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "const": "map" },
+        "navLabel": { "type": "string" },
+        "eyebrow": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "visible": { "type": "boolean" },
+        "placeIds": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/id" },
+          "uniqueItems": true
+        }
+      }
+    },
     "genericSection": {
       "type": "object",
       "additionalProperties": false,
@@ -499,7 +519,7 @@
       "properties": {
         "id": { "$ref": "#/$defs/id" },
         "type": {
-          "enum": ["gallery", "map", "journal"]
+          "enum": ["gallery", "journal"]
         },
         "navLabel": { "type": "string" },
         "eyebrow": { "type": "string" },
@@ -515,6 +535,7 @@
         { "$ref": "#/$defs/directorySection" },
         { "$ref": "#/$defs/shoppingSection" },
         { "$ref": "#/$defs/expenseSection" },
+        { "$ref": "#/$defs/mapSection" },
         { "$ref": "#/$defs/genericSection" }
       ]
     }
