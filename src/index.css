@@ -472,6 +472,33 @@ button {
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
+.event-record {
+  margin-top: 12px;
+  padding: 10px 13px;
+  border-left: 3px solid var(--gold);
+  background: rgba(232, 184, 93, 0.07);
+}
+.event-record-skipped,
+.event-record-cancelled {
+  border-left-color: var(--muted);
+  background: rgba(255, 255, 255, 0.04);
+}
+.event-record-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  color: var(--gold);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.event-record-skipped .event-record-head,
+.event-record-cancelled .event-record-head {
+  color: var(--muted);
+}
+.timeline-item .event-record p {
+  margin-top: 4px;
+  color: var(--ink);
+}
 .timeline-link {
   display: inline-flex;
   align-items: center;

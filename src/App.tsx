@@ -9,6 +9,7 @@ import {
   WalletCards,
 } from 'lucide-react';
 import { ChecklistView } from './components/ChecklistView';
+import { EventRecordView } from './components/EventRecordView';
 import { PlaceList } from './components/PlaceList';
 import { SectionHeading } from './components/SectionHeading';
 import { TripSelector } from './components/TripSelector';
@@ -572,11 +573,11 @@ function ItineraryView({ trip }: { trip: TripData }) {
       <div className="timeline">
         {day.events.map((event) => (
           <article className="timeline-item" key={event.id}>
-            <time>{event.record?.actualTimeLabel ?? event.timeLabel}</time>
+            <time>{event.timeLabel}</time>
             <div className="dot" />
             <div>
               <h3>{event.title}</h3>
-              <p>{event.record?.note ?? event.description}</p>
+              <p>{event.description}</p>
               {event.links?.map((link) => (
                 <a
                   className="timeline-link"
@@ -588,6 +589,7 @@ function ItineraryView({ trip }: { trip: TripData }) {
                   {link.label} <ExternalLink size={14} />
                 </a>
               ))}
+              {event.record && <EventRecordView record={event.record} />}
             </div>
           </article>
         ))}
