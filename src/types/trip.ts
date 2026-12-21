@@ -49,6 +49,8 @@ export interface TripMeta {
   title: string;
   subtitle: string;
   destination: string;
+  /** ISO 3166-1 alpha-2 */
+  country: string;
   startDate: string;
   endDate: string;
   timezone: string;
@@ -58,12 +60,15 @@ export interface TripMeta {
   tags: string[];
 }
 
+export type SealStyle = 'hanko' | 'postmark' | 'passport';
+
 export interface TripHero {
   eyebrow: string;
   headline: string[];
   seal?: {
     primary: string;
     secondary?: string;
+    style?: SealStyle;
   };
   facts: Array<{
     id: string;

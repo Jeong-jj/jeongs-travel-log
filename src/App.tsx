@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { PlaceList } from './components/PlaceList';
 import { TripSelector } from './components/TripSelector';
+import { defaultSealStyle } from './config/destinations';
 import { useTripData } from './data/TripDataProvider';
 import type {
   CardItem,
@@ -455,7 +456,9 @@ function TripHero({ trip }: { trip: TripData }) {
           </p>
         </div>
         {hero.seal && (
-          <div className="stamp">
+          <div
+            className={`stamp stamp-${hero.seal.style ?? defaultSealStyle(meta.country)}`}
+          >
             {hero.seal.primary}
             {hero.seal.secondary && (
               <>
