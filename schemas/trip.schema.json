@@ -200,14 +200,6 @@
           "type": "array",
           "items": { "$ref": "#/$defs/id" }
         },
-        "plan": {
-          "type": "object",
-          "additionalProperties": false,
-          "properties": {
-            "timeLabel": { "type": "string" },
-            "description": { "type": "string" }
-          }
-        },
         "record": { "$ref": "#/$defs/eventRecord" }
       }
     },
@@ -507,7 +499,7 @@
       "properties": {
         "id": { "$ref": "#/$defs/id" },
         "type": {
-          "enum": ["gallery", "map", "checklist", "journal", "table", "links"]
+          "enum": ["gallery", "map", "journal"]
         },
         "navLabel": { "type": "string" },
         "eyebrow": { "type": "string" },

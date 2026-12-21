@@ -12,10 +12,7 @@ export type SectionType =
   | 'expense-table'
   | 'gallery'
   | 'map'
-  | 'checklist'
-  | 'journal'
-  | 'table'
-  | 'links';
+  | 'journal';
 
 export interface ExternalLink {
   id?: string;
@@ -87,11 +84,6 @@ export interface TripHero {
   };
 }
 
-export interface EventPlan {
-  timeLabel?: string;
-  description?: string;
-}
-
 export interface EventRecord {
   status: VisitStatus;
   actualTimeLabel?: string;
@@ -109,7 +101,6 @@ export interface ItineraryEvent {
   placeId?: string;
   links?: ExternalLink[];
   sourceIds?: string[];
-  plan?: EventPlan;
   record?: EventRecord;
 }
 
