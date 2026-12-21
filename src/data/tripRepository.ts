@@ -1,7 +1,8 @@
-import type { TripData, TripIndex } from '../types/trip';
+import type { Checklist, TripData, TripIndex } from '../types/trip';
 
 export interface TripRepository {
   getIndex(signal?: AbortSignal): Promise<TripIndex>;
+  getChecklist(signal?: AbortSignal): Promise<Checklist>;
   getTrip(dataPath: string, signal?: AbortSignal): Promise<TripData>;
 }
 
@@ -36,6 +37,19 @@ const assertTripData = (value: unknown): TripData => {
   return data as unknown as TripData;
 };
 
+const assertChecklist = (value: unknown): Checklist => {
+  const data = assertObject(value, '체크리스트');
+  if (
+    data.schemaVersion !== 1 ||
+    !Array.isArray(data.groups) ||
+    !Array.isArray(data.notices) ||
+    !Array.isArray(data.sources)
+  ) {
+    throw new Error('지원하지 않는 체크리스트 버전입니다.');
+  }
+  return data as unknown as Checklist;
+};
+
 export class StaticTripRepository implements TripRepository {
   readonly #dataRoot: string;
 
@@ -58,6 +72,10 @@ export class StaticTripRepository implements TripRepository {
 
   async getIndex(signal?: AbortSignal): Promise<TripIndex> {
     return assertTripIndex(await this.#fetchJson('trips.json', signal));
+  }
+
+  async getChecklist(signal?: AbortSignal): Promise<Checklist> {
+    return assertChecklist(await this.#fetchJson('checklist.json', signal));
   }
 
   async getTrip(dataPath: string, signal?: AbortSignal): Promise<TripData> {

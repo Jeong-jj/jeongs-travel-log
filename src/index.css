@@ -637,6 +637,114 @@ button {
   font-weight: 850;
   letter-spacing: 0.05em;
 }
+.checklist-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.checklist-toolbar p,
+.checklist-footnote {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.checklist-toolbar > div {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+}
+.checklist-toolbar button {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.checklist-toolbar button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.checklist-groups {
+  display: grid;
+  gap: 30px;
+}
+.checklist-groups .food-region-head {
+  justify-content: space-between;
+}
+.checklist-groups .food-region-head span {
+  font-size: 12px;
+  letter-spacing: 0;
+}
+.checklist-list + .checklist-list {
+  margin-top: 20px;
+}
+.checklist-list h4 {
+  margin: 0 0 8px;
+  color: var(--gold);
+  font-size: 13px;
+}
+.checklist-items {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.checklist-items label {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  font-size: 13px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.checklist-items label:focus-within {
+  border-color: var(--accent);
+}
+.checklist-items input {
+  flex: 0 0 auto;
+  width: 19px;
+  height: 19px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.checklist-items span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.checklist-items input:checked + span {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+.checklist-notice {
+  display: grid;
+  gap: 12px;
+  margin: 12px 0 4px;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.checklist-notice strong,
+.checklist-notice span {
+  display: block;
+}
+.checklist-notice span {
+  color: var(--muted);
+}
+.checklist-footnote {
+  margin-top: 12px;
+}
 .responsive-table {
   border-top: 1px solid var(--line);
 }
@@ -979,6 +1087,9 @@ footer {
   }
   .mobile-break {
     display: block;
+  }
+  .checklist-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .meta-list {
     display: grid;

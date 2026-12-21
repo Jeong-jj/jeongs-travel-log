@@ -8,7 +8,9 @@ import {
   Plane,
   WalletCards,
 } from 'lucide-react';
+import { ChecklistView } from './components/ChecklistView';
 import { PlaceList } from './components/PlaceList';
+import { SectionHeading } from './components/SectionHeading';
 import { TripSelector } from './components/TripSelector';
 import { defaultSealStyle } from './config/destinations';
 import { useTripData } from './data/TripDataProvider';
@@ -27,6 +29,7 @@ import { formatMoney } from './utils/money';
 
 const APP_VERSION = '2.0.0';
 const ITINERARY_ID = 'itinerary';
+const CHECKLIST_ID = 'checklist';
 type BenefitView = 'store' | 'payment';
 type ShoppingView = 'list' | 'benefits';
 
@@ -60,28 +63,6 @@ function Cards({ items }: { items: CardItem[] }) {
           )}
         </article>
       ))}
-    </div>
-  );
-}
-
-function SectionHeading({
-  eyebrow,
-  title,
-  note,
-  className = '',
-}: {
-  eyebrow?: string;
-  title: string;
-  note?: string;
-  className?: string;
-}) {
-  return (
-    <div className={`section-head ${className}`.trim()}>
-      <div>
-        {eyebrow && <span>{eyebrow}</span>}
-        <h2>{title}</h2>
-      </div>
-      {note && <em>{note}</em>}
     </div>
   );
 }
@@ -637,6 +618,12 @@ function TripView({ trip }: { trip: TripData }) {
           >
             일정
           </button>
+          <button
+            className={activeSectionId === CHECKLIST_ID ? 'active' : ''}
+            onClick={() => setActiveSectionId(CHECKLIST_ID)}
+          >
+            체크리스트
+          </button>
           {visibleSections.map((section) => (
             <button
               key={section.id}
@@ -650,6 +637,8 @@ function TripView({ trip }: { trip: TripData }) {
         <section className="content">
           {activeSectionId === ITINERARY_ID ? (
             <ItineraryView trip={trip} />
+          ) : activeSectionId === CHECKLIST_ID ? (
+            <ChecklistView />
           ) : activeSection ? (
             <SectionView section={activeSection} places={trip.places} />
           ) : null}
