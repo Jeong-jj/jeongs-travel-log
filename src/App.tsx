@@ -22,6 +22,7 @@ import type {
   TripData,
   TripSection,
 } from './types/trip';
+import { formatMoney } from './utils/money';
 
 const APP_VERSION = '2.0.0';
 const ITINERARY_ID = 'itinerary';
@@ -423,8 +424,12 @@ function TripHero({ trip }: { trip: TripData }) {
   const { hero, meta } = trip;
   const accommodation = hero.accommodation;
   const perPerson = accommodation?.amount
-    ? Math.round(accommodation.amount.amount / meta.travelers).toLocaleString(
-        'ja-JP',
+    ? formatMoney(
+        {
+          amount: accommodation.amount.amount / meta.travelers,
+          currency: accommodation.amount.currency,
+        },
+        meta.locale,
       )
     : null;
 
@@ -509,13 +514,16 @@ function TripHero({ trip }: { trip: TripData }) {
             {accommodation.amount && (
               <div>
                 <dt>숙박비</dt>
-                <dd>{accommodation.amount.display}</dd>
+                <dd>
+                  {accommodation.amount.display ??
+                    formatMoney(accommodation.amount, meta.locale)}
+                </dd>
               </div>
             )}
             {perPerson && (
               <div>
                 <dt>1인 부담</dt>
-                <dd>¥{perPerson}</dd>
+                <dd>{perPerson}</dd>
               </div>
             )}
           </dl>
