@@ -18,6 +18,10 @@
       "type": "array",
       "items": { "$ref": "#/$defs/section" }
     },
+    "checklistItems": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/checklistItem" }
+    },
     "places": {
       "type": "array",
       "items": { "$ref": "#/$defs/place" }
@@ -51,6 +55,15 @@
         "kind": {
           "enum": ["official", "map", "article", "reservation", "reference"]
         }
+      }
+    },
+    "checklistItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "label": { "type": "string", "minLength": 1 }
       }
     },
     "money": {

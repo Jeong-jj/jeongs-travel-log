@@ -269,6 +269,42 @@ export type TripSection =
   | MapSection
   | GenericSection;
 
+export interface ChecklistItem {
+  id: string;
+  label: string;
+}
+
+export interface ChecklistGroup {
+  id: string;
+  label: string;
+  /** 목적지가 한국이면 숨긴다 */
+  overseasOnly?: boolean;
+  lists: Array<{
+    id: string;
+    label?: string;
+    items: ChecklistItem[];
+  }>;
+}
+
+export interface ChecklistNotice {
+  id: string;
+  title: string;
+  sourceIds?: string[];
+  items: Array<{
+    id: string;
+    label: string;
+    description?: string;
+  }>;
+}
+
+export interface Checklist {
+  schemaVersion: 1;
+  groups: ChecklistGroup[];
+  notices: ChecklistNotice[];
+  noticeFooter?: string;
+  sources: Source[];
+}
+
 export interface TripData {
   schemaVersion: 1;
   id: string;
@@ -276,6 +312,8 @@ export interface TripData {
   hero: TripHero;
   itinerary: ItineraryDay[];
   sections: TripSection[];
+  /** 공통 체크리스트에 더하는 이 여행만의 항목 */
+  checklistItems?: ChecklistItem[];
   places?: Place[];
   sources?: Source[];
 }

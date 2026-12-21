@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "id": "overseas",
+      "label": "해외",
+      "overseasOnly": true,
+      "lists": [
+        {
+          "id": "overseas-prep",
+          "items": [
+            {
+              "id": "passport",
+              "label": "여권"
+            },
+            {
+              "id": "flight",
+              "label": "항공편"
+            },
+            {
+              "id": "accommodation",
+              "label": "숙소"
+            },
+            {
+              "id": "transit-card",
+              "label": "교통카드"
+            },
+            {
+              "id": "plug-adapter",
+              "label": "콘센트 어댑터"
+            },
+            {
+              "id": "currency-exchange",
+              "label": "환전"
+            },
+            {
+              "id": "travel-insurance",
+              "label": "여행자보험"
+            },
+            {
+              "id": "sim-card",
+              "label": "유심칩 예약"
+            },
+            {
+              "id": "airport-transfer",
+              "label": "공항버스 or 주차장 예약"
+            },
+            {
+              "id": "international-license",
+              "label": "국제 면허증"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "required",
+      "label": "필수",
+      "lists": [
+        {
+          "id": "pack-ahead",
+          "label": "미리 챙길 것",
+          "items": [
+            {
+              "id": "power-strip",
+              "label": "멀티탭"
+            },
+            {
+              "id": "clothes",
+              "label": "옷"
+            },
+            {
+              "id": "umbrella",
+              "label": "우산"
+            },
+            {
+              "id": "bag",
+              "label": "가방"
+            },
+            {
+              "id": "tissues",
+              "label": "물티슈 & 티슈"
+            },
+            {
+              "id": "underwear",
+              "label": "속옷"
+            },
+            {
+              "id": "medicine",
+              "label": "상비약"
+            },
+            {
+              "id": "plastic-bags",
+              "label": "여분 비닐"
+            },
+            {
+              "id": "toiletries",
+              "label": "세면도구"
+            },
+            {
+              "id": "power-bank",
+              "label": "보조배터리"
+            },
+            {
+              "id": "charger",
+              "label": "충전기"
+            }
+          ]
+        },
+        {
+          "id": "pack-morning",
+          "label": "아침에 챙길 것",
+          "items": [
+            {
+              "id": "earphones",
+              "label": "이어폰"
+            },
+            {
+              "id": "hair-products",
+              "label": "헤어 제품 (스프레이, 왁스 등)"
+            },
+            {
+              "id": "handkerchief",
+              "label": "손수건"
+            },
+            {
+              "id": "watch",
+              "label": "시계"
+            },
+            {
+              "id": "pajamas",
+              "label": "잠옷"
+            },
+            {
+              "id": "razor",
+              "label": "면도기"
+            },
+            {
+              "id": "wallet",
+              "label": "지갑"
+            },
+            {
+              "id": "supplements",
+              "label": "영양제"
+            },
+            {
+              "id": "perfume",
+              "label": "향수"
+            },
+            {
+              "id": "sunscreen",
+              "label": "선크림"
+            },
+            {
+              "id": "cosmetics",
+              "label": "화장품"
+            },
+            {
+              "id": "deodorant",
+              "label": "데오드란트"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "optional",
+      "label": "선택",
+      "lists": [
+        {
+          "id": "optional-items",
+          "items": [
+            {
+              "id": "mosquito-repellent",
+              "label": "모기약"
+            },
+            {
+              "id": "masks",
+              "label": "마스크"
+            },
+            {
+              "id": "camera",
+              "label": "카메라"
+            },
+            {
+              "id": "game-console",
+              "label": "게임기"
+            },
+            {
+              "id": "artificial-tears",
+              "label": "인공눈물"
+            },
+            {
+              "id": "ipad",
+              "label": "아이패드"
+            },
+            {
+              "id": "shoes",
+              "label": "신발"
+            },
+            {
+              "id": "towel",
+              "label": "수건"
+            },
+            {
+              "id": "workout-clothes",
+              "label": "운동복"
+            },
+            {
+              "id": "handheld-fan",
+              "label": "손선풍기"
+            },
+            {
+              "id": "neck-pillow",
+              "label": "목베개"
+            },
+            {
+              "id": "mouthwash",
+              "label": "가그린"
+            },
+            {
+              "id": "lip-balm",
+              "label": "립밤"
+            },
+            {
+              "id": "hot-pack",
+              "label": "핫팩"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "id": "no-checked-baggage",
+      "title": "위탁 불가 · 기내로만",
+      "sourceIds": [
+        "icn-restricted-items",
+        "icn-restricted-faq",
+        "molit-power-bank"
+      ],
+      "items": [
+        {
+          "id": "notice-power-bank",
+          "label": "보조배터리",
+          "description": "1인당 최대 2개, 개당 160Wh 이하. 100Wh 초과~160Wh 이하는 항공사 승인 필요, 160Wh 초과는 반입 불가."
+        },
+        {
+          "id": "notice-power-bank-use",
+          "label": "기내에서 보조배터리 사용 금지",
+          "description": "보조배터리 자체 충전과 보조배터리로 다른 기기를 충전하는 것 모두 금지."
+        },
+        {
+          "id": "notice-e-cigarette",
+          "label": "전자담배",
+          "description": "기내 휴대만 가능."
+        },
+        {
+          "id": "notice-flammable",
+          "label": "인화성 가스·액체",
+          "description": "위탁 불가. 스프레이는 제품의 인화성 표시를 확인."
+        }
+      ]
+    },
+    {
+      "id": "electronics",
+      "title": "전자기기",
+      "sourceIds": ["icn-restricted-faq"],
+      "items": [
+        {
+          "id": "notice-electronics",
+          "label": "노트북·태블릿 등",
+          "description": "기내와 위탁 모두 가능. 파손·분실이 걱정되면 기내 휴대 권장."
+        },
+        {
+          "id": "notice-spare-battery",
+          "label": "카메라 등 여분 배터리",
+          "description": "위탁하지 말고 휴대. 허용 개수와 보관 방법은 이용 항공사에서 확인."
+        }
+      ]
+    },
+    {
+      "id": "liquids",
+      "title": "기내 부분 반입 · 국제선 액체류",
+      "sourceIds": ["icn-restricted-items"],
+      "items": [
+        {
+          "id": "notice-liquid-container",
+          "label": "용기당 100ml 이하",
+          "description": "남은 양이 아니라 용기 용량 기준. 액체·젤·스프레이류에 적용."
+        },
+        {
+          "id": "notice-liquid-bag",
+          "label": "1인당 1L 투명 지퍼백 1개",
+          "description": "약 20.5×20.5cm 또는 15×25cm. 100ml 넘는 용기는 위탁수하물로."
+        },
+        {
+          "id": "notice-duty-free",
+          "label": "면세점 액체류",
+          "description": "액체물 면세품 전용봉투에 넣고 최종 목적지까지 개봉하지 않으면 용량과 관계없이 가능."
+        },
+        {
+          "id": "notice-liquid-exception",
+          "label": "의약품·유아식",
+          "description": "예외 적용 여부와 필요한 서류는 출발 전 공항·항공사에서 확인."
+        },
+        {
+          "id": "notice-domestic",
+          "label": "국내선",
+          "description": "액체류 용량 제한 없음."
+        }
+      ]
+    },
+    {
+      "id": "aerosol",
+      "title": "위탁 부분 반입 · 스프레이류",
+      "sourceIds": ["icn-restricted-items"],
+      "items": [
+        {
+          "id": "notice-aerosol",
+          "label": "비인화성 스프레이",
+          "description": "1개당 500ml(500g) 이하, 1인당 총 2L(2kg) 이하."
+        }
+      ]
+    }
+  ],
+  "noticeFooter": "한국 출발 기준. 항공사와 귀국편 출발 공항의 규정은 다를 수 있으니 출발 전에 다시 확인.",
+  "sources": [
+    {
+      "id": "icn-restricted-items",
+      "title": "인천국제공항 제한물품",
+      "url": "https://www.airport.kr/ap_ko/905/subview.do",
+      "publisher": "인천국제공항공사",
+      "accessedAt": "2026-12-21",
+      "sourceType": "official"
+    },
+    {
+      "id": "icn-restricted-faq",
+      "title": "인천국제공항 제한물품 FAQ",
+      "url": "https://www.airport.kr/ap_ko/907/subview.do",
+      "publisher": "인천국제공항공사",
+      "accessedAt": "2026-12-21",
+      "sourceType": "official"
+    },
+    {
+      "id": "molit-power-bank",
+      "title": "보조배터리 1인당 2개 제한 안내",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298",
+      "publisher": "국토교통부 · 정책브리핑",
+      "accessedAt": "2026-12-21",
+      "sourceType": "official"
+    }
+  ]
+}
