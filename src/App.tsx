@@ -12,6 +12,7 @@ import { ChecklistView } from './components/ChecklistView';
 import { EventRecordView } from './components/EventRecordView';
 import { PlaceList } from './components/PlaceList';
 import { SectionHeading } from './components/SectionHeading';
+import { ThemePicker } from './components/ThemePicker';
 import { TripSelector } from './components/TripSelector';
 import { defaultSealStyle } from './config/destinations';
 import { useTripData } from './data/TripDataProvider';
@@ -418,7 +419,10 @@ function TripHero({ trip }: { trip: TripData }) {
 
   return (
     <header className="hero">
-      <TripSelector />
+      <div className="hero-top">
+        <TripSelector />
+        <ThemePicker />
+      </div>
       <div className="eyebrow">
         {hero.eyebrow} · <strong>{APP_VERSION}</strong>
       </div>

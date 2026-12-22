@@ -29,6 +29,88 @@
   --ambient-a: #dc5f30;
   --ambient-b: #ae802d;
 }
+[data-theme='ocean'] {
+  --bg-rgb: 10 17 23;
+  --ink-rgb: 234 242 244;
+  --accent-rgb: 60 196 220;
+  --gold-rgb: 226 200 143;
+  --cool-rgb: 169 184 255;
+  --ink-soft: #c0ccd2;
+  --muted: #9caab2;
+  --dim: #73818a;
+  --faint: #65717a;
+  --panel: #121a21;
+  --panel-deep: #0f161c;
+  --panel-raised: #16202a;
+  --on-accent: #04161b;
+  --on-gold: #191408;
+  --cool: #a9b8ff;
+  --ambient-a: #1f7fa0;
+  --ambient-b: #2b5c8c;
+}
+[data-theme='forest'] {
+  --bg-rgb: 12 17 13;
+  --ink-rgb: 238 242 230;
+  --accent-rgb: 143 208 111;
+  --gold-rgb: 220 196 122;
+  --cool-rgb: 156 202 182;
+  --ink-soft: #c4cbbb;
+  --muted: #a4ac9c;
+  --dim: #798170;
+  --faint: #6a7162;
+  --panel: #141a15;
+  --panel-deep: #111712;
+  --panel-raised: #182019;
+  --on-accent: #0b1607;
+  --on-gold: #171307;
+  --cool: #9ccab6;
+  --ambient-a: #3f7d3a;
+  --ambient-b: #8a7a2c;
+}
+[data-theme='blossom'] {
+  --bg-rgb: 20 14 18;
+  --ink-rgb: 248 238 242;
+  --accent-rgb: 255 141 176;
+  --gold-rgb: 240 196 142;
+  --cool-rgb: 196 181 255;
+  --ink-soft: #cfc0c6;
+  --muted: #b3a4ab;
+  --dim: #877981;
+  --faint: #786a72;
+  --panel: #1c1519;
+  --panel-deep: #181216;
+  --panel-raised: #21181e;
+  --on-accent: #1e0811;
+  --on-gold: #1a1108;
+  --cool: #c4b5ff;
+  --ambient-a: #c2457a;
+  --ambient-b: #9a6a3a;
+}
+[data-theme='paper'] {
+  color-scheme: light;
+  --bg-rgb: 244 239 229;
+  --ink-rgb: 34 30 25;
+  --tint: 60 45 25;
+  --accent-rgb: 185 71 28;
+  --gold-rgb: 138 97 20;
+  --cool-rgb: 47 111 124;
+  --ink-strong: #14110d;
+  --ink-soft: #4a443c;
+  --muted: #625b51;
+  --dim: #6f675b;
+  --faint: #7d7569;
+  --line: rgb(var(--tint) / 0.16);
+  --line-soft: rgb(var(--tint) / 0.1);
+  --panel: #fbf7ef;
+  --panel-deep: #efe8da;
+  --panel-raised: #fdfaf4;
+  --on-accent: #fff;
+  --on-gold: #fff;
+  --cool: #2f6f7c;
+  --on-ink: #f4efe5;
+  --ambient-a: #f2a273;
+  --ambient-b: #e3c27d;
+}
 * {
   box-sizing: border-box;
 }
@@ -56,12 +138,17 @@ a {
 button {
   color: inherit;
 }
+.hero-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
 .trip-selector {
   display: flex;
   align-items: center;
   gap: 9px;
-  max-width: 100%;
-  margin-bottom: 16px;
+  min-width: 0;
   color: var(--muted);
   font-size: 11px;
   font-weight: 800;
@@ -104,6 +191,77 @@ button {
 .trip-selector select:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+.theme-picker {
+  position: relative;
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+.theme-picker-trigger {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--panel);
+  color: var(--muted);
+  cursor: pointer;
+}
+.theme-picker-trigger[aria-expanded='true'],
+.theme-picker-trigger:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.theme-picker-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 30;
+  display: grid;
+  min-width: 148px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+  box-shadow: 0 18px 40px rgb(0 0 0 / 0.35);
+  animation: reveal 0.16s ease-out;
+}
+.theme-picker-panel button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 11px;
+  padding: 0 10px;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+}
+.theme-picker-panel button:hover,
+.theme-picker-panel button[aria-pressed='true'] {
+  background: rgb(var(--tint) / 0.06);
+}
+.theme-picker-panel button svg {
+  margin-left: auto;
+  color: var(--accent);
+}
+.theme-swatch {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border: 1px solid rgb(var(--tint) / 0.2);
+  border-radius: 50%;
+}
+.theme-swatch span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: currentColor;
 }
 .data-state {
   min-height: 100vh;
