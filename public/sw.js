@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jeongs-travel-log-v2.3.1';
+const CACHE_NAME = 'jeongs-travel-log-v2.3.2';
 const BASE_URL = new URL('./', self.location.href).pathname;
 const OFFLINE_PAGE = `${BASE_URL}index.html`;
 const APP_SHELL = [
