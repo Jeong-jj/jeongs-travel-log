@@ -41,6 +41,9 @@ jobs:
       - name: Lint
         run: pnpm lint:app
 
+      - name: Test scripts
+        run: pnpm test:scripts
+
       - name: Build static site
         run: pnpm build
 
