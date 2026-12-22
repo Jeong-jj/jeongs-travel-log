@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "yanji-2026",
+  "meta": {
+    "title": "연길(연변) 나홀로 3박4일",
+    "subtitle": "첫 중국 본토와 백두산 투어",
+    "destination": "연길",
+    "country": "CN",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-26",
+    "timezone": "Asia/Shanghai",
+    "locale": "ko-KR",
+    "travelers": 1,
+    "status": "planning",
+    "tags": ["연길", "연변", "백두산", "겨울", "온천"]
+  },
+  "hero": {
+    "eyebrow": "YANJI TRIP PLANNER",
+    "headline": ["연길", "3박 4일"],
+    "seal": {
+      "primary": "延吉",
+      "secondary": "YANJI"
+    },
+    "facts": []
+  },
+  "itinerary": [
+    {
+      "id": "day-1",
+      "date": "2026-12-23",
+      "dateLabel": "12/23 수",
+      "title": "DAY 1",
+      "events": []
+    },
+    {
+      "id": "day-2",
+      "date": "2026-12-24",
+      "dateLabel": "12/24 목",
+      "title": "DAY 2",
+      "events": []
+    },
+    {
+      "id": "day-3",
+      "date": "2026-12-25",
+      "dateLabel": "12/25 금",
+      "title": "DAY 3",
+      "events": []
+    },
+    {
+      "id": "day-4",
+      "date": "2026-12-26",
+      "dateLabel": "12/26 토",
+      "title": "DAY 4",
+      "events": []
+    }
+  ],
+  "sections": [
+    {
+      "id": "sights",
+      "type": "cards",
+      "navLabel": "관광",
+      "eyebrow": "PLACES",
+      "title": "관광 포인트",
+      "items": []
+    },
+    {
+      "id": "transport",
+      "type": "cards",
+      "navLabel": "교통",
+      "eyebrow": "TRANSIT",
+      "title": "교통 상세",
+      "items": []
+    },
+    {
+      "id": "food",
+      "type": "grouped-directory",
+      "navLabel": "먹거리",
+      "eyebrow": "FOOD",
+      "title": "지역별 먹거리 후보",
+      "regions": []
+    },
+    {
+      "id": "shopping",
+      "type": "shopping",
+      "navLabel": "쇼핑",
+      "eyebrow": "SHOPPING",
+      "title": "쇼핑 정보",
+      "shoppingList": []
+    },
+    {
+      "id": "budget",
+      "type": "expense-table",
+      "navLabel": "예산",
+      "eyebrow": "BUDGET",
+      "title": "확정·예상 비용",
+      "items": []
+    },
+    {
+      "id": "places",
+      "type": "map",
+      "navLabel": "장소",
+      "eyebrow": "PLACES",
+      "title": "저장한 장소",
+      "placeIds": []
+    }
+  ]
+}
