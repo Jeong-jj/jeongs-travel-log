@@ -482,8 +482,13 @@ function TripHero({ trip }: { trip: TripData }) {
             ))}
           </h1>
           <p>
-            {formatDateRange(meta.startDate, meta.endDate)} · {meta.travelers}명
-            · {meta.subtitle}
+            {[
+              formatDateRange(meta.startDate, meta.endDate),
+              `${meta.travelers}명`,
+              meta.subtitle,
+            ]
+              .filter(Boolean)
+              .join(' · ')}
           </p>
         </div>
         {hero.seal && (
