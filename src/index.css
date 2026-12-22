@@ -28,6 +28,9 @@
   --on-ink: #111;
   --ambient-a: #dc5f30;
   --ambient-b: #ae802d;
+  --font-sans:
+    'Pretendard Variable', Pretendard, system-ui, -apple-system,
+    'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
 }
 [data-theme='ocean'] {
   --bg-rgb: 10 17 23;
@@ -109,13 +112,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family:
-    Inter,
-    Pretendard,
-    'Noto Sans KR',
-    system-ui,
-    -apple-system,
-    sans-serif;
+  font-family: var(--font-sans);
   overflow-x: hidden;
 }
 button,
@@ -326,10 +323,11 @@ button {
 }
 .hero h1 {
   margin: 0;
-  font-family: Georgia, 'Noto Serif KR', serif;
+  font-family: var(--font-sans);
   font-size: clamp(42px, 7vw, 74px);
-  line-height: 0.98;
-  letter-spacing: -0.055em;
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.045em;
 }
 .hero-row p {
   margin: 14px 0 0;
@@ -347,7 +345,7 @@ button {
   place-content: center;
   text-align: center;
   color: var(--accent);
-  font-family: Georgia, serif;
+  font-family: var(--font-sans);
   font-size: 28px;
   line-height: 0.75;
   transform: rotate(-7deg);
@@ -367,9 +365,7 @@ button {
   transform: rotate(5deg);
 }
 .stamp span {
-  font:
-    700 8px/1 Inter,
-    sans-serif;
+  font: 700 8px/1 var(--font-sans);
   letter-spacing: 0.22em;
   margin-top: 12px;
 }
@@ -430,10 +426,7 @@ button {
 }
 .hotel-panel h2 {
   margin: 4px 0 8px;
-  font:
-    700 24px/1.15 Georgia,
-    'Noto Serif KR',
-    serif;
+  font: 700 24px/1.15 var(--font-sans);
 }
 .hotel-panel p {
   margin: 0;
@@ -608,10 +601,7 @@ button {
 }
 .section-head h2 {
   margin: 5px 0 0;
-  font:
-    700 clamp(25px, 4vw, 38px)/1.1 Georgia,
-    'Noto Serif KR',
-    serif;
+  font: 700 clamp(25px, 4vw, 38px)/1.1 var(--font-sans);
   letter-spacing: -0.035em;
 }
 .section-head em {
@@ -772,10 +762,7 @@ button {
 }
 .food-region-head h3 {
   margin: 0;
-  font:
-    700 22px/1.2 Georgia,
-    'Noto Serif KR',
-    serif;
+  font: 700 22px/1.2 var(--font-sans);
   letter-spacing: -0.03em;
 }
 .food-groups {
@@ -1248,9 +1235,7 @@ button {
   display: block;
   margin-top: 5px;
   color: var(--gold);
-  font:
-    700 24px/1 Georgia,
-    serif;
+  font: 700 24px/1 var(--font-sans);
 }
 .budget-table .table-row,
 .budget-table .table-head {
