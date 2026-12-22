@@ -12,10 +12,7 @@ export type SectionType =
   | 'expense-table'
   | 'gallery'
   | 'map'
-  | 'checklist'
-  | 'journal'
-  | 'table'
-  | 'links';
+  | 'journal';
 
 export interface ExternalLink {
   id?: string;
@@ -52,6 +49,8 @@ export interface TripMeta {
   title: string;
   subtitle: string;
   destination: string;
+  /** ISO 3166-1 alpha-2 */
+  country: string;
   startDate: string;
   endDate: string;
   timezone: string;
@@ -61,12 +60,15 @@ export interface TripMeta {
   tags: string[];
 }
 
+export type SealStyle = 'hanko' | 'postmark' | 'passport';
+
 export interface TripHero {
   eyebrow: string;
   headline: string[];
   seal?: {
     primary: string;
     secondary?: string;
+    style?: SealStyle;
   };
   facts: Array<{
     id: string;
@@ -87,11 +89,6 @@ export interface TripHero {
   };
 }
 
-export interface EventPlan {
-  timeLabel?: string;
-  description?: string;
-}
-
 export interface EventRecord {
   status: VisitStatus;
   actualTimeLabel?: string;
@@ -109,7 +106,6 @@ export interface ItineraryEvent {
   placeId?: string;
   links?: ExternalLink[];
   sourceIds?: string[];
-  plan?: EventPlan;
   record?: EventRecord;
 }
 
@@ -133,6 +129,7 @@ export interface Place {
     lng: number;
   };
   visited?: boolean;
+  description?: string;
   note?: string;
 }
 
@@ -251,10 +248,15 @@ export interface ExpenseSection extends SectionBase {
   items: ExpenseItem[];
 }
 
+export interface MapSection extends SectionBase {
+  type: 'map';
+  placeIds: string[];
+}
+
 export interface GenericSection extends SectionBase {
   type: Exclude<
     SectionType,
-    'cards' | 'grouped-directory' | 'shopping' | 'expense-table'
+    'cards' | 'grouped-directory' | 'shopping' | 'expense-table' | 'map'
   >;
   data: Record<string, unknown>;
 }
@@ -264,7 +266,44 @@ export type TripSection =
   | GroupedDirectorySection
   | ShoppingSection
   | ExpenseSection
+  | MapSection
   | GenericSection;
+
+export interface ChecklistItem {
+  id: string;
+  label: string;
+}
+
+export interface ChecklistGroup {
+  id: string;
+  label: string;
+  /** 목적지가 한국이면 숨긴다 */
+  overseasOnly?: boolean;
+  lists: Array<{
+    id: string;
+    label?: string;
+    items: ChecklistItem[];
+  }>;
+}
+
+export interface ChecklistNotice {
+  id: string;
+  title: string;
+  sourceIds?: string[];
+  items: Array<{
+    id: string;
+    label: string;
+    description?: string;
+  }>;
+}
+
+export interface Checklist {
+  schemaVersion: 1;
+  groups: ChecklistGroup[];
+  notices: ChecklistNotice[];
+  noticeFooter?: string;
+  sources: Source[];
+}
 
 export interface TripData {
   schemaVersion: 1;
@@ -273,6 +312,8 @@ export interface TripData {
   hero: TripHero;
   itinerary: ItineraryDay[];
   sections: TripSection[];
+  /** 공통 체크리스트에 더하는 이 여행만의 항목 */
+  checklistItems?: ChecklistItem[];
   places?: Place[];
   sources?: Source[];
 }

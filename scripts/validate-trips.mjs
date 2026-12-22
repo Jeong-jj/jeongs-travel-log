@@ -12,15 +12,22 @@ const dataRoot = path.join(projectRoot, 'public', 'data');
 const readJson = async (filePath) =>
   JSON.parse(await readFile(filePath, { encoding: 'utf8' }));
 
-const [indexSchema, tripSchema, tripIndex] = await Promise.all([
-  readJson(path.join(projectRoot, 'schemas', 'trip-index.schema.json')),
-  readJson(path.join(projectRoot, 'schemas', 'trip.schema.json')),
-  readJson(path.join(dataRoot, 'trips.json')),
-]);
+const [indexSchema, tripSchema, checklistSchema, tripIndex, checklist] =
+  await Promise.all([
+    readJson(path.join(projectRoot, 'schemas', 'trip-index.schema.json')),
+    readJson(path.join(projectRoot, 'schemas', 'trip.schema.json')),
+    readJson(path.join(projectRoot, 'schemas', 'checklist.schema.json')),
+    readJson(path.join(dataRoot, 'trips.json')),
+    readJson(path.join(dataRoot, 'checklist.json')),
+  ]);
 
 const ajv = new Ajv2020({ allErrors: true, strict: true });
 const validateIndex = ajv.compile(indexSchema);
 const validateTrip = ajv.compile(tripSchema);
+const validateChecklist = ajv.compile(checklistSchema);
+
+// 앱이 직접 만드는 고정 탭이라 섹션 id로 쓸 수 없다.
+const reservedSectionIds = new Set(['itinerary', 'checklist']);
 const failures = [];
 
 const pushSchemaErrors = (label, errors = []) => {
@@ -65,6 +72,31 @@ const collectIds = (value, ids, location = '$') => {
   }
 };
 
+if (!validateChecklist(checklist)) {
+  pushSchemaErrors('checklist.json', validateChecklist.errors);
+}
+collectIds(checklist, new Map(), 'checklist');
+
+const checklistSourceIds = new Set(
+  (checklist.sources ?? []).map((source) => source.id),
+);
+for (const notice of checklist.notices ?? []) {
+  for (const sourceId of notice.sourceIds ?? []) {
+    if (!checklistSourceIds.has(sourceId)) {
+      failures.push(
+        `checklist.json ${notice.id} references missing source "${sourceId}"`,
+      );
+    }
+  }
+}
+const sharedItemIds = new Set(
+  (checklist.groups ?? []).flatMap((group) =>
+    (group.lists ?? []).flatMap((list) =>
+      (list.items ?? []).map((item) => item.id),
+    ),
+  ),
+);
+
 for (const entry of tripIndex.trips) {
   const tripPath = path.resolve(dataRoot, entry.dataPath);
   if (!tripPath.startsWith(`${dataRoot}${path.sep}`)) {
@@ -101,6 +133,19 @@ for (const entry of tripIndex.trips) {
 
   collectIds(trip, new Map());
 
+  for (const section of trip.sections) {
+    if (reservedSectionIds.has(section.id)) {
+      failures.push(`${entry.dataPath} section id is reserved: ${section.id}`);
+    }
+  }
+  for (const item of trip.checklistItems ?? []) {
+    if (sharedItemIds.has(item.id)) {
+      failures.push(
+        `${entry.dataPath} checklist item duplicates shared id "${item.id}"`,
+      );
+    }
+  }
+
   const placeIds = new Set((trip.places ?? []).map((place) => place.id));
   const sourceIds = new Set((trip.sources ?? []).map((source) => source.id));
   const expenseIds = new Set(
@@ -122,6 +167,13 @@ for (const entry of tripIndex.trips) {
       failures.push(
         `${location}.placeId references missing place "${value.placeId}"`,
       );
+    }
+    for (const placeId of value.placeIds ?? []) {
+      if (!placeIds.has(placeId)) {
+        failures.push(
+          `${location}.placeIds references missing place "${placeId}"`,
+        );
+      }
     }
     for (const sourceId of value.sourceIds ?? []) {
       if (!sourceIds.has(sourceId)) {

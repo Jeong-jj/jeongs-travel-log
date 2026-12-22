@@ -8,21 +8,29 @@ import {
   Plane,
   WalletCards,
 } from 'lucide-react';
+import { ChecklistView } from './components/ChecklistView';
+import { EventRecordView } from './components/EventRecordView';
+import { PlaceList } from './components/PlaceList';
+import { SectionHeading } from './components/SectionHeading';
 import { TripSelector } from './components/TripSelector';
+import { defaultSealStyle } from './config/destinations';
 import { useTripData } from './data/TripDataProvider';
 import type {
   CardItem,
   CardsSection,
   ExpenseSection,
   GroupedDirectorySection,
+  Place,
   ShoppingBenefit,
   ShoppingSection,
   TripData,
   TripSection,
 } from './types/trip';
+import { formatMoney } from './utils/money';
 
-const APP_VERSION = '2.0.0';
+const APP_VERSION = '2.1.0';
 const ITINERARY_ID = 'itinerary';
+const CHECKLIST_ID = 'checklist';
 type BenefitView = 'store' | 'payment';
 type ShoppingView = 'list' | 'benefits';
 
@@ -56,28 +64,6 @@ function Cards({ items }: { items: CardItem[] }) {
           )}
         </article>
       ))}
-    </div>
-  );
-}
-
-function SectionHeading({
-  eyebrow,
-  title,
-  note,
-  className = '',
-}: {
-  eyebrow?: string;
-  title: string;
-  note?: string;
-  className?: string;
-}) {
-  return (
-    <div className={`section-head ${className}`.trim()}>
-      <div>
-        {eyebrow && <span>{eyebrow}</span>}
-        <h2>{title}</h2>
-      </div>
-      {note && <em>{note}</em>}
     </div>
   );
 }
@@ -369,7 +355,13 @@ function ExpenseView({ section }: { section: ExpenseSection }) {
   );
 }
 
-function SectionView({ section }: { section: TripSection }) {
+function SectionView({
+  section,
+  places,
+}: {
+  section: TripSection;
+  places?: Place[];
+}) {
   switch (section.type) {
     case 'cards':
       return (
@@ -389,6 +381,17 @@ function SectionView({ section }: { section: TripSection }) {
       return <ShoppingView section={section} />;
     case 'expense-table':
       return <ExpenseView section={section} />;
+    case 'map':
+      return (
+        <>
+          <SectionHeading
+            eyebrow={section.eyebrow}
+            title={section.title}
+            note={section.description}
+          />
+          <PlaceList placeIds={section.placeIds} places={places} />
+        </>
+      );
     default:
       return (
         <>
@@ -404,8 +407,12 @@ function TripHero({ trip }: { trip: TripData }) {
   const { hero, meta } = trip;
   const accommodation = hero.accommodation;
   const perPerson = accommodation?.amount
-    ? Math.round(accommodation.amount.amount / meta.travelers).toLocaleString(
-        'ja-JP',
+    ? formatMoney(
+        {
+          amount: accommodation.amount.amount / meta.travelers,
+          currency: accommodation.amount.currency,
+        },
+        meta.locale,
       )
     : null;
 
@@ -431,7 +438,9 @@ function TripHero({ trip }: { trip: TripData }) {
           </p>
         </div>
         {hero.seal && (
-          <div className="stamp">
+          <div
+            className={`stamp stamp-${hero.seal.style ?? defaultSealStyle(meta.country)}`}
+          >
             {hero.seal.primary}
             {hero.seal.secondary && (
               <>
@@ -490,13 +499,16 @@ function TripHero({ trip }: { trip: TripData }) {
             {accommodation.amount && (
               <div>
                 <dt>숙박비</dt>
-                <dd>{accommodation.amount.display}</dd>
+                <dd>
+                  {accommodation.amount.display ??
+                    formatMoney(accommodation.amount, meta.locale)}
+                </dd>
               </div>
             )}
             {perPerson && (
               <div>
                 <dt>1인 부담</dt>
-                <dd>¥{perPerson}</dd>
+                <dd>{perPerson}</dd>
               </div>
             )}
           </dl>
@@ -561,11 +573,11 @@ function ItineraryView({ trip }: { trip: TripData }) {
       <div className="timeline">
         {day.events.map((event) => (
           <article className="timeline-item" key={event.id}>
-            <time>{event.record?.actualTimeLabel ?? event.timeLabel}</time>
+            <time>{event.timeLabel}</time>
             <div className="dot" />
             <div>
               <h3>{event.title}</h3>
-              <p>{event.record?.note ?? event.description}</p>
+              <p>{event.description}</p>
               {event.links?.map((link) => (
                 <a
                   className="timeline-link"
@@ -577,6 +589,7 @@ function ItineraryView({ trip }: { trip: TripData }) {
                   {link.label} <ExternalLink size={14} />
                 </a>
               ))}
+              {event.record && <EventRecordView record={event.record} />}
             </div>
           </article>
         ))}
@@ -607,6 +620,12 @@ function TripView({ trip }: { trip: TripData }) {
           >
             일정
           </button>
+          <button
+            className={activeSectionId === CHECKLIST_ID ? 'active' : ''}
+            onClick={() => setActiveSectionId(CHECKLIST_ID)}
+          >
+            체크리스트
+          </button>
           {visibleSections.map((section) => (
             <button
               key={section.id}
@@ -620,8 +639,10 @@ function TripView({ trip }: { trip: TripData }) {
         <section className="content">
           {activeSectionId === ITINERARY_ID ? (
             <ItineraryView trip={trip} />
+          ) : activeSectionId === CHECKLIST_ID ? (
+            <ChecklistView />
           ) : activeSection ? (
-            <SectionView section={activeSection} />
+            <SectionView section={activeSection} places={trip.places} />
           ) : null}
         </section>
         <footer>

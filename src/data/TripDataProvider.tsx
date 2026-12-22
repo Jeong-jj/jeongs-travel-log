@@ -7,12 +7,14 @@ import {
   useMemo,
   useState,
 } from 'react';
-import type { TripData, TripIndex } from '../types/trip';
+import type { Checklist, TripData, TripIndex } from '../types/trip';
 import type { TripRepository } from './tripRepository';
 
 interface TripDataContextValue {
   index: TripIndex;
   trip: TripData;
+  /** 불러오지 못하면 null. 여행 화면은 그대로 보여준다. */
+  checklist: Checklist | null;
   selectedTripId: string;
   selectTrip: (tripId: string) => void;
 }
@@ -42,6 +44,7 @@ export function TripDataProvider({
 }) {
   const [index, setIndex] = useState<TripIndex | null>(null);
   const [trip, setTrip] = useState<TripData | null>(null);
+  const [checklist, setChecklist] = useState<Checklist | null>(null);
   const [selectedTripId, setSelectedTripId] = useState('');
   const [error, setError] = useState('');
 
@@ -62,6 +65,19 @@ export function TripDataProvider({
           setError(
             reason instanceof Error ? reason.message : '여행 목록 로드 실패',
           );
+        }
+      });
+    return () => controller.abort();
+  }, [repository]);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    repository
+      .getChecklist(controller.signal)
+      .then(setChecklist)
+      .catch((reason: unknown) => {
+        if (!controller.signal.aborted) {
+          console.error('체크리스트 로드 실패', reason);
         }
       });
     return () => controller.abort();
@@ -114,9 +130,9 @@ export function TripDataProvider({
   const value = useMemo(
     () =>
       index && trip?.id === selectedTripId
-        ? { index, trip, selectedTripId, selectTrip }
+        ? { index, trip, checklist, selectedTripId, selectTrip }
         : null,
-    [index, selectTrip, selectedTripId, trip],
+    [checklist, index, selectTrip, selectedTripId, trip],
   );
 
   if (error) return <LoadingScreen message={error} />;

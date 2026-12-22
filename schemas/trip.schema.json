@@ -18,6 +18,10 @@
       "type": "array",
       "items": { "$ref": "#/$defs/section" }
     },
+    "checklistItems": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/checklistItem" }
+    },
     "places": {
       "type": "array",
       "items": { "$ref": "#/$defs/place" }
@@ -53,6 +57,15 @@
         }
       }
     },
+    "checklistItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "label": { "type": "string", "minLength": 1 }
+      }
+    },
     "money": {
       "type": "object",
       "additionalProperties": false,
@@ -70,6 +83,7 @@
         "title",
         "subtitle",
         "destination",
+        "country",
         "startDate",
         "endDate",
         "timezone",
@@ -82,6 +96,7 @@
         "title": { "type": "string", "minLength": 1 },
         "subtitle": { "type": "string" },
         "destination": { "type": "string", "minLength": 1 },
+        "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
         "startDate": { "$ref": "#/$defs/date" },
         "endDate": { "$ref": "#/$defs/date" },
         "timezone": { "type": "string", "minLength": 1 },
@@ -124,7 +139,8 @@
           "required": ["primary"],
           "properties": {
             "primary": { "type": "string", "minLength": 1 },
-            "secondary": { "type": "string" }
+            "secondary": { "type": "string" },
+            "style": { "enum": ["hanko", "postmark", "passport"] }
           }
         },
         "facts": {
@@ -200,14 +216,6 @@
           "type": "array",
           "items": { "$ref": "#/$defs/id" }
         },
-        "plan": {
-          "type": "object",
-          "additionalProperties": false,
-          "properties": {
-            "timeLabel": { "type": "string" },
-            "description": { "type": "string" }
-          }
-        },
         "record": { "$ref": "#/$defs/eventRecord" }
       }
     },
@@ -250,6 +258,7 @@
           }
         },
         "visited": { "type": "boolean" },
+        "description": { "type": "string" },
         "note": { "type": "string" }
       }
     },
@@ -500,6 +509,25 @@
         }
       }
     },
+    "mapSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "navLabel", "title", "placeIds"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "const": "map" },
+        "navLabel": { "type": "string" },
+        "eyebrow": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "visible": { "type": "boolean" },
+        "placeIds": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/id" },
+          "uniqueItems": true
+        }
+      }
+    },
     "genericSection": {
       "type": "object",
       "additionalProperties": false,
@@ -507,7 +535,7 @@
       "properties": {
         "id": { "$ref": "#/$defs/id" },
         "type": {
-          "enum": ["gallery", "map", "checklist", "journal", "table", "links"]
+          "enum": ["gallery", "journal"]
         },
         "navLabel": { "type": "string" },
         "eyebrow": { "type": "string" },
@@ -523,6 +551,7 @@
         { "$ref": "#/$defs/directorySection" },
         { "$ref": "#/$defs/shoppingSection" },
         { "$ref": "#/$defs/expenseSection" },
+        { "$ref": "#/$defs/mapSection" },
         { "$ref": "#/$defs/genericSection" }
       ]
     }
