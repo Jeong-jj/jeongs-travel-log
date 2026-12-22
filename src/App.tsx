@@ -13,6 +13,7 @@ import { EmptyState } from './components/EmptyState';
 import { EventRecordView } from './components/EventRecordView';
 import { PlaceList } from './components/PlaceList';
 import { SectionHeading } from './components/SectionHeading';
+import { ReferenceView } from './components/ReferenceView';
 import { ThemePicker } from './components/ThemePicker';
 import { TripSelector } from './components/TripSelector';
 import { defaultSealStyle } from './config/destinations';
@@ -379,6 +380,8 @@ const isSectionEmpty = (section: TripSection) => {
       return section.items.length === 0 && !section.summary?.length;
     case 'map':
       return section.placeIds.length === 0;
+    case 'reference':
+      return section.groups.every((group) => group.items.length === 0);
     default:
       return false;
   }
@@ -422,6 +425,8 @@ function SectionView({
       return <ShoppingView section={section} />;
     case 'expense-table':
       return <ExpenseView section={section} />;
+    case 'reference':
+      return <ReferenceView section={section} />;
     case 'map':
       return (
         <>
