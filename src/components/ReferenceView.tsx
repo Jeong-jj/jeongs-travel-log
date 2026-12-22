@@ -20,13 +20,6 @@ function ReferenceCard({ item }: { item: ReferenceItem }) {
         )}
       </header>
       {item.summary && <p className="reference-summary">{item.summary}</p>}
-      {item.points && (
-        <ul className="reference-points">
-          {item.points.map((point) => (
-            <li key={point}>{point}</li>
-          ))}
-        </ul>
-      )}
       {item.steps && (
         <ol className="reference-steps">
           {item.steps.map((step) => (
@@ -52,6 +45,13 @@ function ReferenceCard({ item }: { item: ReferenceItem }) {
               {phrase.reading && <small>{phrase.reading}</small>}
               <span>{phrase.meaning}</span>
             </li>
+          ))}
+        </ul>
+      )}
+      {item.points && (
+        <ul className="reference-points">
+          {item.points.map((point) => (
+            <li key={point}>{point}</li>
           ))}
         </ul>
       )}
