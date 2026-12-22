@@ -89,7 +89,7 @@ Jeong's Travel Log는 여행 준비 과정에서 만든 일정과 조사 자료�
 - JSON Schema와 빌드 검사가 형식 오류, 중복 ID, 잘못된 참조를 막는다.
 - URL의 `#/trip/<trip-id>`가 선택한 여행을 나타낸다.
 - 여행이 두 건 이상이면 화면에 여행 선택기가 나타난다.
-- 색상 테마(노을·바다·숲·벚꽃·종이)는 여행이 아닌 기기별 보기 설정이다. 선택은 브라우저 `localStorage`에 저장하고, 색 값은 `src/index.css`의 CSS 변수로만 정의하며 여행 JSON에는 넣지 않는다.
+- 색상 테마(노을·바다·종이·화이트)는 여행이 아닌 기기별 보기 설정이다. 선택은 브라우저 `localStorage`에 저장하고, 색 값은 `src/index.css`의 CSS 변수로만 정의하며 여행 JSON에는 넣지 않는다.
 - `TripRepository` 경계가 데이터 출처를 감싸므로 향후 API 저장소로 교체할 수 있다.
 - `main` 브랜치에 병합하면 GitHub Actions가 검증 후 Pages에 배포한다.
 

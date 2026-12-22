@@ -1,4 +1,4 @@
-export type ThemeId = 'dusk' | 'ocean' | 'forest' | 'blossom' | 'paper';
+export type ThemeId = 'dusk' | 'ocean' | 'paper' | 'white';
 
 export interface ThemeOption {
   id: ThemeId;
@@ -11,9 +11,8 @@ export interface ThemeOption {
 export const THEMES: ThemeOption[] = [
   { id: 'dusk', label: '노을', background: '#0d0f0e', accent: '#ff7a3d' },
   { id: 'ocean', label: '바다', background: '#0a1117', accent: '#3cc4dc' },
-  { id: 'forest', label: '숲', background: '#0c110d', accent: '#8fd06f' },
-  { id: 'blossom', label: '벚꽃', background: '#140e12', accent: '#ff8db0' },
   { id: 'paper', label: '종이', background: '#f4efe5', accent: '#b9471c' },
+  { id: 'white', label: '화이트', background: '#ffffff', accent: '#c0461a' },
 ];
 
 export const DEFAULT_THEME: ThemeId = 'dusk';
