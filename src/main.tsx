@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import App from './App';
 import { TripDataProvider } from './data/TripDataProvider';
 import { StaticTripRepository } from './data/tripRepository';
+import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import './index.css';
 
 const tripRepository = new StaticTripRepository();

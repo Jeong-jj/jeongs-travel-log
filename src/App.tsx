@@ -12,6 +12,7 @@ import { ChecklistView } from './components/ChecklistView';
 import { EventRecordView } from './components/EventRecordView';
 import { PlaceList } from './components/PlaceList';
 import { SectionHeading } from './components/SectionHeading';
+import { ThemePicker } from './components/ThemePicker';
 import { TripSelector } from './components/TripSelector';
 import { defaultSealStyle } from './config/destinations';
 import { useTripData } from './data/TripDataProvider';
@@ -28,7 +29,7 @@ import type {
 } from './types/trip';
 import { formatMoney } from './utils/money';
 
-const APP_VERSION = '2.1.0';
+const APP_VERSION = '2.2.0';
 const ITINERARY_ID = 'itinerary';
 const CHECKLIST_ID = 'checklist';
 type BenefitView = 'store' | 'payment';
@@ -418,7 +419,10 @@ function TripHero({ trip }: { trip: TripData }) {
 
   return (
     <header className="hero">
-      <TripSelector />
+      <div className="hero-top">
+        <TripSelector />
+        <ThemePicker />
+      </div>
       <div className="eyebrow">
         {hero.eyebrow} · <strong>{APP_VERSION}</strong>
       </div>
@@ -427,7 +431,12 @@ function TripHero({ trip }: { trip: TripData }) {
           <h1>
             {hero.headline.map((line, index) => (
               <span key={`${line}-${index}`}>
-                {index > 0 && <br className="mobile-break" />}
+                {index > 0 && (
+                  <>
+                    {' '}
+                    <br className="mobile-break" />
+                  </>
+                )}
                 {line}
               </span>
             ))}
