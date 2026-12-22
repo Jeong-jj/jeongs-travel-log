@@ -2,7 +2,7 @@
 
 ## 문서 목적
 
-이 문서는 새로운 작업자나 세션이 코드를 읽기 전에 프로젝트의 목적과 판단 기준을 파악하기 위한 시작점이다. 제품 방향을 결정할 때 이 문서를 먼저 읽고, 데이터 구조는 `docs/data-model.md`, 후쿠오카 여행의 세부 맥락은 `PROJECT_HANDOFF.md`, 실행 규칙은 `AGENT.md`에서 이어서 확인한다.
+이 문서는 새로운 작업자나 세션이 코드를 읽기 전에 프로젝트의 목적과 판단 기준을 파악하기 위한 시작점이다. 제품 방향을 결정할 때 이 문서를 먼저 읽고, 문서 전체 안내는 `docs/README.md`, 데이터 구조는 `docs/design/data-model.md`, 여행별 세부 맥락은 `docs/trips/`, 실행 규칙은 `AGENT.md`에서 이어서 확인한다.
 
 최종 갱신일은 2026-12-22이다.
 
@@ -132,6 +132,9 @@ Jeong's Travel Log는 여행 준비 과정에서 만든 일정과 조사 자료�
 
 ## 아직 완료되지 않은 범위
 
+기능별 상태와 다음 후보의 우선순위는 `docs/planning/features.md`와 `docs/planning/roadmap.md`에서 관리한다.
+
+
 - 두 번째 실제 여행 데이터 등록
 - 저장한 장소를 지도 위에 표시하는 화면
 - 여행 후기를 모아 보는 화면
@@ -156,16 +159,21 @@ Jeong's Travel Log는 여행 준비 과정에서 만든 일정과 조사 자료�
 | 문서 | 답하는 질문 |
 | --- | --- |
 | `PROJECT_CONTEXT.md` | 왜 만들었고 어떤 제품이어야 하는가 |
-| `README.md` | 어떻게 실행하고 여행을 추가하는가 |
-| `docs/data-model.md` | 데이터 형식과 확장 규칙은 무엇인가 |
-| `PROJECT_HANDOFF.md` | 후쿠오카 2026 여행에서 어떤 결정을 왜 내렸는가 |
+| `README.md` | 어떻게 실행하는가 |
+| `docs/README.md` | 어떤 문서가 어떤 질문에 답하는가 |
+| `docs/guide/` | 사이트를 어떻게 쓰고 여행을 어떻게 올리는가 |
+| `docs/design/architecture.md`, `docs/design/ui.md` | 구조와 화면은 어떻게 설계되어 있는가 |
+| `docs/design/decisions.md` | 왜 그렇게 정했는가 |
+| `docs/planning/` | 어떤 기능이 있고 다음에 무엇을 하는가 |
+| `docs/design/data-model.md` | 데이터 형식과 확장 규칙은 무엇인가 |
+| `docs/trips/fukuoka-2026.md` | 후쿠오카 2026 여행에서 어떤 결정을 왜 내렸는가 |
 | `AGENT.md` | 저장소에서 작업할 때 어떤 절차와 금지사항을 따르는가 |
 
 ## 새 작업자의 읽기 순서
 
 1. 이 문서로 제품 목적과 비목표를 확인한다.
-2. 변경 대상이 데이터 구조라면 `docs/data-model.md`를 읽는다.
-3. 후쿠오카 콘텐츠를 다룬다면 `PROJECT_HANDOFF.md`를 읽는다.
+2. 변경 대상이 데이터 구조라면 `docs/design/data-model.md`를 읽는다.
+3. 특정 여행의 콘텐츠를 다룬다면 `docs/trips/`의 해당 여행 문서를 읽는다.
 4. `AGENT.md`에서 작업과 검증 규칙을 확인한다.
 5. 그다음 필요한 코드와 JSON만 조사한다.
 
