@@ -13,7 +13,8 @@
     "lint": "oxlint",
     "lint:app": "oxlint src",
     "validate:data": "node scripts/validate-trips.mjs",
-    "format": "oxfmt"
+    "format": "oxfmt",
+    "test:scripts": "node --test \"scripts/**/*.test.mjs\""
   },
   "dependencies": {
     "@base-ui/react": "1.7.0",
