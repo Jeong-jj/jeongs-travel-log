@@ -329,8 +329,10 @@ button {
   line-height: 1.06;
   letter-spacing: -0.045em;
 }
-.hero-row p {
+.hero-line {
   margin: 14px 0 0;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
   color: var(--muted);
   font-size: 14px;
   line-height: 1.65;
@@ -1287,7 +1289,7 @@ footer {
   .hero h1 {
     font-size: 46px;
   }
-  .hero-row p {
+  .hero-line {
     font-size: 12px;
   }
   .stamp {

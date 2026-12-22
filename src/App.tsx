@@ -481,15 +481,6 @@ function TripHero({ trip }: { trip: TripData }) {
               </span>
             ))}
           </h1>
-          <p>
-            {[
-              formatDateRange(meta.startDate, meta.endDate),
-              `${meta.travelers}명`,
-              meta.subtitle,
-            ]
-              .filter(Boolean)
-              .join(' · ')}
-          </p>
         </div>
         {hero.seal && (
           <div
@@ -505,6 +496,15 @@ function TripHero({ trip }: { trip: TripData }) {
           </div>
         )}
       </div>
+      <p className="hero-line">
+        {[
+          formatDateRange(meta.startDate, meta.endDate),
+          `${meta.travelers}명`,
+          meta.subtitle,
+        ]
+          .filter(Boolean)
+          .join(' · ')}
+      </p>
       <div className="meta-list">
         {hero.facts.map((fact) => {
           const Icon = fact.icon === 'budget' ? WalletCards : Plane;
