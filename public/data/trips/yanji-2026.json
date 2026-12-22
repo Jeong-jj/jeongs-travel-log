@@ -21,36 +21,150 @@
       "primary": "延吉",
       "secondary": "YANJI"
     },
-    "facts": []
+    "facts": [
+      {
+        "id": "arrival",
+        "icon": "arrival",
+        "label": "12/23 14:30 도착"
+      },
+      {
+        "id": "departure",
+        "icon": "departure",
+        "label": "12/26 18:30 출발"
+      },
+      {
+        "id": "budget-total",
+        "icon": "budget",
+        "label": "예상 ₩851,955"
+      }
+    ]
   },
   "itinerary": [
     {
       "id": "day-1",
       "date": "2026-12-23",
       "dateLabel": "12/23 수",
-      "title": "DAY 1",
-      "events": []
+      "title": "DAY 1 · 출국 / 연길 시내",
+      "events": [
+        {
+          "id": "day-1-event-1",
+          "timeLabel": "오전",
+          "title": "수원 → 인천공항 T2",
+          "description": "이동 수단과 소요 시간 확인 필요"
+        },
+        {
+          "id": "day-1-event-2",
+          "timeLabel": "13:05",
+          "title": "인천 T2 출발",
+          "description": "대한항공 KE117 · 기내 10kg · 위탁 23kg"
+        },
+        {
+          "id": "day-1-event-3",
+          "timeLabel": "14:30",
+          "title": "연길 차오양촨공항 도착",
+          "description": "현지 시간 기준 (한국보다 1시간 느림) · 입국 수속"
+        },
+        {
+          "id": "day-1-event-4",
+          "timeLabel": "16:00 전후",
+          "title": "숙소 체크인",
+          "description": "예상 시각 · 숙소 정보는 추가 예정"
+        },
+        {
+          "id": "day-1-event-5",
+          "timeLabel": "저녁",
+          "title": "냉면과 동북요리, 연변대학 간판 거리",
+          "description": "연변대학 왕홍벽(네온 간판 거리) 야간 산책 · 음식 후보는 먹거리 탭"
+        }
+      ],
+      "state": "도착 + 시내 산책"
     },
     {
       "id": "day-2",
       "date": "2026-12-24",
       "dateLabel": "12/24 목",
-      "title": "DAY 2",
-      "events": []
+      "title": "DAY 2 · 용정 / 명동 / 도문",
+      "events": [
+        {
+          "id": "day-2-event-1",
+          "timeLabel": "종일",
+          "title": "용정·명동·도문 역사투어 (미확정)",
+          "description": "모객 확인 필요 · 상품 후보와 취소 시 대안은 관광 탭"
+        },
+        {
+          "id": "day-2-event-2",
+          "timeLabel": "저녁",
+          "title": "연길 복귀, 저녁 식사",
+          "description": "투어 복귀 시간 확인 후 결정"
+        }
+      ],
+      "state": "역사투어 미확정"
     },
     {
       "id": "day-3",
       "date": "2026-12-25",
       "dateLabel": "12/25 금",
-      "title": "DAY 3",
-      "events": []
+      "title": "DAY 3 · 백두산 북파",
+      "events": [
+        {
+          "id": "day-3-event-1",
+          "timeLabel": "07:20",
+          "title": "백두산 북파 데이투어 집합",
+          "description": "한송투어(마이리얼트립 차이나) · 집합 장소는 바우처 확인 · 최종 확정 바우처 확인 필요"
+        },
+        {
+          "id": "day-3-event-2",
+          "timeLabel": "종일",
+          "title": "백두산 북파",
+          "description": "천지(정상 차량 운행과 기상에 따라) · 장백폭포 · 취룡온천 · 녹연담 · 소천지 · 지하삼림"
+        },
+        {
+          "id": "day-3-event-3",
+          "timeLabel": "저녁",
+          "title": "연길 복귀, 저녁 식사",
+          "description": "전날 밤과 당일 아침에 정상 예보와 개방 공지 확인"
+        }
+      ],
+      "state": "투어 예약 접수"
     },
     {
       "id": "day-4",
       "date": "2026-12-26",
       "dateLabel": "12/26 토",
-      "title": "DAY 4",
-      "events": []
+      "title": "DAY 4 · 시장 / 박물관 / 귀국",
+      "events": [
+        {
+          "id": "day-4-event-1",
+          "timeLabel": "오전",
+          "title": "수상시장 · 서시장",
+          "description": "수상시장은 아침 방문 우선 · 실제 영업시간 확인 필요"
+        },
+        {
+          "id": "day-4-event-2",
+          "timeLabel": "오후",
+          "title": "연변박물관, 점심",
+          "description": "예약·휴관·여권 입장 확인 · 여유 있으면 온천 또는 마사지(선택, 공항 이동 우선)"
+        },
+        {
+          "id": "day-4-event-3",
+          "timeLabel": "16:00 전후",
+          "title": "연길 차오양촨공항 도착 목표",
+          "description": "마지막 날 일정보다 공항 이동을 우선"
+        },
+        {
+          "id": "day-4-event-4",
+          "timeLabel": "18:30",
+          "title": "연길 출발",
+          "description": "제주항공 7C8904 · 기내 10kg · 위탁 15kg"
+        },
+        {
+          "id": "day-4-event-5",
+          "timeLabel": "22:05",
+          "title": "인천 T1 도착",
+          "description": "한국 시간 · 수원행 막차와 대체 교통 확인 필요"
+        }
+      ],
+      "state": "16시 공항 도착 목표"
     }
   ],
   "sections": [
