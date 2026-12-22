@@ -35,7 +35,7 @@
       {
         "id": "budget-total",
         "icon": "budget",
-        "label": "예상 ₩851,955"
+        "label": "예상 ₩788,683"
       }
     ],
     "accommodation": {
@@ -43,7 +43,12 @@
       "detail": "3박 · 1인 · 아고다 예약",
       "address": "Tuanjie Road 79-2-2 No, 연변, 중국",
       "checkIn": "12/23 14:00",
-      "checkOut": "12/26 12:00"
+      "checkOut": "12/26 12:00",
+      "amount": {
+        "amount": 86728,
+        "currency": "KRW",
+        "display": "₩86,728"
+      }
     }
   },
   "itinerary": [
@@ -427,13 +432,13 @@
         },
         {
           "id": "expense-lodging",
-          "category": "숙소 3박 (예약 완료, 금액 확인 필요)",
-          "description": "CHEERMAY Hotel · 12/23 ~ 26 · 계획 문서의 예상 금액",
+          "category": "숙소 3박 (예약 완료)",
+          "description": "CHEERMAY Hotel · 12/23 ~ 26",
           "amount": {
-            "amount": 150000,
+            "amount": 86728,
             "currency": "KRW"
           },
-          "displayAmount": "₩150,000"
+          "displayAmount": "₩86,728"
         },
         {
           "id": "expense-history",
@@ -501,17 +506,17 @@
         {
           "id": "budget-sum-total",
           "label": "총 예상",
-          "value": "₩851,955"
+          "value": "₩788,683"
         },
         {
           "id": "budget-sum-paid",
           "label": "결제 완료·접수",
-          "value": "₩369,555"
+          "value": "₩456,283"
         },
         {
           "id": "budget-sum-left",
           "label": "남은 예상",
-          "value": "₩482,400"
+          "value": "₩332,400"
         }
       ]
     },
