@@ -431,7 +431,12 @@ function TripHero({ trip }: { trip: TripData }) {
           <h1>
             {hero.headline.map((line, index) => (
               <span key={`${line}-${index}`}>
-                {index > 0 && <br className="mobile-break" />}
+                {index > 0 && (
+                  <>
+                    {' '}
+                    <br className="mobile-break" />
+                  </>
+                )}
                 {line}
               </span>
             ))}
