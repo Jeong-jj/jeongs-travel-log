@@ -23,7 +23,7 @@ public/data/
     └── fukuoka-2026.json       # 여행 한 건의 전체 데이터
 ```
 
-`src/types/trip.ts`는 앱에서 사용하는 타입, `schemas/`는 빌드 시 검사하는 JSON Schema입니다. 상세 설계와 확장 규칙은 [데이터 모델 문서](docs/data-model.md)를 참고합니다.
+`src/types/trip.ts`는 앱에서 사용하는 타입, `schemas/`는 빌드 시 검사하는 JSON Schema입니다. 상세 설계와 확장 규칙은 [데이터 모델 문서](docs/design/data-model.md)를 참고합니다.
 
 ## 새 여행 추가
 
