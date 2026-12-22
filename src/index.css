@@ -1137,11 +1137,13 @@ footer {
   .hotel-panel dl {
     grid-template-columns: repeat(2, 1fr);
   }
-  .tab-strip {
+  .tab-strip,
+  .day-strip {
     margin-left: -14px;
     margin-right: -14px;
     padding-left: 14px;
     padding-right: 14px;
+    scroll-padding-inline: 14px;
   }
   .tab-strip:after,
   .day-strip:after {
