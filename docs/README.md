@@ -16,7 +16,7 @@
 | | [설계 결정 기록](design/decisions.md) | 왜 이렇게 정했는가 |
 | 기획 | [기능 명세](planning/features.md) | 어떤 기능이 있고 어디까지 됐는가 |
 | | [로드맵](planning/roadmap.md) | 지금 무엇을 하고 다음에 무엇을 하는가 |
-| 여행별 | [후쿠오카 2026](trips/fukuoka-2026.md) | 그 여행에서 무엇을 왜 정했는가 |
+| 여행별 | [후쿠오카 2026](trips/fukuoka-2026.md), [연길 2026](trips/yanji-2026.md) | 그 여행에서 무엇을 왜 정했는가 |
 | 작업 규칙 | [AGENT](../AGENT.md) | 저장소에서 작업할 때 절차와 금지사항은 무엇인가 |
 
 ## 상황별 읽는 순서
