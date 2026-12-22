@@ -615,6 +615,16 @@ button {
   font-style: normal;
   font-weight: 850;
 }
+.empty-state {
+  margin: 0;
+  padding: 28px 18px;
+  border: 1px dashed var(--line);
+  border-radius: 15px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
 .timeline {
   border-top: 1px solid var(--line);
 }

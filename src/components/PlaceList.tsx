@@ -1,5 +1,6 @@
 import { ExternalLink } from 'lucide-react';
 import type { Place } from '../types/trip';
+import { EmptyState } from './EmptyState';
 
 export function PlaceList({
   placeIds,
@@ -10,7 +11,9 @@ export function PlaceList({
 }) {
   const placesById = new Map(places.map((place) => [place.id, place]));
   const listed = placeIds.flatMap((id) => placesById.get(id) ?? []);
-  if (listed.length === 0) return <p>저장된 장소가 없습니다.</p>;
+  if (listed.length === 0) {
+    return <EmptyState message="아직 저장된 장소가 없습니다." />;
+  }
 
   return (
     <div className="cards">
