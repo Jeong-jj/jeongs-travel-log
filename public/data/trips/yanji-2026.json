@@ -445,7 +445,7 @@
         {
           "id": "expense-transport",
           "category": "현지 교통 (예상)",
-          "description": "택시 등",
+          "description": "시내 이동",
           "amount": {
             "amount": 30000,
             "currency": "KRW"
