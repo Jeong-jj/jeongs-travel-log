@@ -16,8 +16,9 @@
 
 - React 19, TypeScript, Vite, Tailwind CSS 4 기반의 정적 SPA다.
 - 패키지 매니저는 pnpm이다.
-- 주요 화면은 `src/App.tsx`, 전역 스타일은 `src/index.css`에서 관리한다.
-- 공통 UI는 `components/ui`, 훅은 `hooks`, 유틸리티는 `lib`에 둔다.
+- 주요 화면은 `src/App.tsx`, 전역 스타일과 색 변수는 `src/index.css`에서 관리한다.
+- 컴포넌트는 `src/components`, 훅은 `src/hooks`, 설정은 `src/config`, 유틸리티는 `src/utils`에 둔다. 루트의 `components/ui`, `hooks`, `lib`는 쓰지 않는 초기 파일이다.
+- 폴더와 데이터 흐름은 `docs/design/architecture.md`, 문서 전체는 `docs/README.md`를 본다.
 - 개발은 `pnpm dev`, 빌드는 `pnpm build`로 검증한다. `scripts/`를 바꾸면 `pnpm test:scripts`도 실행한다.
 - 새 여행은 `pnpm new:trip`으로 뼈대를 만든 뒤 내용을 채운다.
 - `main` 브랜치에 푸시하면 GitHub Actions가 GitHub Pages에 배포한다.
@@ -46,7 +47,9 @@
 
 - 이 사이트는 여행 중 스마트폰에서 사용하는 개인용 대시보드다. iPhone과 Galaxy 화면을 최우선으로 검증한다.
 - 정보가 많을 때 삭제로 해결하지 않는다. 카드, 탭, 접기, 가로 스크롤 등 모바일에 맞는 표현을 사용한다.
-- 현재의 dark UI 방향을 유지한다. 명확한 요구 없이 밝은 관광청 스타일이나 장식 위주의 디자인으로 바꾸지 않는다.
+- 기본은 어두운 테마(노을)다. 밝은 테마(종이, 화이트)는 사용자가 고르는 선택지다. 명확한 요구 없이 장식 위주의 디자인으로 바꾸지 않는다.
+- 색은 `src/index.css`의 변수만 쓴다. 글꼴은 Pretendard만 쓴다. 규칙은 `docs/design/ui.md`를 따른다.
+- UI를 바꾸면 네 가지 테마 모두에서 확인한다.
 - 중요한 정보도 항상 큰 영역을 차지하게 두기보다 필요할 때 펼쳐보는 상호작용을 고려한다.
 - 일정 항목을 추가하거나 이동할 때 DOM 계층을 확인한다. 문자열 위치에 의존한 삽입은 피한다.
 - 터치 영역, 가로 넘침, 날짜 탭, 내비게이션, 표 또는 카드 전환, 타임라인 정렬을 모바일 너비에서 확인한다.
@@ -62,6 +65,14 @@
   - 새 UI 또는 의미 있는 기능 추가: minor
   - 대규모 구조 또는 디자인 변경: major
 - 사용자 요청 없이 커밋하거나 배포하지 않는다.
+- 기능을 추가하거나 바꾸면 `docs/`의 관련 가이드, 설계 문서, 기능 명세를 함께 고친다. 결정은 `docs/design/decisions.md`에 남긴다.
+
+## 커밋과 PR
+
+- 커밋 메시지, PR 제목과 본문은 한국어로 쓴다. 커밋은 `feat:`, `fix:`, `docs:`, `chore:` 같은 접두어 뒤를 한국어로 쓴다.
+- PR 제목은 `Feat:`, `Fix:`, `Design:`, `Docs:`, `Chore:` 중 하나로 시작하고, 같은 종류의 라벨(`enhancement`, `bug`, `design`, `documentation`, `chore`)을 단다.
+- 커밋과 PR에 AI 작성 표시(Co-Authored-By, 생성 도구 문구 등)를 넣지 않는다.
+- PR 병합은 사용자가 직접 한다.
 
 ## 결과 보고
 

@@ -132,6 +132,9 @@ Jeong's Travel Log는 여행 준비 과정에서 만든 일정과 조사 자료�
 
 ## 아직 완료되지 않은 범위
 
+기능별 상태와 다음 후보의 우선순위는 `docs/planning/features.md`와 `docs/planning/roadmap.md`에서 관리한다.
+
+
 - 두 번째 실제 여행 데이터 등록
 - 저장한 장소를 지도 위에 표시하는 화면
 - 여행 후기를 모아 보는 화면
@@ -156,7 +159,12 @@ Jeong's Travel Log는 여행 준비 과정에서 만든 일정과 조사 자료�
 | 문서 | 답하는 질문 |
 | --- | --- |
 | `PROJECT_CONTEXT.md` | 왜 만들었고 어떤 제품이어야 하는가 |
-| `README.md` | 어떻게 실행하고 여행을 추가하는가 |
+| `README.md` | 어떻게 실행하는가 |
+| `docs/README.md` | 어떤 문서가 어떤 질문에 답하는가 |
+| `docs/guide/` | 사이트를 어떻게 쓰고 여행을 어떻게 올리는가 |
+| `docs/design/architecture.md`, `docs/design/ui.md` | 구조와 화면은 어떻게 설계되어 있는가 |
+| `docs/design/decisions.md` | 왜 그렇게 정했는가 |
+| `docs/planning/` | 어떤 기능이 있고 다음에 무엇을 하는가 |
 | `docs/design/data-model.md` | 데이터 형식과 확장 규칙은 무엇인가 |
 | `docs/trips/fukuoka-2026.md` | 후쿠오카 2026 여행에서 어떤 결정을 왜 내렸는가 |
 | `AGENT.md` | 저장소에서 작업할 때 어떤 절차와 금지사항을 따르는가 |
