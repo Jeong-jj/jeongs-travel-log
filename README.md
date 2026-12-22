@@ -27,10 +27,15 @@ public/data/
 
 ## 새 여행 추가
 
-1. `public/data/trips/<trip-id>.json`을 만들고 `schemaVersion: 1` 형식으로 내용을 작성합니다.
-2. `public/data/trips.json`의 `trips`에 같은 ID와 파일 경로를 등록합니다.
-3. `pnpm validate:data`로 스키마와 참조 무결성을 확인합니다.
-4. `pnpm build`로 타입 검사와 프로덕션 빌드를 확인합니다.
+```bash
+pnpm new:trip            # 질문에 답하면 여행 JSON을 만들고 trips.json에 등록
+pnpm new:trip --dry-run  # 만들어질 JSON만 확인
+```
+
+1. 목적지, 나라 코드, 날짜, 인원, 만들 섹션 등을 답합니다. 괄호 안 값은 Enter로 받아들이는 기본값입니다.
+2. 미리보기를 확인하면 `public/data/trips/<trip-id>.json`이 만들어지고 `trips.json`에 등록됩니다. 사이트에서 먼저 보일 기본 여행으로 바꿀지도 이때 정합니다.
+3. 마지막에 `pnpm validate:data`가 실행되며, 실패하면 만든 파일을 지우고 `trips.json`을 되돌립니다.
+4. 만들어진 파일은 날짜별 일정과 빈 섹션만 있는 뼈대입니다. 내용을 채운 뒤 `pnpm build`로 확인합니다. 내용이 빈 탭과 날짜에는 안내 문구가 표시됩니다.
 
 여행이 두 개 이상 등록되면 화면 상단에 여행 선택기가 자동으로 나타납니다. `#/trip/<trip-id>` 주소로 특정 기록을 바로 열 수도 있습니다.
 
@@ -41,6 +46,7 @@ public/data/
 ```bash
 pnpm validate:data
 pnpm lint:app
+pnpm test:scripts
 pnpm build
 ```
 

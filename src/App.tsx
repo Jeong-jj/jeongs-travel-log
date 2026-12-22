@@ -9,6 +9,7 @@ import {
   WalletCards,
 } from 'lucide-react';
 import { ChecklistView } from './components/ChecklistView';
+import { EmptyState } from './components/EmptyState';
 import { EventRecordView } from './components/EventRecordView';
 import { PlaceList } from './components/PlaceList';
 import { SectionHeading } from './components/SectionHeading';
@@ -29,7 +30,7 @@ import type {
 } from './types/trip';
 import { formatMoney } from './utils/money';
 
-const APP_VERSION = '2.2.0';
+const APP_VERSION = '2.2.1';
 const ITINERARY_ID = 'itinerary';
 const CHECKLIST_ID = 'checklist';
 type BenefitView = 'store' | 'payment';
@@ -271,7 +272,13 @@ function ShoppingView({ section }: { section: ShoppingSection }) {
       {view === 'list' ? (
         <>
           <SectionHeading eyebrow="SHOPPING LIST" title="매장별 구매 목록" />
-          <div className="responsive-table">
+          {section.shoppingList.length === 0 && (
+            <EmptyState message="아직 정리된 구매 목록이 없습니다." />
+          )}
+          <div
+            className="responsive-table"
+            hidden={section.shoppingList.length === 0}
+          >
             <div className="table-head">
               <span>매장</span>
               <span>아이템</span>
@@ -309,11 +316,15 @@ function ShoppingView({ section }: { section: ShoppingSection }) {
             note="결제 전 할인 표시 확인"
             className="coupon-heading"
           />
-          <BenefitDirectory
-            benefits={section.benefits}
-            benefitCallouts={section.benefitCallouts}
-            benefitNotice={section.benefitNotice}
-          />
+          {section.benefits?.length ? (
+            <BenefitDirectory
+              benefits={section.benefits}
+              benefitCallouts={section.benefitCallouts}
+              benefitNotice={section.benefitNotice}
+            />
+          ) : (
+            <EmptyState message="아직 정리된 할인 정보가 없습니다." />
+          )}
         </>
       )}
     </>
@@ -356,6 +367,23 @@ function ExpenseView({ section }: { section: ExpenseSection }) {
   );
 }
 
+const isSectionEmpty = (section: TripSection) => {
+  switch (section.type) {
+    case 'cards':
+      return section.items.length === 0;
+    case 'grouped-directory':
+      return section.regions.length === 0;
+    case 'shopping':
+      return section.shoppingList.length === 0 && !section.benefits?.length;
+    case 'expense-table':
+      return section.items.length === 0 && !section.summary?.length;
+    case 'map':
+      return section.placeIds.length === 0;
+    default:
+      return false;
+  }
+};
+
 function SectionView({
   section,
   places,
@@ -363,6 +391,18 @@ function SectionView({
   section: TripSection;
   places?: Place[];
 }) {
+  if (isSectionEmpty(section)) {
+    return (
+      <>
+        <SectionHeading
+          eyebrow={section.eyebrow}
+          title={section.title}
+          note={section.description}
+        />
+        <EmptyState />
+      </>
+    );
+  }
   switch (section.type) {
     case 'cards':
       return (
@@ -442,8 +482,13 @@ function TripHero({ trip }: { trip: TripData }) {
             ))}
           </h1>
           <p>
-            {formatDateRange(meta.startDate, meta.endDate)} · {meta.travelers}명
-            · {meta.subtitle}
+            {[
+              formatDateRange(meta.startDate, meta.endDate),
+              `${meta.travelers}명`,
+              meta.subtitle,
+            ]
+              .filter(Boolean)
+              .join(' · ')}
           </p>
         </div>
         {hero.seal && (
@@ -559,7 +604,7 @@ function TripHero({ trip }: { trip: TripData }) {
 function ItineraryView({ trip }: { trip: TripData }) {
   const [dayIndex, setDayIndex] = useState(0);
   const day = trip.itinerary[dayIndex];
-  if (!day) return <p>저장된 일정이 없습니다.</p>;
+  if (!day) return <EmptyState message="아직 등록된 일정이 없습니다." />;
 
   return (
     <>
@@ -579,7 +624,10 @@ function ItineraryView({ trip }: { trip: TripData }) {
         title={day.title}
         note={day.state}
       />
-      <div className="timeline">
+      {day.events.length === 0 && (
+        <EmptyState message="이 날의 일정이 아직 없습니다." />
+      )}
+      <div className="timeline" hidden={day.events.length === 0}>
         {day.events.map((event) => (
           <article className="timeline-item" key={event.id}>
             <time>{event.timeLabel}</time>
