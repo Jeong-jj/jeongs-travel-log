@@ -12,6 +12,7 @@ export type SectionType =
   | 'expense-table'
   | 'gallery'
   | 'map'
+  | 'reference'
   | 'journal';
 
 export interface ExternalLink {
@@ -253,10 +254,62 @@ export interface MapSection extends SectionBase {
   placeIds: string[];
 }
 
+/** 확정: 예약·결제·공식 안내로 확인함. 예상: 추정치. 미확인: 확인이 필요함. */
+export type Certainty = 'confirmed' | 'estimated' | 'unverified';
+
+export interface ReferenceFact {
+  label: string;
+  value: string;
+}
+
+export interface ReferencePhrase {
+  /** 현지어 원문 */
+  text: string;
+  /** 원문 언어 (BCP 47, 예: zh-CN, ja) */
+  lang?: string;
+  /** 발음 */
+  reading?: string;
+  /** 뜻 */
+  meaning: string;
+}
+
+/** 한 주제의 참고 정보. 필요한 형식만 골라 쓴다. */
+export interface ReferenceItem {
+  id: string;
+  title: string;
+  certainty?: Certainty;
+  summary?: string;
+  points?: string[];
+  steps?: string[];
+  facts?: ReferenceFact[];
+  phrases?: ReferencePhrase[];
+  caution?: string;
+  links?: ExternalLink[];
+  placeId?: string;
+  sourceIds?: string[];
+}
+
+export interface ReferenceGroup {
+  id: string;
+  label: string;
+  description?: string;
+  items: ReferenceItem[];
+}
+
+export interface ReferenceSection extends SectionBase {
+  type: 'reference';
+  groups: ReferenceGroup[];
+}
+
 export interface GenericSection extends SectionBase {
   type: Exclude<
     SectionType,
-    'cards' | 'grouped-directory' | 'shopping' | 'expense-table' | 'map'
+    | 'cards'
+    | 'grouped-directory'
+    | 'shopping'
+    | 'expense-table'
+    | 'map'
+    | 'reference'
   >;
   data: Record<string, unknown>;
 }
@@ -267,6 +320,7 @@ export type TripSection =
   | ShoppingSection
   | ExpenseSection
   | MapSection
+  | ReferenceSection
   | GenericSection;
 
 export interface ChecklistItem {

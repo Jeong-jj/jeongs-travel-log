@@ -33,10 +33,29 @@ public/data/
 | `shopping` | 구매 목록과 할인 정보 | 구현 |
 | `expense-table` | 예산과 비용 | 구현 |
 | `map` | `placeIds`로 고른 `places`. 지금은 리스트로 표시하고 `coordinates`는 이후 지도 표시에 쓴다 | 리스트만 구현 |
+| `reference` | 결제 방법, 통신, 규정, 현지어 표현처럼 여행 중 찾아보는 참고 정보 | 구현 |
 | `gallery` | 여행 사진. 사진 저장 규칙을 정한 뒤 `record.photoIds`와 연결한다 | 예정 |
 | `journal` | 여행 후 날짜별 또는 전체 후기 | 예정 |
 
 예정 타입은 제목과 설명만 표시되며 `data` 구조는 구현할 때 정한다. `itinerary`와 `checklist`는 고정 탭의 ID라 섹션 `id`로 쓸 수 없다.
+
+## 참고 섹션
+
+`reference` 섹션은 `groups`로 주제를 묶고, 각 항목은 아래 형식 중 필요한 것만 골라 쓴다. 항목마다 형식이 하나 이상 있어야 한다.
+
+| 필드 | 형식 | 화면 |
+| --- | --- | --- |
+| `summary` | 문장 | 본문 |
+| `points` | 문장 배열 | 점 목록 |
+| `steps` | 문장 배열 | 번호 목록 (앱 설정 경로처럼 순서가 있는 것) |
+| `facts` | `{ label, value }` 배열 | 2열 표 (용량, 요금 같은 값) |
+| `phrases` | `{ text, lang?, reading?, meaning }` 배열 | 현지어 원문, 발음, 뜻 |
+| `caution` | 문장 | 강조된 주의 문구 |
+| `links` | 링크 배열 | 외부 링크 |
+
+- `certainty`로 정보의 확실성을 표시한다: `confirmed` 확정, `estimated` 예상, `unverified` 확인 필요. 조사만 하고 공식 확인을 못 한 정보는 `unverified`로 둔다.
+- `sourceIds`, `placeId`는 다른 섹션과 같은 방식으로 검사한다.
+- `phrases[].lang`에 `zh-CN`, `ja` 같은 언어 코드를 적으면 브라우저가 맞는 글꼴과 읽기 방식을 쓴다.
 
 ## 목적지 설정
 

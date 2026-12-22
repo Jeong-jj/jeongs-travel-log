@@ -102,6 +102,19 @@ export const SECTION_PRESETS = [
       placeIds: [],
     }),
   },
+  {
+    id: 'reference',
+    label: '참고',
+    selected: false,
+    build: () => ({
+      id: 'reference',
+      type: 'reference',
+      navLabel: '참고',
+      eyebrow: 'REFERENCE',
+      title: '참고 정보',
+      groups: [],
+    }),
+  },
 ];
 
 const parseDate = (value) => {

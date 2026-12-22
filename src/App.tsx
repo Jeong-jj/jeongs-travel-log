@@ -13,6 +13,7 @@ import { EmptyState } from './components/EmptyState';
 import { EventRecordView } from './components/EventRecordView';
 import { PlaceList } from './components/PlaceList';
 import { SectionHeading } from './components/SectionHeading';
+import { ReferenceView } from './components/ReferenceView';
 import { ThemePicker } from './components/ThemePicker';
 import { TripSelector } from './components/TripSelector';
 import { defaultSealStyle } from './config/destinations';
@@ -30,7 +31,7 @@ import type {
 } from './types/trip';
 import { formatMoney } from './utils/money';
 
-const APP_VERSION = '2.2.1';
+const APP_VERSION = '2.3.0';
 const ITINERARY_ID = 'itinerary';
 const CHECKLIST_ID = 'checklist';
 type BenefitView = 'store' | 'payment';
@@ -379,6 +380,8 @@ const isSectionEmpty = (section: TripSection) => {
       return section.items.length === 0 && !section.summary?.length;
     case 'map':
       return section.placeIds.length === 0;
+    case 'reference':
+      return section.groups.every((group) => group.items.length === 0);
     default:
       return false;
   }
@@ -422,6 +425,8 @@ function SectionView({
       return <ShoppingView section={section} />;
     case 'expense-table':
       return <ExpenseView section={section} />;
+    case 'reference':
+      return <ReferenceView section={section} />;
     case 'map':
       return (
         <>
@@ -481,15 +486,6 @@ function TripHero({ trip }: { trip: TripData }) {
               </span>
             ))}
           </h1>
-          <p>
-            {[
-              formatDateRange(meta.startDate, meta.endDate),
-              `${meta.travelers}명`,
-              meta.subtitle,
-            ]
-              .filter(Boolean)
-              .join(' · ')}
-          </p>
         </div>
         {hero.seal && (
           <div
@@ -505,6 +501,15 @@ function TripHero({ trip }: { trip: TripData }) {
           </div>
         )}
       </div>
+      <p className="hero-line">
+        {[
+          formatDateRange(meta.startDate, meta.endDate),
+          `${meta.travelers}명`,
+          meta.subtitle,
+        ]
+          .filter(Boolean)
+          .join(' · ')}
+      </p>
       <div className="meta-list">
         {hero.facts.map((fact) => {
           const Icon = fact.icon === 'budget' ? WalletCards : Plane;

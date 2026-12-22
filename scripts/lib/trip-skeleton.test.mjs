@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import Ajv2020 from 'ajv/dist/2020.js';
 import {
+  SECTION_PRESETS,
   buildIndexEntry,
   buildTrip,
   formatDateLabel,
@@ -114,4 +117,19 @@ test('목록 항목은 여행 메타와 일치하고 빈 부제는 생략한다'
     tags: ['오사카'],
     dataPath: 'trips/osaka-2027.json',
   });
+});
+
+test('모든 섹션 프리셋으로 만든 뼈대가 스키마를 통과한다', () => {
+  const schema = JSON.parse(
+    readFileSync(new URL('../../schemas/trip.schema.json', import.meta.url)),
+  );
+  const validate = new Ajv2020({ allErrors: true, strict: true }).compile(
+    schema,
+  );
+  const trip = buildTrip({
+    ...input,
+    sectionIds: SECTION_PRESETS.map((preset) => preset.id),
+  });
+  assert.equal(trip.sections.length, SECTION_PRESETS.length);
+  assert.equal(validate(trip), true, JSON.stringify(validate.errors));
 });
