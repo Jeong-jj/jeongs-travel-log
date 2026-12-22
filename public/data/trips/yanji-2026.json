@@ -1,0 +1,974 @@
+{
+  "schemaVersion": 1,
+  "id": "yanji-2026",
+  "meta": {
+    "title": "연길(연변) 나홀로 3박4일",
+    "subtitle": "첫 중국 본토와 백두산 투어",
+    "destination": "연길",
+    "country": "CN",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-26",
+    "timezone": "Asia/Shanghai",
+    "locale": "ko-KR",
+    "travelers": 1,
+    "status": "planning",
+    "tags": ["연길", "연변", "백두산", "겨울", "온천"]
+  },
+  "hero": {
+    "eyebrow": "YANJI TRIP PLANNER",
+    "headline": ["연길", "3박 4일"],
+    "seal": {
+      "primary": "延吉",
+      "secondary": "YANJI"
+    },
+    "facts": [
+      {
+        "id": "arrival",
+        "icon": "arrival",
+        "label": "12/23 14:30 도착"
+      },
+      {
+        "id": "departure",
+        "icon": "departure",
+        "label": "12/26 18:30 출발"
+      },
+      {
+        "id": "budget-total",
+        "icon": "budget",
+        "label": "예상 ₩788,683"
+      }
+    ],
+    "accommodation": {
+      "name": "CHEERMAY Hotel (Yanji Yanbian University Xishichang)",
+      "detail": "3박 · 1인 · 아고다 예약",
+      "address": "Tuanjie Road 79-2-2 No, 연변, 중국",
+      "checkIn": "12/23 14:00",
+      "checkOut": "12/26 12:00",
+      "amount": {
+        "amount": 86728,
+        "currency": "KRW",
+        "display": "₩86,728"
+      }
+    }
+  },
+  "itinerary": [
+    {
+      "id": "day-1",
+      "date": "2026-12-23",
+      "dateLabel": "12/23 수",
+      "title": "DAY 1 · 출국 / 연길 시내",
+      "events": [
+        {
+          "id": "day-1-event-1",
+          "timeLabel": "오전",
+          "title": "수원 → 인천공항 T2",
+          "description": "이동 수단과 소요 시간 확인 필요"
+        },
+        {
+          "id": "day-1-event-2",
+          "timeLabel": "13:05",
+          "title": "인천 T2 출발",
+          "description": "대한항공 KE117 · 기내 10kg · 위탁 23kg"
+        },
+        {
+          "id": "day-1-event-3",
+          "timeLabel": "14:30",
+          "title": "연길 차오양촨공항 도착",
+          "description": "현지 시간 기준 (한국보다 1시간 느림) · 입국 수속"
+        },
+        {
+          "id": "day-1-event-4",
+          "timeLabel": "16:00 전후",
+          "title": "CHEERMAY Hotel 체크인",
+          "description": "체크인 14:00부터 · 공항 도착 후 16:00 전후 도착 예상"
+        },
+        {
+          "id": "day-1-event-5",
+          "timeLabel": "저녁",
+          "title": "냉면과 동북요리, 연변대학 간판 거리",
+          "description": "연변대학 왕홍벽(네온 간판 거리) 야간 산책 · 음식 후보는 먹거리 탭"
+        }
+      ],
+      "state": "도착 + 시내 산책"
+    },
+    {
+      "id": "day-2",
+      "date": "2026-12-24",
+      "dateLabel": "12/24 목",
+      "title": "DAY 2 · 용정 / 명동 / 도문",
+      "events": [
+        {
+          "id": "day-2-event-1",
+          "timeLabel": "종일",
+          "title": "용정·명동·도문 역사투어 (미확정)",
+          "description": "모객 확인 필요 · 상품 후보와 취소 시 대안은 관광 탭"
+        },
+        {
+          "id": "day-2-event-2",
+          "timeLabel": "저녁",
+          "title": "연길 복귀, 저녁 식사",
+          "description": "투어 복귀 시간 확인 후 결정"
+        }
+      ],
+      "state": "역사투어 미확정"
+    },
+    {
+      "id": "day-3",
+      "date": "2026-12-25",
+      "dateLabel": "12/25 금",
+      "title": "DAY 3 · 백두산 북파",
+      "events": [
+        {
+          "id": "day-3-event-1",
+          "timeLabel": "07:20",
+          "title": "백두산 북파 데이투어 집합",
+          "description": "한송투어(마이리얼트립 차이나) · 집합 장소는 바우처 확인 · 최종 확정 바우처 확인 필요"
+        },
+        {
+          "id": "day-3-event-2",
+          "timeLabel": "종일",
+          "title": "백두산 북파",
+          "description": "천지(정상 차량 운행과 기상에 따라) · 장백폭포 · 취룡온천 · 녹연담 · 소천지 · 지하삼림"
+        },
+        {
+          "id": "day-3-event-3",
+          "timeLabel": "저녁",
+          "title": "연길 복귀, 저녁 식사",
+          "description": "전날 밤과 당일 아침에 정상 예보와 개방 공지 확인"
+        }
+      ],
+      "state": "투어 예약 접수"
+    },
+    {
+      "id": "day-4",
+      "date": "2026-12-26",
+      "dateLabel": "12/26 토",
+      "title": "DAY 4 · 시장 / 박물관 / 귀국",
+      "events": [
+        {
+          "id": "day-4-event-0",
+          "timeLabel": "12:00 전",
+          "title": "CHEERMAY Hotel 체크아웃",
+          "description": "체크아웃 12:00 · 공항 가기 전 짐 보관 가능 여부 확인 필요"
+        },
+        {
+          "id": "day-4-event-1",
+          "timeLabel": "오전",
+          "title": "수상시장 · 서시장",
+          "description": "수상시장은 아침 방문 우선 · 실제 영업시간 확인 필요"
+        },
+        {
+          "id": "day-4-event-2",
+          "timeLabel": "오후",
+          "title": "연변박물관, 점심",
+          "description": "예약·휴관·여권 입장 확인 · 여유 있으면 온천 또는 마사지(선택, 공항 이동 우선)"
+        },
+        {
+          "id": "day-4-event-3",
+          "timeLabel": "16:00 전후",
+          "title": "연길 차오양촨공항 도착 목표",
+          "description": "마지막 날 일정보다 공항 이동을 우선"
+        },
+        {
+          "id": "day-4-event-4",
+          "timeLabel": "18:30",
+          "title": "연길 출발",
+          "description": "제주항공 7C8904 · 기내 10kg · 위탁 15kg"
+        },
+        {
+          "id": "day-4-event-5",
+          "timeLabel": "22:05",
+          "title": "인천 T1 도착",
+          "description": "한국 시간 · 수원행 막차와 대체 교통 확인 필요"
+        }
+      ],
+      "state": "16시 공항 도착 목표"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sights",
+      "type": "cards",
+      "navLabel": "관광",
+      "eyebrow": "PLACES",
+      "title": "관광 포인트",
+      "items": [
+        {
+          "id": "sight-baekdu-north",
+          "title": "백두산 북파 (최우선)",
+          "description": "천지(天池) · 장백폭포(长白瀑布) · 취룡온천(聚龙温泉) · 녹연담(绿渊潭) · 소천지(小天池) · 지하삼림(地下森林). 천지가 보이지 않아도 북파는 반드시 방문. 천지 정상만 폐쇄되는 경우와 북파 전체 폐쇄를 구분해 확인"
+        },
+        {
+          "id": "sight-baekdu-tour",
+          "title": "12/25 북파 데이투어 (예약 접수)",
+          "description": "한송투어(마이리얼트립 차이나). 전용차량 · 한국어 가이드 · 기사·가이드 팁 · 일정 입장료 · 관광지 셔틀 · 천지 정상 차량 포함. 식사 · 보험 · 개인비용 불포함. 천지 관람 불가 시 80위안 환불 명시, 북파 전체 폐쇄 시 환불 조건은 확인 필요. 최소 4인, 모객 미달 시 전액 환불"
+        },
+        {
+          "id": "sight-history-3",
+          "title": "역사투어 후보 3 · 기존 1순위 (표시가 102,400원)",
+          "description": "비암산·일송정 직접 방문(전동차) · 해란강·용문교 · 용정 우물 · 3.13 열사묘지 · 15만원 탈취사건 기념비 · 명동 · 도문광장·87번 경계표지. 열사묘지와 기념비는 출입 제한 가능, 전동차 운행 확인 필수. 안내 시간 합산 약 9.5시간 + 복귀 시간, 점심 별도일 수 있음"
+        },
+        {
+          "id": "sight-history-1",
+          "title": "역사투어 후보 1 (표시가 96,703원)",
+          "description": "도문 국경·남양 조망 · 용정 우물 · 해란강 · 명동 윤동주 생가·학교 · 15만원 탈취사건 기념비 · 냉면·꿔바로우 점심. 간결한 역사 코스"
+        },
+        {
+          "id": "sight-history-2",
+          "title": "역사투어 후보 2 (표시가 110,339원)",
+          "description": "용정 우물 · 일본영사관 외관 · 일송정 조망 · 명동 · 백년촌 · G331 아리랑 음악도로 · 도문 · 연변대학. 일정은 풍부하지만 백년촌 막걸리 체험은 5/1 ~ 10/7만 운영"
+        },
+        {
+          "id": "sight-history-4",
+          "title": "역사투어 후보 4 (표시가 146,370원)",
+          "description": "도문 · 훈춘 · 방천 · 용호각에서 중·러·북 접경 조망. 약 11.5시간, 차량 이동 약 6시간. 역사 코스와 성격이 다르고 시정에 따라 만족도 차이"
+        },
+        {
+          "id": "sight-alternatives",
+          "title": "역사투어 취소 시 대안",
+          "description": "용정·명동·도문 택시 대절 또는 개별 교통(비용·운영시간·접경 출입 조건 확인) · 돈화 육정산(敦化六鼎山) 5A 관광지: 금정대불·정각사·청조 관련 전시·발해 고분, 연길서역 고속철 약 40분, 총 4만 ~ 6만원(이전 추정, 확인 필요) · 용정 비암산 온천 + 명동마을. 설령(雪岭)·노리커호(老里克湖)는 후순위"
+        },
+        {
+          "id": "sight-city",
+          "title": "연길 시내",
+          "description": "수상시장(水上市场, 아침 우선) · 서시장(西市场, 식재료·간식·기념품) · 연변대학 왕홍벽(야간 네온 간판 거리) · 연변박물관(延边博物馆, 예약·휴관·여권 확인) · 마지막 날 여유에 따라 온천 또는 마사지"
+        }
+      ],
+      "description": "지도 링크는 확인 후 추가"
+    },
+    {
+      "id": "transport",
+      "type": "cards",
+      "navLabel": "교통",
+      "eyebrow": "TRANSIT",
+      "title": "교통",
+      "items": [
+        {
+          "id": "transport-outbound",
+          "title": "출국 · 12/23 대한항공 KE117",
+          "description": "인천 T2 13:05 → 연길 14:30 (2시간 25분) · 기내 10kg · 위탁 23kg"
+        },
+        {
+          "id": "transport-return",
+          "title": "귀국 · 12/26 제주항공 7C8904",
+          "description": "연길 18:30 → 인천 T1 22:05 (2시간 35분) · 기내 10kg · 위탁 15kg. 롱패딩·겨울 신발 착용 탑승 전제로 15kg면 충분할 것으로 예상"
+        },
+        {
+          "id": "transport-ticket",
+          "title": "항공권 (결제 완료 269,555원)",
+          "description": "알리익스프레스 여행, 각 편도 항공권 조합 상품. 변경·환불은 각 항공권 규정을 따름. 발권 완료 이메일, 양쪽 예약번호, 전자항공권 확인 필요"
+        },
+        {
+          "id": "transport-time",
+          "title": "시간대",
+          "description": "시각은 모두 각 공항 현지 시간. 중국은 한국보다 1시간 느림"
+        },
+        {
+          "id": "transport-baekdu-free",
+          "title": "백두산 자유여행 대안 (투어 취소 시)",
+          "description": "연길서역 → 고속철 → 장백산역 → 북파 집결센터 → 공식 관광버스. 경로·비용·확인할 점은 참고 탭"
+        },
+        {
+          "id": "transport-home",
+          "title": "귀국 후 인천 T1 → 수원",
+          "description": "22:05 도착 기준 수원행 막차와 대체 교통 확인 필요"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "type": "cards",
+      "navLabel": "먹거리",
+      "eyebrow": "FOOD",
+      "title": "먹고 싶은 음식",
+      "description": "식당은 확인 후 추가",
+      "items": [
+        {
+          "id": "food-1",
+          "title": "연길냉면 · 延吉冷面",
+          "description": "지역 대표 음식"
+        },
+        {
+          "id": "food-2",
+          "title": "국밥 · 汤饭",
+          "description": "조선족 음식"
+        },
+        {
+          "id": "food-3",
+          "title": "양꼬치 · 羊肉串",
+          "description": "술과 함께. 꼬치 최소 주문량 확인"
+        },
+        {
+          "id": "food-4",
+          "title": "꿔바로우 · 锅包肉",
+          "description": "단품 주문에 적합"
+        },
+        {
+          "id": "food-5",
+          "title": "장골두 (돼지뼈 간장조림) · 酱骨头",
+          "description": "동북요리. 양 확인"
+        },
+        {
+          "id": "food-6",
+          "title": "철과돈 (철솥찜) · 铁锅炖",
+          "description": "혼자 먹기에는 양이 많을 수 있어 후순위"
+        },
+        {
+          "id": "food-7",
+          "title": "산채백육 (절임배추 돼지고기) · 酸菜白肉",
+          "description": "동북 겨울 음식. 양 확인"
+        },
+        {
+          "id": "food-8",
+          "title": "소계돈마고 (닭고기 버섯조림) · 小鸡炖蘑菇",
+          "description": "동북요리. 양이 많을 수 있음"
+        },
+        {
+          "id": "food-9",
+          "title": "지삼선 (가지·감자·피망 볶음) · 地三鲜",
+          "description": "곁들임. 단품 주문에 적합"
+        },
+        {
+          "id": "food-10",
+          "title": "살저채 (돼지고기·순대 등) · 杀猪菜",
+          "description": "동북요리. 양 확인"
+        },
+        {
+          "id": "food-11",
+          "title": "류육단 (튀긴 돼지고기 볶음) · 溜肉段",
+          "description": "동북요리. 단품 주문에 적합"
+        },
+        {
+          "id": "food-12",
+          "title": "장돈강어 (생선 간장조림) · 酱炖江鱼",
+          "description": "동북요리. 양이 많을 수 있음"
+        },
+        {
+          "id": "food-13",
+          "title": "대랍피 (전분피 무침) · 大拉皮",
+          "description": "냉채. 단품 주문에 적합"
+        },
+        {
+          "id": "food-14",
+          "title": "채단자 (채소 소 옥수수떡) · 菜团子",
+          "description": "간식"
+        },
+        {
+          "id": "food-15",
+          "title": "설의두사 (팥소 튀김 디저트) · 雪衣豆沙",
+          "description": "디저트"
+        },
+        {
+          "id": "food-16",
+          "title": "건변견용 (번데기 볶음) · 干煸茧蛹",
+          "description": "취향에 따라"
+        },
+        {
+          "id": "food-17",
+          "title": "구운 냉면 · 烤冷面",
+          "description": "길거리 간식. 시장·대학가"
+        },
+        {
+          "id": "food-18",
+          "title": "얼린 배 · 冻梨",
+          "description": "겨울 간식. 시장"
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "type": "shopping",
+      "navLabel": "쇼핑",
+      "eyebrow": "SHOPPING",
+      "title": "쇼핑",
+      "shoppingList": [
+        {
+          "id": "shopping-baijiu",
+          "store": "현지 상점",
+          "item": "백주 (분주 玻汾, 서봉주 西凤酒 등)",
+          "criteria": "주류 면세 한도와 항공 위험물 규정 출국 전 확인"
+        },
+        {
+          "id": "shopping-spice",
+          "store": "현지 상점",
+          "item": "쯔란·바비큐 양념",
+          "criteria": "포장 제품"
+        },
+        {
+          "id": "shopping-snack",
+          "store": "현지 상점",
+          "item": "포장 간식",
+          "criteria": "육류·생과일·견과류·건조 버섯 등은 검역 조건 확인"
+        }
+      ],
+      "description": "최소화, 마음에 드는 것만"
+    },
+    {
+      "id": "budget",
+      "type": "expense-table",
+      "navLabel": "예산",
+      "eyebrow": "BUDGET",
+      "title": "확정·예상 비용",
+      "items": [
+        {
+          "id": "expense-flight",
+          "category": "항공권 (결제 완료)",
+          "description": "KE117 + 7C8904 · 할인 19,500원 적용",
+          "amount": {
+            "amount": 269555,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩269,555"
+        },
+        {
+          "id": "expense-baekdu",
+          "category": "백두산 투어 (예약 접수)",
+          "description": "성인 156,000원 중 포인트 56,000원 사용",
+          "amount": {
+            "amount": 100000,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩100,000"
+        },
+        {
+          "id": "expense-lodging",
+          "category": "숙소 3박 (예약 완료)",
+          "description": "CHEERMAY Hotel · 12/23 ~ 26",
+          "amount": {
+            "amount": 86728,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩86,728"
+        },
+        {
+          "id": "expense-history",
+          "category": "역사투어 (예상)",
+          "description": "후보 3 표시가 기준 · 1인 최종가 확인 필요",
+          "amount": {
+            "amount": 102400,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩102,400"
+        },
+        {
+          "id": "expense-food",
+          "category": "식비·주류 (예상)",
+          "description": "한 끼 메뉴 1 ~ 2개와 술",
+          "amount": {
+            "amount": 110000,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩110,000"
+        },
+        {
+          "id": "expense-transport",
+          "category": "현지 교통 (예상)",
+          "description": "시내 이동",
+          "amount": {
+            "amount": 30000,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩30,000"
+        },
+        {
+          "id": "expense-spa",
+          "category": "온천·관광 (예상)",
+          "description": "선택",
+          "amount": {
+            "amount": 40000,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩40,000"
+        },
+        {
+          "id": "expense-shopping",
+          "category": "쇼핑 (예상)",
+          "description": "선택적",
+          "amount": {
+            "amount": 30000,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩30,000"
+        },
+        {
+          "id": "expense-sim",
+          "category": "유심·보험 (예상)",
+          "description": "구매·가입 여부 확인 필요",
+          "amount": {
+            "amount": 20000,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩20,000"
+        }
+      ],
+      "description": "포인트 사용분 제외 실지출",
+      "summary": [
+        {
+          "id": "budget-sum-total",
+          "label": "총 예상",
+          "value": "₩788,683"
+        },
+        {
+          "id": "budget-sum-paid",
+          "label": "결제 완료·접수",
+          "value": "₩456,283"
+        },
+        {
+          "id": "budget-sum-left",
+          "label": "남은 예상",
+          "value": "₩332,400"
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "type": "map",
+      "navLabel": "장소",
+      "eyebrow": "PLACES",
+      "title": "저장한 장소",
+      "placeIds": []
+    },
+    {
+      "id": "reference",
+      "type": "reference",
+      "navLabel": "참고",
+      "eyebrow": "REFERENCE",
+      "title": "참고 정보",
+      "description": "출국 전·현지에서 확인",
+      "groups": [
+        {
+          "id": "ref-lodging",
+          "label": "숙소",
+          "items": [
+            {
+              "id": "ref-hotel",
+              "title": "CHEERMAY Hotel",
+              "certainty": "confirmed",
+              "facts": [
+                {
+                  "label": "체크인",
+                  "value": "12/23 (수) 14:00"
+                },
+                {
+                  "label": "체크아웃",
+                  "value": "12/26 (토) 12:00"
+                },
+                {
+                  "label": "주소",
+                  "value": "Tuanjie Road 79-2-2 No, 연변"
+                }
+              ],
+              "points": [
+                "예약 확정서와 전자 영수증은 아고다 앱에서 받을 수 있음"
+              ],
+              "links": [
+                {
+                  "label": "아고다 숙소 페이지",
+                  "href": "https://www.agoda.com/sh-app/nJIyZOS5czy",
+                  "kind": "reservation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ref-baekdu",
+          "label": "백두산",
+          "description": "투어가 취소될 때만 자유여행 대안을 조사한다",
+          "items": [
+            {
+              "id": "ref-baekdu-weather",
+              "title": "개방 여부와 날씨 판단",
+              "certainty": "unverified",
+              "points": [
+                "정상 풍속 · 돌풍 · 강설 · 시정 · 운행 공지를 중심으로 확인",
+                "12/23에 최신 예보 확인, 24일 밤과 25일 아침에 공식 개방 공지 재확인",
+                "이전 조사의 예보와 강수확률은 현재 예보가 아니며 정상 고도 반영 여부도 불명",
+                "과거 폐쇄 사례 자료가 부족해 천지 개방 확률은 산출할 수 없음"
+              ],
+              "caution": "천지 정상만 폐쇄되는 경우와 북파 전체 폐쇄를 구분할 것"
+            },
+            {
+              "id": "ref-baekdu-free-route",
+              "title": "자유여행 대안 경로 (투어 취소 시)",
+              "certainty": "unverified",
+              "steps": [
+                "연길 시내 → 연길서역(延吉西站), 택시",
+                "연길서역 → 장백산역(长白山站), 고속철도 (12306 또는 Trip.com). 직통편 여부와 환승 필요 여부부터 확인",
+                "장백산역 → 북파 관광객 집결센터(长白山北景区游客集散中心), 택시 또는 공식 교통편",
+                "공식 관광버스로 북파 입장, 내부 셔틀과 정상 차량 이용",
+                "역순으로 연길 복귀"
+              ],
+              "points": [
+                "첫차·막차, 입장 가능 시간, 최종 하산 차량, 역 이동 여유시간을 함께 검토",
+                "당일치기가 불가능하면 차량 대절 등 검토",
+                "기존 추정 비용 10.4만 ~ 13.4만원. 열차 시간과 요금은 미확인"
+              ]
+            },
+            {
+              "id": "ref-baekdu-fees",
+              "title": "입장 관련 비용 (이전 조사 참고값)",
+              "certainty": "estimated",
+              "facts": [
+                {
+                  "label": "북파 입장권",
+                  "value": "105위안"
+                },
+                {
+                  "label": "집결센터 왕복버스",
+                  "value": "35위안"
+                },
+                {
+                  "label": "내부 셔틀",
+                  "value": "85위안"
+                },
+                {
+                  "label": "천지 정상 왕복 차량",
+                  "value": "80위안"
+                },
+                {
+                  "label": "합계 (정상 미운행 시 225위안)",
+                  "value": "305위안"
+                }
+              ],
+              "points": [
+                "실제 동절기 요금과 환불 조건 재확인",
+                "예매: 위챗 미니프로그램 长白山景区官方平台 (이전 조사의 명칭, 재확인 필요)",
+                "여권 실명 예약. 외국 카드 연동 위챗페이 결제 가능 여부와 현장 구매 대안 확인"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ref-payment",
+          "label": "결제",
+          "description": "알리페이 주력, 위챗페이 보조, 비상 현금",
+          "items": [
+            {
+              "id": "ref-pay-plan",
+              "title": "결제 수단 구성",
+              "certainty": "unverified",
+              "points": [
+                "알리페이 + 위챗페이에 해외결제 가능 한국 신용카드 등록. 한국에서 인증·등록 완료 권장",
+                "비상 현금 300위안 내외",
+                "실물 카드와 해외 ATM 출금이 되는 체크카드도 준비",
+                "현지 도착 후 모바일 결제를 소액으로 먼저 테스트"
+              ],
+              "caution": "해외 카드 연동 결제는 일반 상점에서는 되지만 개인 송금 QR, 일부 택시·노점, 미니프로그램에서는 실패할 수 있음"
+            },
+            {
+              "id": "ref-pay-wechat",
+              "title": "위챗페이 카드 등록",
+              "certainty": "unverified",
+              "summary": "위챗페이는 별도 앱이 아니라 WeChat 안의 기능. 한국 번호 +82로 가입한다",
+              "steps": [
+                "나(Me) → 서비스(Services) → 지갑(Wallet) → 은행 카드(Bank Cards) → 카드 추가",
+                "해외 결제 가능한 카드 등록, 여권 정보·얼굴 인증을 요구하면 진행",
+                "결제 비밀번호 6자리 설정"
+              ],
+              "points": [
+                "서비스 메뉴가 안 보이면 설정 → 일반 → 도구 → WeChat Pay 활성화 경로 확인 (버전·계정별 차이, 실제 화면 미검증)",
+                "결제: 내 QR·바코드를 보여주거나, 가게 QR을 스캔해 금액 입력. 해외 카드 연동 시 위안화 충전 불필요"
+              ],
+              "links": [
+                {
+                  "label": "WeChat (App Store)",
+                  "href": "https://apps.apple.com/kr/app/wechat/id414478124",
+                  "kind": "official"
+                }
+              ]
+            },
+            {
+              "id": "ref-pay-fee",
+              "title": "수수료",
+              "certainty": "unverified",
+              "facts": [
+                {
+                  "label": "1회 200위안 이하",
+                  "value": "자체 수수료 면제"
+                },
+                {
+                  "label": "200위안 초과",
+                  "value": "전체 금액의 3%"
+                }
+              ],
+              "points": [
+                "최신 정책과 카드사 해외결제 수수료는 실제 결제 화면에서 확인"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ref-network",
+          "label": "통신",
+          "items": [
+            {
+              "id": "ref-sim",
+              "title": "유심·eSIM (매일 5GB)",
+              "certainty": "unverified",
+              "points": [
+                "차이나유니콤·모바일 안심 다중망 표시 상품. 5G/4G, 핫스팟, 소진 후 저속 무제한, 통화·문자 불가",
+                "상품 설명상 VPN 없이 구글·네이버·카카오톡 사용 가능 (로밍 경유 방식일 가능성, 저속 속도·백두산 수신 품질 미확인)",
+                "현지 00시 기준으로 일수를 셈. 12/23 ~ 26 현지 4일을 모두 포함하도록 구매",
+                "하루 일반 사용량 추정 0.5 ~ 1.4GB",
+                "실제 구매 여부와 최종 옵션 확인 필요"
+              ],
+              "caution": "중국 본토망과 호텔 와이파이에서는 해외 서비스가 막힐 수 있음. 여행 자료는 오프라인으로 저장"
+            },
+            {
+              "id": "ref-iphone",
+              "title": "아이폰 설정",
+              "steps": [
+                "한국 회선은 유지 (인증 문자 수신용)",
+                "한국 회선 데이터 로밍 끄기",
+                "셀룰러 데이터를 여행 회선으로 선택, 상품 안내대로 데이터 로밍 켜기",
+                "셀룰러 데이터 전환 허용 끄기"
+              ],
+              "caution": "한국 회선 통화 로밍 요금 주의. eSIM 설치 시점과 개통 시점을 구분"
+            },
+            {
+              "id": "ref-chatgpt",
+              "title": "ChatGPT 사용",
+              "certainty": "unverified",
+              "summary": "중국 본토와 홍콩은 지원 지역이 아니어서 로밍 상품으로도 이용이 보장되지 않음. 계정 제한 위험이 있으니 필요한 자료는 미리 오프라인으로 저장"
+            }
+          ]
+        },
+        {
+          "id": "ref-gear",
+          "label": "보조배터리·방한",
+          "items": [
+            {
+              "id": "ref-battery",
+              "title": "보조배터리",
+              "certainty": "unverified",
+              "facts": [
+                {
+                  "label": "10,000mAh",
+                  "value": "약 37Wh"
+                },
+                {
+                  "label": "20,000mAh",
+                  "value": "약 74Wh"
+                },
+                {
+                  "label": "26,800mAh",
+                  "value": "약 99Wh"
+                }
+              ],
+              "points": [
+                "3.7V 기준 환산. 실제 제품의 Wh 표기를 우선",
+                "위탁 금지, 기내 휴대. 100Wh 이하 권장, 160Wh 초과 금지",
+                "제주항공 이전 조사: 최대 2개, 기내 사용·충전 금지, 개별 지퍼백·단자 절연, 선반 대신 손 닿는 곳 보관",
+                "대한항공 최신 수량·용량 규정은 별도 확인",
+                "추천: 20,000mAh 1개. 추위에 빨리 닳으니 패딩 안주머니에 보관"
+              ],
+              "caution": "핫팩과 직접 닿게 두지 말 것. 파손·팽창·리콜 제품은 반입 금지",
+              "links": [
+                {
+                  "label": "제주항공 운송 제한 안내",
+                  "href": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+                  "kind": "official"
+                }
+              ],
+              "sourceIds": ["jejuair-transport-limit"]
+            },
+            {
+              "id": "ref-winter",
+              "title": "방한 준비",
+              "points": [
+                "방한복 · 방한화 · 장갑 · 모자 · 넥워머 · 핫팩",
+                "귀국 위탁 15kg 기준이므로 롱패딩과 겨울 신발은 입고 탑승"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ref-food",
+          "label": "혼밥",
+          "items": [
+            {
+              "id": "ref-food-phrases",
+              "title": "주문할 때 쓰는 중국어",
+              "certainty": "confirmed",
+              "phrases": [
+                {
+                  "text": "我一个人吃饭。",
+                  "lang": "zh-CN",
+                  "reading": "wǒ yí ge rén chī fàn",
+                  "meaning": "혼자 먹어요."
+                },
+                {
+                  "text": "有小份吗？",
+                  "lang": "zh-CN",
+                  "reading": "yǒu xiǎo fèn ma",
+                  "meaning": "작은 사이즈 있나요?"
+                },
+                {
+                  "text": "可以点半份吗？",
+                  "lang": "zh-CN",
+                  "reading": "kěyǐ diǎn bàn fèn ma",
+                  "meaning": "반 접시 주문 가능한가요?"
+                },
+                {
+                  "text": "这个菜一个人吃会不会太多？",
+                  "lang": "zh-CN",
+                  "reading": "zhège cài yí ge rén chī huì bu huì tài duō",
+                  "meaning": "혼자 먹기 너무 많나요?"
+                },
+                {
+                  "text": "来一碗米饭。",
+                  "lang": "zh-CN",
+                  "reading": "lái yì wǎn mǐfàn",
+                  "meaning": "밥 한 공기 주세요."
+                },
+                {
+                  "text": "最少要点多少串？",
+                  "lang": "zh-CN",
+                  "reading": "zuìshǎo yào diǎn duōshao chuàn",
+                  "meaning": "꼬치 최소 몇 개 주문해야 하나요?"
+                }
+              ]
+            },
+            {
+              "id": "ref-food-portion",
+              "title": "양과 주문",
+              "points": [
+                "냉면·국밥은 1인분, 꼬치는 개수 단위 (최소 주문량 확인)",
+                "일반 동북요리는 혼자 주문할 수 있어도 접시가 큼",
+                "단품에 적합: 꿔바로우 · 지삼선 · 류육단 · 대랍피 · 번데기",
+                "양 확인: 장골두 · 산채백육 · 살저채. 특히 많음: 닭 버섯조림 · 생선조림 · 철과돈"
+              ]
+            },
+            {
+              "id": "ref-food-price",
+              "title": "한 끼 예상 가격 (추정)",
+              "certainty": "estimated",
+              "facts": [
+                {
+                  "label": "냉면 + 소량 꿔바로우",
+                  "value": "40 ~ 65위안"
+                },
+                {
+                  "label": "꼬치 8 ~ 12개 + 맥주",
+                  "value": "50 ~ 90위안"
+                },
+                {
+                  "label": "장골두 + 맥주",
+                  "value": "50 ~ 80위안"
+                },
+                {
+                  "label": "지삼선 + 밥 + 맥주",
+                  "value": "30 ~ 50위안"
+                },
+                {
+                  "label": "류육단 + 밥 + 맥주",
+                  "value": "40 ~ 65위안"
+                },
+                {
+                  "label": "산채백육 + 밥",
+                  "value": "35 ~ 60위안"
+                },
+                {
+                  "label": "국밥",
+                  "value": "20 ~ 35위안"
+                },
+                {
+                  "label": "번데기 + 맥주",
+                  "value": "35 ~ 60위안"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ref-safety",
+          "label": "안전",
+          "items": [
+            {
+              "id": "ref-border",
+              "title": "북중 접경 지역",
+              "caution": "공식 관광구역만 방문. 군사시설과 경비인력 촬영 금지, 제한구역 접근 금지"
+            },
+            {
+              "id": "ref-holiday",
+              "title": "운영일",
+              "certainty": "unverified",
+              "points": [
+                "중국에서 크리스마스는 법정 공휴일이 아님. 26일은 토요일",
+                "시설별 동절기 운영과 임시휴무는 따로 확인"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checklistItems": [
+    {
+      "id": "yanji-ticket-check",
+      "label": "항공권 양쪽 발권, 예약번호, 여권 영문명 확인"
+    },
+    {
+      "id": "yanji-baekdu-voucher",
+      "label": "백두산 투어 확정 바우처와 07:20 집합 장소"
+    },
+    {
+      "id": "yanji-baekdu-refund",
+      "label": "북파 전체 폐쇄 시 환불 조건"
+    },
+    {
+      "id": "yanji-history-tour",
+      "label": "24일 역사투어 확정 또는 대체 일정 결정"
+    },
+    {
+      "id": "yanji-entry-rules",
+      "label": "중국 입국 요건과 입국신고 공식 확인"
+    },
+    {
+      "id": "yanji-alipay",
+      "label": "알리페이 가입, 여권 인증, 카드 등록"
+    },
+    {
+      "id": "yanji-wechat",
+      "label": "위챗 가입과 위챗페이 카드 등록"
+    },
+    {
+      "id": "yanji-atm-card",
+      "label": "해외 ATM 출금 체크카드와 실물 카드"
+    },
+    {
+      "id": "yanji-offline",
+      "label": "고덕지도·번역 앱, 중국어 주소·바우처·계획 오프라인 저장"
+    },
+    {
+      "id": "yanji-winter-gear",
+      "label": "방한복·방한화·장갑·모자·넥워머"
+    },
+    {
+      "id": "yanji-baggage-15kg",
+      "label": "귀국 위탁 15kg 기준 짐 점검"
+    },
+    {
+      "id": "yanji-baekdu-forecast",
+      "label": "백두산 정상 예보와 개방 공지 (24일 밤, 25일 아침)"
+    },
+    {
+      "id": "yanji-home-transit",
+      "label": "귀국 인천 T1 22:05 도착 후 수원 교통"
+    },
+    {
+      "id": "yanji-pay-test",
+      "label": "현지 도착 후 모바일 결제 소액 테스트"
+    }
+  ],
+  "sources": [
+    {
+      "id": "jejuair-transport-limit",
+      "title": "제주항공 운송 제한 품목 안내",
+      "url": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+      "publisher": "제주항공",
+      "sourceType": "official"
+    }
+  ]
+}

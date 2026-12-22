@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "defaultTripId": "fukuoka-2026",
+  "defaultTripId": "yanji-2026",
   "trips": [
     {
       "id": "fukuoka-2026",
@@ -11,6 +11,16 @@
       "status": "completed",
       "tags": ["후쿠오카", "히타", "다자이후", "미야지다케"],
       "dataPath": "trips/fukuoka-2026.json"
+    },
+    {
+      "id": "yanji-2026",
+      "title": "연길(연변) 나홀로 3박4일",
+      "subtitle": "첫 중국 본토와 백두산 투어",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-26",
+      "status": "planning",
+      "tags": ["연길", "연변", "백두산", "겨울", "온천"],
+      "dataPath": "trips/yanji-2026.json"
     }
   ]
 }
