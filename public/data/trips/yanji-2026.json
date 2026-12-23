@@ -97,11 +97,23 @@
           "id": "day-1-event-5",
           "timeLabel": "저녁",
           "title": "첫 끼 · 满兴咱妈烀饼铁锅炖",
-          "description": "동북식 철솥 찜과 烀饼 · 연길공원 근처",
+          "description": "排骨烀饼锅(갈비 烀饼 솥) + 冰川啤酒 · 105위안",
           "placeId": "place-manxing",
           "record": {
             "status": "visited",
-            "note": "도착 첫날 저녁으로 방문"
+            "note": "원래 여러 명이 먹는 메뉴인데 혼자 주문하니 직원이 조금 할인해 준 듯. 메뉴판 기준 갈비 1근 129위안",
+            "expenseIds": ["expense-day1-food"]
+          }
+        },
+        {
+          "id": "day-1-event-7",
+          "timeLabel": "19:15",
+          "title": "루이싱커피(luckin) · 버터 라떼",
+          "description": "小黄油拿铁 아이스 · 19위안",
+          "record": {
+            "status": "visited",
+            "actualTimeLabel": "19:15",
+            "expenseIds": ["expense-day1-food"]
           }
         },
         {
@@ -336,8 +348,13 @@
         {
           "id": "food-manxing",
           "title": "满兴咱妈烀饼铁锅炖 · 12/23 첫 저녁",
-          "description": "동북요리 철솥 찜(铁锅炖) 전문, 체인점. 다중뎬핑 4.5 · 1인 약 44위안 · 09:30 ~ 21:30 · 연길공원 근처",
+          "description": "동북요리 烀饼锅 전문 체인. 12/23 排骨烀饼锅(갈비)와 冰川啤酒로 105위안. 메뉴는 여러 명 기준(갈비 1근 129 · 2근 159 · 3근 199위안)이라 혼자면 1근이 적당. 다중뎬핑 4.5 · 09:30 ~ 21:30 · 연길공원 근처",
           "placeId": "place-manxing"
+        },
+        {
+          "id": "food-luckin",
+          "title": "루이싱커피 버터 라떼 · 小黄油拿铁",
+          "description": "중국 체인 카페 luckin(瑞幸咖啡, 한글 간판 '서행커피'). 아이스 19위안. 앱·미니프로그램 주문이 기본"
         },
         {
           "id": "food-1",
@@ -507,14 +524,24 @@
           "displayAmount": "₩63,000"
         },
         {
-          "id": "expense-food",
-          "category": "식비·주류 (예상)",
-          "description": "한 끼 메뉴 1 ~ 2개와 술",
+          "id": "expense-day1-food",
+          "category": "12/23 식비 (결제 완료)",
+          "description": "저녁 105위안(맥주 포함) + 카페 19위안 = 124위안 · 환율 약 201원",
           "amount": {
-            "amount": 110000,
+            "amount": 24976,
             "currency": "KRW"
           },
-          "displayAmount": "₩110,000"
+          "displayAmount": "₩24,976"
+        },
+        {
+          "id": "expense-food",
+          "category": "식비·주류 남은 기간 (예상)",
+          "description": "처음 예상 110,000원에서 12/23 실지출을 뺀 값 · 한 끼 메뉴 1 ~ 2개와 술",
+          "amount": {
+            "amount": 85024,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩85,024"
         },
         {
           "id": "expense-taxi-airport",
@@ -587,12 +614,12 @@
         {
           "id": "budget-sum-paid",
           "label": "결제 완료·접수",
-          "value": "₩531,488"
+          "value": "₩556,464"
         },
         {
           "id": "budget-sum-left",
           "label": "남은 예상",
-          "value": "₩254,000"
+          "value": "₩229,024"
         }
       ]
     },
@@ -650,6 +677,52 @@
                   "kind": "reservation"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "ref-entry",
+          "label": "입국",
+          "description": "중국 입국 전에 할 일",
+          "items": [
+            {
+              "id": "ref-arrival-card",
+              "title": "전자 입국신고서 (Online Arrival Card)",
+              "certainty": "confirmed",
+              "summary": "2025년 11월부터 외국인은 중국 입국 전에 입국신고서를 온라인으로 낼 수 있다. 한국어를 지원하고 무료다.",
+              "steps": [
+                "공식 사이트, NIA 12367 앱, 위챗·알리페이 미니프로그램 중 하나로 들어간다",
+                "언어를 한국어로 고른다",
+                "여권 정보, 항공편, 숙소 주소를 입력한다",
+                "체류 지역은 지린성(吉林省) → 연변조선족자치주(延边朝鲜族自治州) → 연길시(延吉市)로 고른다"
+              ],
+              "facts": [
+                {
+                  "label": "비용",
+                  "value": "무료"
+                },
+                {
+                  "label": "미리 못 했을 때",
+                  "value": "공항의 작성 기기 또는 종이 신고서"
+                }
+              ],
+              "points": [
+                "연변은 지린성(Jilin)에 속한다. 주소나 지역을 고를 때 Jilin을 찾으면 된다"
+              ],
+              "caution": "돈을 받는 대행 사이트는 가짜다. 공식 사이트(s.nia.gov.cn)에서만 작성한다",
+              "links": [
+                {
+                  "label": "전자 입국신고서 공식 사이트",
+                  "href": "https://s.nia.gov.cn/ArrivalCardFillingPC/",
+                  "kind": "official"
+                },
+                {
+                  "label": "사칭 사이트 주의 안내 (NIA)",
+                  "href": "https://en.nia.gov.cn/n147418/n147463/c191530/content.html",
+                  "kind": "official"
+                }
+              ],
+              "sourceIds": ["nia-arrival-card", "nia-fraud-notice"]
             }
           ]
         },
@@ -1073,6 +1146,10 @@
       "label": "중국 입국 요건과 입국신고 공식 확인"
     },
     {
+      "id": "yanji-arrival-card",
+      "label": "중국 전자 입국신고서 작성 (무료 · 링크는 참고 탭 '입국')"
+    },
+    {
       "id": "yanji-alipay",
       "label": "알리페이 가입, 여권 인증, 카드 등록"
     },
@@ -1115,6 +1192,22 @@
       "title": "제주항공 운송 제한 품목 안내",
       "url": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
       "publisher": "제주항공",
+      "sourceType": "official"
+    },
+    {
+      "id": "nia-arrival-card",
+      "title": "외국인 전자 입국신고서 작성 안내",
+      "url": "https://s.nia.gov.cn/ArrivalCardFillingPC/",
+      "publisher": "중국 국가이민관리국(NIA)",
+      "accessedAt": "2026-12-23",
+      "sourceType": "official"
+    },
+    {
+      "id": "nia-fraud-notice",
+      "title": "입국신고서 사칭 사이트 주의 안내",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c191530/content.html",
+      "publisher": "중국 국가이민관리국(NIA)",
+      "accessedAt": "2026-12-23",
       "sourceType": "official"
     }
   ]
