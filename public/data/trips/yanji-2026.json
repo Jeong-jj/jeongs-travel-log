@@ -35,7 +35,7 @@
       {
         "id": "budget-total",
         "icon": "budget",
-        "label": "예상 ₩800,931"
+        "label": "예상 ₩785,488"
       }
     ],
     "accommodation": {
@@ -51,6 +51,17 @@
       }
     }
   },
+  "places": [
+    {
+      "id": "place-manxing",
+      "name": "满兴咱妈烀饼铁锅炖 (延吉店)",
+      "region": "연길 · 연길공원 근처",
+      "categories": ["식당", "동북요리"],
+      "visited": true,
+      "description": "동북식 철솥 찜(铁锅炖)과 솥 가장자리에 붙여 굽는 빵(烀饼). 다중뎬핑 4.5 · 1인 약 44위안 · 09:30 ~ 21:30",
+      "note": "牛市街와 梨花路 교차로에서 북쪽으로 20m, 早安咖啡 옆. 룸과 7 ~ 10인 테이블 있음, 전화 예약 가능"
+    }
+  ],
   "itinerary": [
     {
       "id": "day-1",
@@ -85,8 +96,19 @@
         {
           "id": "day-1-event-5",
           "timeLabel": "저녁",
-          "title": "냉면과 동북요리, 연변대학 간판 거리",
-          "description": "연변대학 왕홍벽(네온 간판 거리) 야간 산책 · 음식 후보는 먹거리 탭"
+          "title": "첫 끼 · 满兴咱妈烀饼铁锅炖",
+          "description": "동북식 철솥 찜과 烀饼 · 연길공원 근처",
+          "placeId": "place-manxing",
+          "record": {
+            "status": "visited",
+            "note": "도착 첫날 저녁으로 방문"
+          }
+        },
+        {
+          "id": "day-1-event-6",
+          "timeLabel": "밤",
+          "title": "연변대학 간판 거리",
+          "description": "연변대학 왕홍벽(네온 간판 거리) 야간 산책 · 냉면 등 다른 음식 후보는 먹거리 탭"
         }
       ],
       "state": "도착 + 시내 산책"
@@ -309,8 +331,14 @@
       "navLabel": "먹거리",
       "eyebrow": "FOOD",
       "title": "먹고 싶은 음식",
-      "description": "식당은 확인 후 추가",
+      "description": "다녀온 식당과 먹고 싶은 음식. 식당은 다녀오거나 확인한 곳부터 추가",
       "items": [
+        {
+          "id": "food-manxing",
+          "title": "满兴咱妈烀饼铁锅炖 · 12/23 첫 저녁",
+          "description": "동북요리 철솥 찜(铁锅炖) 전문, 체인점. 다중뎬핑 4.5 · 1인 약 44위안 · 09:30 ~ 21:30 · 연길공원 근처",
+          "placeId": "place-manxing"
+        },
         {
           "id": "food-1",
           "title": "연길냉면 · 延吉冷面",
@@ -489,14 +517,24 @@
           "displayAmount": "₩110,000"
         },
         {
-          "id": "expense-transport",
-          "category": "현지 교통 (예상)",
-          "description": "시내 이동",
+          "id": "expense-taxi-airport",
+          "category": "공항 → 숙소 택시 (결제 완료)",
+          "description": "12/23 · 17.66위안 · 환율 약 201원으로 환산",
           "amount": {
-            "amount": 30000,
+            "amount": 3557,
             "currency": "KRW"
           },
-          "displayAmount": "₩30,000"
+          "displayAmount": "₩3,557"
+        },
+        {
+          "id": "expense-transport",
+          "category": "시내 택시 2 ~ 3회 (예상)",
+          "description": "1회 약 18위안 × 3회 ≈ 54위안 · 환율 약 201원 (객실 업그레이드 69위안 = 13,898원 기준)",
+          "amount": {
+            "amount": 11000,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩11,000"
         },
         {
           "id": "expense-spa",
@@ -544,17 +582,17 @@
         {
           "id": "budget-sum-total",
           "label": "총 예상",
-          "value": "₩800,931"
+          "value": "₩785,488"
         },
         {
           "id": "budget-sum-paid",
           "label": "결제 완료·접수",
-          "value": "₩527,931"
+          "value": "₩531,488"
         },
         {
           "id": "budget-sum-left",
           "label": "남은 예상",
-          "value": "₩273,000"
+          "value": "₩254,000"
         }
       ]
     },
@@ -564,7 +602,8 @@
       "navLabel": "장소",
       "eyebrow": "PLACES",
       "title": "저장한 장소",
-      "placeIds": []
+      "placeIds": ["place-manxing"],
+      "description": "다녀오거나 확인한 곳부터 추가"
     },
     {
       "id": "reference",
