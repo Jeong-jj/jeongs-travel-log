@@ -35,19 +35,19 @@
       {
         "id": "budget-total",
         "icon": "budget",
-        "label": "예상 ₩787,033"
+        "label": "예상 ₩800,931"
       }
     ],
     "accommodation": {
       "name": "CHEERMAY Hotel (Yanji Yanbian University Xishichang)",
-      "detail": "3박 · 1인 · 아고다 예약",
+      "detail": "3박 · 1인 · 아고다 예약 · 현장 객실 업그레이드",
       "address": "Tuanjie Road 79-2-2 No, 연변, 중국",
       "checkIn": "12/23 14:00",
       "checkOut": "12/26 12:00",
       "amount": {
-        "amount": 86728,
+        "amount": 100626,
         "currency": "KRW",
-        "display": "₩86,728"
+        "display": "₩100,626"
       }
     }
   },
@@ -461,12 +461,12 @@
         {
           "id": "expense-lodging",
           "category": "숙소 3박 (예약 완료)",
-          "description": "CHEERMAY Hotel · 12/23 ~ 26",
+          "description": "CHEERMAY Hotel · 12/23 ~ 26 · 예약 86,728원 + 현장 객실 업그레이드 69위안(13,898원)",
           "amount": {
-            "amount": 86728,
+            "amount": 100626,
             "currency": "KRW"
           },
-          "displayAmount": "₩86,728"
+          "displayAmount": "₩100,626"
         },
         {
           "id": "expense-day2",
@@ -544,12 +544,12 @@
         {
           "id": "budget-sum-total",
           "label": "총 예상",
-          "value": "₩787,033"
+          "value": "₩800,931"
         },
         {
           "id": "budget-sum-paid",
           "label": "결제 완료·접수",
-          "value": "₩514,033"
+          "value": "₩527,931"
         },
         {
           "id": "budget-sum-left",
@@ -594,10 +594,15 @@
                 {
                   "label": "주소",
                   "value": "Tuanjie Road 79-2-2 No, 연변"
+                },
+                {
+                  "label": "객실",
+                  "value": "현장 업그레이드 (69위안 추가)"
                 }
               ],
               "points": [
-                "예약 확정서와 전자 영수증은 아고다 앱에서 받을 수 있음"
+                "예약 확정서와 전자 영수증은 아고다 앱에서 받을 수 있음",
+                "처음 배정된 방은 창문이 없고 담배 냄새가 나서, 도착 당일 69위안(13,898원)을 내고 업그레이드"
               ],
               "links": [
                 {
