@@ -191,16 +191,6 @@
           }
         },
         {
-          "id": "day-2-event-4",
-          "timeLabel": "오후",
-          "title": "용정 우물 → 명동촌",
-          "description": "연길 복귀 후 디디로 용정 · 명동촌(윤동주 생가·명동학교)은 외곽이라 돌아올 차를 대절하거나 미리 확보",
-          "record": {
-            "status": "skipped",
-            "note": "도문 국경과 연변박물관으로 하루를 채워 가지 않음"
-          }
-        },
-        {
           "id": "day-2-event-2c",
           "timeLabel": "오후",
           "title": "연변박물관",
@@ -241,16 +231,6 @@
           }
         },
         {
-          "id": "day-2-event-9",
-          "timeLabel": "밤",
-          "title": "연변대 거리 길거리 음식",
-          "description": "굴전 30위안 · 게딱지 30위안 · 냉면구이(烤冷面) 15위안 = 75위안",
-          "record": {
-            "status": "visited",
-            "expenseIds": ["expense-day2-food"]
-          }
-        },
-        {
           "id": "day-2-event-10",
           "timeLabel": "밤",
           "title": "중조러 변경 3국 창고매장 · 선물 쇼핑",
@@ -258,6 +238,16 @@
           "record": {
             "status": "visited",
             "expenseIds": ["expense-shopping"]
+          }
+        },
+        {
+          "id": "day-2-event-9",
+          "timeLabel": "밤",
+          "title": "연변대 거리 길거리 음식",
+          "description": "굴전 30위안 · 게딱지 30위안 · 냉면구이(烤冷面) 15위안 = 75위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day2-food"]
           }
         },
         {
