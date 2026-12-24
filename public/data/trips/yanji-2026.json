@@ -143,12 +143,11 @@
         {
           "id": "day-2-event-0",
           "timeLabel": "아침",
-          "title": "아침 · 莲钰汤饭 소고기국밥",
-          "description": "숙소 근처 서시장 · 牛肉汤饭 약 25위안 (이전 후기) · 먹고 바로 고속철역으로",
-          "placeId": "place-lianyu",
+          "title": "아침 · 숙소 조식",
+          "description": "숙소 조식",
           "record": {
-            "status": "changed",
-            "note": "국밥 대신 숙소 조식을 먹음"
+            "status": "visited",
+            "note": "원래 莲钰汤饭 국밥 예정이었고, 莲钰汤饭은 저녁에 감"
           }
         },
         {
@@ -163,18 +162,17 @@
         },
         {
           "id": "day-2-event-1",
-          "timeLabel": "오전",
-          "title": "연길 → 도문북역(图们北) 고속철",
-          "description": "약 17분 · 트립닷컴 예매 3,792원 · 숙소에서 기차역까지 택시 19.67위안 · 도문북역에서 국경 관광지까지 택시 또는 디디",
+          "timeLabel": "12:00",
+          "title": "연길서 → 도문북역(图们北) 고속철",
+          "description": "약 17분 · 트립닷컴 예매 3,792원 · 숙소에서 연길서역까지 택시 19.67위안",
           "record": {
             "status": "visited",
-            "note": "서시장 푸드코트에서 먹고 바로 탑승",
             "expenseIds": ["expense-day2-move"]
           }
         },
         {
           "id": "day-2-event-2",
-          "timeLabel": "오전 늦게",
+          "timeLabel": "오후",
           "title": "도문 국경 관광지 · 도문강 광장",
           "description": "두만강 건너 북한 남양시 조망 · 입장 25위안 (이전 후기) · 국경 시설과 경비인력 촬영 금지",
           "record": {
@@ -184,12 +182,22 @@
         },
         {
           "id": "day-2-event-2b",
-          "timeLabel": "오후",
-          "title": "도문 → 연길 복귀",
-          "description": "도문 국경 → 도문북역 택시 14.88위안 · 도문북 → 연길서역 고속철 현장 결제 11위안 · 연길서역 → 연변박물관 택시 3.63위안",
+          "timeLabel": "14:45",
+          "title": "도문북 → 연길서 고속철",
+          "description": "고속철 현장 결제 11위안 · 도문 국경 → 도문북역 택시 14.88위안 · 연길서역 → 연변박물관 택시 3.63위안",
           "record": {
             "status": "visited",
             "expenseIds": ["expense-day2-move"]
+          }
+        },
+        {
+          "id": "day-2-event-4",
+          "timeLabel": "오후",
+          "title": "용정 우물 → 명동촌",
+          "description": "연길 복귀 후 디디로 용정 · 명동촌(윤동주 생가·명동학교)은 외곽이라 돌아올 차를 대절하거나 미리 확보",
+          "record": {
+            "status": "skipped",
+            "note": "도문 국경과 연변박물관으로 하루를 채워 가지 않음"
           }
         },
         {
@@ -201,32 +209,6 @@
             "status": "visited",
             "note": "박물관 카페에서 인삼 라떼 45위안",
             "expenseIds": ["expense-day2-food"]
-          }
-        },
-        {
-          "id": "day-2-event-3",
-          "timeLabel": "점심",
-          "title": "도문 또는 연길에서 점심",
-          "description": "음식 후보는 먹거리 탭"
-        },
-        {
-          "id": "day-2-event-4",
-          "timeLabel": "오후",
-          "title": "용정 우물 → 명동촌",
-          "description": "고속철로 연길 복귀 후 디디로 용정 · 명동촌(윤동주 생가·명동학교)은 외곽이라 돌아올 차를 대절하거나 미리 확보",
-          "record": {
-            "status": "skipped",
-            "note": "도문 국경과 연변박물관으로 하루를 채워 가지 않음"
-          }
-        },
-        {
-          "id": "day-2-event-5",
-          "timeLabel": "저녁",
-          "title": "연길 복귀, 이른 저녁",
-          "description": "다음 날 백두산 투어 새벽 출발 대비",
-          "record": {
-            "status": "changed",
-            "note": "숙소에서 쉬고 莲钰汤饭 저녁 → 강변 야경 → 연변대 거리 순으로 바뀜"
           }
         },
         {
@@ -749,7 +731,7 @@
         {
           "id": "expense-day2-move",
           "category": "12/24 이동 (결제 완료)",
-          "description": "연길 → 도문북 고속철 3,792원(트립닷컴) + 택시·고속철 현장 결제 49.18위안(숙소 → 연길역 택시 19.67 · 도문 국경 → 도문북역 택시 14.88 · 도문북 → 연길서 고속철 11 · 연길서역 → 박물관 택시 3.63)",
+          "description": "연길서 → 도문북 고속철 3,792원(트립닷컴) + 택시·고속철 현장 결제 49.18위안(숙소 → 연길서역 택시 19.67 · 도문 국경 → 도문북역 택시 14.88 · 도문북 → 연길서 고속철 11 · 연길서역 → 박물관 택시 3.63)",
           "amount": {
             "amount": 13698,
             "currency": "KRW"
