@@ -35,22 +35,42 @@
       {
         "id": "budget-total",
         "icon": "budget",
-        "label": "예상 ₩787,033"
+        "label": "예상 ₩741,555"
       }
     ],
     "accommodation": {
       "name": "CHEERMAY Hotel (Yanji Yanbian University Xishichang)",
-      "detail": "3박 · 1인 · 아고다 예약",
+      "detail": "3박 · 1인 · 아고다 예약 · 현장 객실 업그레이드",
       "address": "Tuanjie Road 79-2-2 No, 연변, 중국",
       "checkIn": "12/23 14:00",
       "checkOut": "12/26 12:00",
       "amount": {
-        "amount": 86728,
+        "amount": 100626,
         "currency": "KRW",
-        "display": "₩86,728"
+        "display": "₩100,626"
       }
     }
   },
+  "places": [
+    {
+      "id": "place-manxing",
+      "name": "满兴咱妈烀饼铁锅炖 (延吉店)",
+      "region": "연길 · 연길공원 근처",
+      "categories": ["식당", "동북요리"],
+      "visited": true,
+      "description": "동북식 철솥 찜(铁锅炖)과 솥 가장자리에 붙여 굽는 빵(烀饼). 다중뎬핑 4.5 · 1인 약 44위안 · 09:30 ~ 21:30",
+      "note": "牛市街와 梨花路 교차로에서 북쪽으로 20m, 早安咖啡 옆. 룸과 7 ~ 10인 테이블 있음, 전화 예약 가능"
+    },
+    {
+      "id": "place-lianyu",
+      "name": "莲钰汤饭 (西市场店)",
+      "region": "연길 · 서시장 근처",
+      "categories": ["식당", "국밥"],
+      "description": "소고기국밥(牛肉汤饭) 약 25위안 · 24시간 영업이라는 후기 (확인 필요)",
+      "note": "다중뎬핑에서 가게 이름으로 검색해 위치와 영업 여부 확인",
+      "visited": true
+    }
+  ],
   "itinerary": [
     {
       "id": "day-1",
@@ -85,8 +105,31 @@
         {
           "id": "day-1-event-5",
           "timeLabel": "저녁",
-          "title": "냉면과 동북요리, 연변대학 간판 거리",
-          "description": "연변대학 왕홍벽(네온 간판 거리) 야간 산책 · 음식 후보는 먹거리 탭"
+          "title": "첫 끼 · 满兴咱妈烀饼铁锅炖",
+          "description": "排骨烀饼锅(갈비 烀饼 솥) + 冰川啤酒 · 105위안",
+          "placeId": "place-manxing",
+          "record": {
+            "status": "visited",
+            "note": "원래 여러 명이 먹는 메뉴인데 혼자 주문하니 직원이 조금 할인해 준 듯. 메뉴판 기준 갈비 1근 129위안",
+            "expenseIds": ["expense-day1-food"]
+          }
+        },
+        {
+          "id": "day-1-event-7",
+          "timeLabel": "19:15",
+          "title": "루이싱커피(luckin) · 버터 라떼",
+          "description": "小黄油拿铁 아이스 · 19위안",
+          "record": {
+            "status": "visited",
+            "actualTimeLabel": "19:15",
+            "expenseIds": ["expense-day1-food"]
+          }
+        },
+        {
+          "id": "day-1-event-6",
+          "timeLabel": "밤",
+          "title": "연변대학 간판 거리",
+          "description": "연변대학 왕홍벽(네온 간판 거리) 야간 산책 · 냉면 등 다른 음식 후보는 먹거리 탭"
         }
       ],
       "state": "도착 + 시내 산책"
@@ -98,16 +141,67 @@
       "title": "DAY 2 · 도문 국경 / 용정 / 명동",
       "events": [
         {
-          "id": "day-2-event-1",
+          "id": "day-2-event-0",
           "timeLabel": "아침",
-          "title": "연길 → 도문 고속철",
-          "description": "약 17분 · 11위안 (이전 후기) · 출발역과 도착역 이름은 예매할 때 확인 · 여권으로 예매"
+          "title": "아침 · 莲钰汤饭 소고기국밥",
+          "description": "숙소 근처 서시장 · 牛肉汤饭 약 25위안 (이전 후기) · 먹고 바로 고속철역으로",
+          "placeId": "place-lianyu",
+          "record": {
+            "status": "changed",
+            "note": "국밥 대신 숙소 조식을 먹음"
+          }
+        },
+        {
+          "id": "day-2-event-0b",
+          "timeLabel": "아침",
+          "title": "서시장 푸드코트 · 은박 당면(锡纸粉)",
+          "description": "锡纸花甲粉 · 东北饭包 · 凉皮 가게. 은박지에 끓인 당면과 채소, 고추 토핑 · 19위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day2-food"]
+          }
+        },
+        {
+          "id": "day-2-event-1",
+          "timeLabel": "오전",
+          "title": "연길 → 도문북역(图们北) 고속철",
+          "description": "약 17분 · 트립닷컴 예매 3,792원 · 숙소에서 기차역까지 택시 19.67위안 · 도문북역에서 국경 관광지까지 택시 또는 디디",
+          "record": {
+            "status": "visited",
+            "note": "서시장 푸드코트에서 먹고 바로 탑승",
+            "expenseIds": ["expense-day2-move"]
+          }
         },
         {
           "id": "day-2-event-2",
-          "timeLabel": "오전",
+          "timeLabel": "오전 늦게",
           "title": "도문 국경 관광지 · 도문강 광장",
-          "description": "두만강 건너 북한 남양시 조망 · 입장 25위안 (이전 후기) · 국경 시설과 경비인력 촬영 금지"
+          "description": "두만강 건너 북한 남양시 조망 · 입장 25위안 (이전 후기) · 국경 시설과 경비인력 촬영 금지",
+          "record": {
+            "status": "visited",
+            "note": "도문북역에서 9번 버스로 이동(현금이 없었는데 기사님이 그냥 태워 줌) · 두만강 광장 산책 → 두만 국문은 안에 들어가지 않고 밖에서 구경"
+          }
+        },
+        {
+          "id": "day-2-event-2b",
+          "timeLabel": "오후",
+          "title": "도문 → 연길 복귀",
+          "description": "도문 국경 → 도문북역 택시 14.88위안 · 도문북 → 연길서역 고속철 현장 결제 11위안 · 연길서역 → 연변박물관 택시 3.63위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day2-move"]
+          }
+        },
+        {
+          "id": "day-2-event-2c",
+          "timeLabel": "오후",
+          "title": "연변박물관",
+          "description": "长白山西路 8627号 · 무료 · 위챗 공식 계정 사전 예약제, 여권 지참 · 겨울 09:00 ~ 16:00 (15:30 입장 마감), 월요일 휴관",
+          "record": {
+            "status": "visited",
+            "note": "박물관 카페에서 인삼 라떼 45위안",
+            "expenseIds": ["expense-day2-food"]
+          }
         },
         {
           "id": "day-2-event-3",
@@ -119,13 +213,80 @@
           "id": "day-2-event-4",
           "timeLabel": "오후",
           "title": "용정 우물 → 명동촌",
-          "description": "고속철로 연길 복귀 후 디디로 용정 · 명동촌(윤동주 생가·명동학교)은 외곽이라 돌아올 차를 대절하거나 미리 확보"
+          "description": "고속철로 연길 복귀 후 디디로 용정 · 명동촌(윤동주 생가·명동학교)은 외곽이라 돌아올 차를 대절하거나 미리 확보",
+          "record": {
+            "status": "skipped",
+            "note": "도문 국경과 연변박물관으로 하루를 채워 가지 않음"
+          }
         },
         {
           "id": "day-2-event-5",
           "timeLabel": "저녁",
           "title": "연길 복귀, 이른 저녁",
-          "description": "다음 날 백두산 투어 새벽 출발 대비"
+          "description": "다음 날 백두산 투어 새벽 출발 대비",
+          "record": {
+            "status": "changed",
+            "note": "숙소에서 쉬고 莲钰汤饭 저녁 → 강변 야경 → 연변대 거리 순으로 바뀜"
+          }
+        },
+        {
+          "id": "day-2-event-6",
+          "timeLabel": "저녁",
+          "title": "숙소 휴식",
+          "description": "연변박물관 관람 후 숙소로 돌아와 잠시 쉼",
+          "record": {
+            "status": "visited"
+          }
+        },
+        {
+          "id": "day-2-event-7",
+          "timeLabel": "저녁",
+          "title": "저녁 · 莲钰汤饭 소고기국밥 + 돌판 계란",
+          "description": "招牌牛肉汤 25위안 + 石板鸡蛋(돌판 계란찜) 25위안 = 50위안",
+          "placeId": "place-lianyu",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day2-food"]
+          }
+        },
+        {
+          "id": "day-2-event-8",
+          "timeLabel": "밤",
+          "title": "연길 강변 야경",
+          "description": "시내를 가로지르는 큰 강을 따라 야경 산책",
+          "record": {
+            "status": "visited"
+          }
+        },
+        {
+          "id": "day-2-event-9",
+          "timeLabel": "밤",
+          "title": "연변대 거리 길거리 음식",
+          "description": "굴전 30위안 · 게딱지 30위안 · 냉면구이(烤冷面) 15위안 = 75위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day2-food"]
+          }
+        },
+        {
+          "id": "day-2-event-10",
+          "timeLabel": "밤",
+          "title": "중조러 변경 3국 창고매장 · 선물 쇼핑",
+          "description": "JK吉克 中朝俄边境三国仓储卖场 · 러시아·북한·연변 특산 식품 · 175.6위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-shopping"]
+          }
+        },
+        {
+          "id": "day-2-event-11",
+          "timeLabel": "밤",
+          "title": "숙소 가는 길 · 술과 동리",
+          "description": "연변 막걸리 10위안 · 동리(冻梨) 7위안 · 好想来에서 果立方 백포도 과실주(15%)와 时光梅酒 매실주(8%) 미니병 19.8위안 · 북한 맥주(평양맥주·금강맥주) 2병 33위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day2-food"]
+          }
         }
       ],
       "state": "셀프 투어"
@@ -138,21 +299,39 @@
       "events": [
         {
           "id": "day-3-event-1",
-          "timeLabel": "07:20",
-          "title": "백두산 북파 데이투어 집합",
+          "timeLabel": "07:20 ~ 18:30",
+          "title": "백두산 북파 데이투어",
           "description": "한송투어(마이리얼트립 차이나) · 집합 장소는 바우처 확인 · 최종 확정 바우처 확인 필요"
         },
         {
           "id": "day-3-event-2",
           "timeLabel": "종일",
           "title": "백두산 북파",
-          "description": "천지(정상 차량 운행과 기상에 따라) · 장백폭포 · 취룡온천 · 녹연담 · 소천지 · 지하삼림"
+          "description": "천지 · 노천온천지대 · 장백폭포 · 녹연담 (천지는 정상 차량 운행과 기상에 따라)"
         },
         {
           "id": "day-3-event-3",
+          "timeLabel": "18:30",
+          "title": "연길 복귀",
+          "description": "투어 종료 후 시내로"
+        },
+        {
+          "id": "day-3-event-4",
           "timeLabel": "저녁",
-          "title": "연길 복귀, 저녁 식사",
-          "description": "전날 밤과 당일 아침에 정상 예보와 개방 공지 확인"
+          "title": "저녁 · 냉면 + 꿔바로우",
+          "description": "음식 후보는 먹거리 탭"
+        },
+        {
+          "id": "day-3-event-5",
+          "timeLabel": "밤",
+          "title": "발마사지",
+          "description": "투어로 지친 다리 풀기"
+        },
+        {
+          "id": "day-3-event-6",
+          "timeLabel": "밤",
+          "title": "숙소 휴식 · 야식 배달",
+          "description": "숙소에서 쉬면서 배달 앱으로 야식 주문해 보기"
         }
       ],
       "state": "투어 예약 접수"
@@ -161,7 +340,7 @@
       "id": "day-4",
       "date": "2026-12-26",
       "dateLabel": "12/26 토",
-      "title": "DAY 4 · 시장 / 박물관 / 귀국",
+      "title": "DAY 4 · 시장 / 쇼핑 / 귀국",
       "events": [
         {
           "id": "day-4-event-0",
@@ -171,15 +350,37 @@
         },
         {
           "id": "day-4-event-1",
+          "timeLabel": "아침",
+          "title": "아침 · 수상시장",
+          "description": "아침 먹으러 방문 · 실제 영업시간 확인 필요"
+        },
+        {
+          "id": "day-4-event-1b",
           "timeLabel": "오전",
-          "title": "수상시장 · 서시장",
-          "description": "수상시장은 아침 방문 우선 · 실제 영업시간 확인 필요"
+          "title": "서시장 구경·쇼핑",
+          "description": "숙소로 돌아왔다가 서시장 둘러보기"
         },
         {
           "id": "day-4-event-2",
           "timeLabel": "오후",
           "title": "연변박물관, 점심",
-          "description": "예약·휴관·여권 입장 확인 · 여유 있으면 온천 또는 마사지(선택, 공항 이동 우선)"
+          "description": "예약·휴관·여권 입장 확인 · 여유 있으면 온천 또는 마사지(선택, 공항 이동 우선)",
+          "record": {
+            "status": "changed",
+            "note": "연변박물관은 12/24에 다녀와서 시장·쇼핑 일정으로 바뀜"
+          }
+        },
+        {
+          "id": "day-4-event-2b",
+          "timeLabel": "점심",
+          "title": "점심 · 돼지고기조림 덮밥",
+          "description": "음식 후보는 먹거리 탭"
+        },
+        {
+          "id": "day-4-event-2c",
+          "timeLabel": "오후",
+          "title": "짐 정리, 카페",
+          "description": "짐 정리하고 커피 마시며 쉬다가 공항으로"
         },
         {
           "id": "day-4-event-3",
@@ -289,7 +490,24 @@
         {
           "id": "transport-tumen",
           "title": "12/24 연길 ↔ 도문 고속철",
-          "description": "약 17분 · 편도 11위안 (이전 후기). 여권 실명 예매. 연길 쪽 출발역과 도문 쪽 도착역 이름은 예매 화면에서 확인. 용정·명동은 디디 또는 택시 대절"
+          "description": "약 17분 · 편도 11위안 (이전 후기). 여권 실명 예매. 도문 쪽 도착역은 도문북역(图们北站). 용정·명동은 디디 또는 택시 대절",
+          "links": [
+            {
+              "label": "연길 → 도문 이동 후기 1",
+              "href": "https://m.blog.naver.com/gad03169/224469296300",
+              "kind": "article"
+            },
+            {
+              "label": "연길 → 도문 이동 후기 2",
+              "href": "https://m.blog.naver.com/normalps/224503408371",
+              "kind": "article"
+            },
+            {
+              "label": "연길 → 도문 이동 후기 3",
+              "href": "https://m.blog.naver.com/rakka/224305442433",
+              "kind": "article"
+            }
+          ]
         },
         {
           "id": "transport-baekdu-free",
@@ -309,8 +527,68 @@
       "navLabel": "먹거리",
       "eyebrow": "FOOD",
       "title": "먹고 싶은 음식",
-      "description": "식당은 확인 후 추가",
+      "description": "다녀온 식당과 먹고 싶은 음식. 식당은 다녀오거나 확인한 곳부터 추가",
       "items": [
+        {
+          "id": "food-manxing",
+          "title": "满兴咱妈烀饼铁锅炖 · 12/23 첫 저녁",
+          "description": "동북요리 烀饼锅 전문 체인. 12/23 排骨烀饼锅(갈비)와 冰川啤酒로 105위안. 메뉴는 여러 명 기준(갈비 1근 129 · 2근 159 · 3근 199위안)이라 혼자면 1근이 적당. 다중뎬핑 4.5 · 09:30 ~ 21:30 · 연길공원 근처",
+          "placeId": "place-manxing",
+          "links": [
+            {
+              "label": "다중뎬핑",
+              "href": "https://m.dianping.com/shopinfo/ivHT7siUTmgqwemR?msource=Appshare2021&utm_source=shop_share&shoptype=10&shopcategoryid=106&cityid=361&isoversea=0&m_share_platform=0",
+              "kind": "reference"
+            }
+          ]
+        },
+        {
+          "id": "food-luckin",
+          "title": "루이싱커피 버터 라떼 · 小黄油拿铁",
+          "description": "중국 체인 카페 luckin(瑞幸咖啡, 한글 간판 '서행커피'). 아이스 19위안. 앱·미니프로그램 주문이 기본"
+        },
+        {
+          "id": "food-xishichang-foil",
+          "title": "서시장 푸드코트 은박 당면 · 锡纸粉",
+          "description": "12/24 아침, 19위안. 은박지에 끓인 당면(조개 당면 锡纸花甲粉 가게). 메뉴 1인 16 ~ 35위안. 선결제, 포장 1위안 추가"
+        },
+        {
+          "id": "food-lianyu",
+          "title": "莲钰汤饭 (西市场店)",
+          "description": "다중뎬핑 4.0 · 조선족 소고기국밥(牛肉汤饭) 약 25위안. 숙소와 가까운 서시장점. 24시간 영업이라는 후기가 있으나 확인 필요",
+          "placeId": "place-lianyu",
+          "links": [
+            {
+              "label": "다중뎬핑",
+              "href": "https://m.dianping.com/shopinfo/G58IgHbsE8Ms2XFH?msource=Appshare2021&utm_source=shop_share&shoptype=10&shopcategoryid=210&cityid=361&isoversea=0&m_share_platform=0",
+              "kind": "reference"
+            }
+          ]
+        },
+        {
+          "id": "food-zantunzi",
+          "title": "咱屯子锅台鱼 (牛市街店)",
+          "description": "다중뎬핑 3.7 · 소계돈마고(小鸡炖蘑菇) 후보",
+          "links": [
+            {
+              "label": "다중뎬핑",
+              "href": "https://m.dianping.com/shopinfo/l8tdiHY45V4nKfFK?msource=Appshare2021&utm_source=shop_share&shoptype=10&shopcategoryid=106&cityid=361&isoversea=0&m_share_platform=0",
+              "kind": "reference"
+            }
+          ]
+        },
+        {
+          "id": "food-xiyue",
+          "title": "喜悦而来",
+          "description": "다중뎬핑 3.5 · 소계돈마고(小鸡炖蘑菇) 후보",
+          "links": [
+            {
+              "label": "다중뎬핑",
+              "href": "https://m.dianping.com/shopinfo/G80cA4AjkVUvIio8?msource=Appshare2021&utm_source=shop_share&shoptype=10&shopcategoryid=106&cityid=361&isoversea=0&m_share_platform=0",
+              "kind": "reference"
+            }
+          ]
+        },
         {
           "id": "food-1",
           "title": "연길냉면 · 延吉冷面",
@@ -461,42 +739,82 @@
         {
           "id": "expense-lodging",
           "category": "숙소 3박 (예약 완료)",
-          "description": "CHEERMAY Hotel · 12/23 ~ 26",
+          "description": "CHEERMAY Hotel · 12/23 ~ 26 · 예약 86,728원 + 현장 객실 업그레이드 69위안(13,898원)",
           "amount": {
-            "amount": 86728,
+            "amount": 100626,
             "currency": "KRW"
           },
-          "displayAmount": "₩86,728"
+          "displayAmount": "₩100,626"
+        },
+        {
+          "id": "expense-day2-move",
+          "category": "12/24 이동 (결제 완료)",
+          "description": "연길 → 도문북 고속철 3,792원(트립닷컴) + 택시·고속철 현장 결제 49.18위안(숙소 → 연길역 택시 19.67 · 도문 국경 → 도문북역 택시 14.88 · 도문북 → 연길서 고속철 11 · 연길서역 → 박물관 택시 3.63)",
+          "amount": {
+            "amount": 13698,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩13,698"
         },
         {
           "id": "expense-day2",
-          "category": "12/24 셀프 투어 (예상)",
-          "description": "약 300위안 · 고속철 왕복 22 + 국경 입장 25 + 용정·명동 차량 약 200 + 역 오가는 택시·여유 약 50 · 환율 210원 가정",
+          "category": "12/24 셀프 투어 남은 비용 (종료)",
+          "description": "처음 예상 63,000원(약 300위안) · 하루 일정이 끝나 남은 지출 없음 (국문은 밖에서 구경, 용정·명동 미진행, 9번 버스 무료)",
           "amount": {
-            "amount": 63000,
+            "amount": 0,
             "currency": "KRW"
           },
-          "displayAmount": "₩63,000"
+          "displayAmount": "₩0"
+        },
+        {
+          "id": "expense-day1-food",
+          "category": "12/23 식비 (결제 완료)",
+          "description": "저녁 105위안(맥주 포함) + 카페 19위안 = 124위안 · 환율 약 201원",
+          "amount": {
+            "amount": 24976,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩24,976"
+        },
+        {
+          "id": "expense-day2-food",
+          "category": "12/24 식비 (결제 완료)",
+          "description": "국수 19 + 편의점 음료 5 + 박물관 인삼 라떼 45 + 莲钰汤饭 50 + 연변대 길거리 음식 75 + 막걸리·동리 17 + 미니 과실주 19.8 + 북한 맥주 33 = 263.8위안 · 환율 약 201원",
+          "amount": {
+            "amount": 53135,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩53,135"
         },
         {
           "id": "expense-food",
-          "category": "식비·주류 (예상)",
-          "description": "한 끼 메뉴 1 ~ 2개와 술",
+          "category": "식비·주류 남은 기간 (예상)",
+          "description": "처음 예상 110,000원에서 12/23 ~ 24 실지출을 뺀 값 · 한 끼 메뉴 1 ~ 2개와 술",
           "amount": {
-            "amount": 110000,
+            "amount": 31889,
             "currency": "KRW"
           },
-          "displayAmount": "₩110,000"
+          "displayAmount": "₩31,889"
+        },
+        {
+          "id": "expense-taxi-airport",
+          "category": "공항 → 숙소 택시 (결제 완료)",
+          "description": "12/23 · 17.66위안 · 환율 약 201원으로 환산",
+          "amount": {
+            "amount": 3557,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩3,557"
         },
         {
           "id": "expense-transport",
-          "category": "현지 교통 (예상)",
-          "description": "시내 이동",
+          "category": "시내 택시 2 ~ 3회 (예상)",
+          "description": "1회 약 18위안 × 3회 ≈ 54위안 · 환율 약 201원 (객실 업그레이드 69위안 = 13,898원 기준)",
           "amount": {
-            "amount": 30000,
+            "amount": 11000,
             "currency": "KRW"
           },
-          "displayAmount": "₩30,000"
+          "displayAmount": "₩11,000"
         },
         {
           "id": "expense-spa",
@@ -510,13 +828,13 @@
         },
         {
           "id": "expense-shopping",
-          "category": "쇼핑 (예상)",
-          "description": "선택적",
+          "category": "선물 쇼핑 (결제 완료)",
+          "description": "12/24 · 중조러 변경 3국 창고매장 175.6위안 · 환율 약 201원",
           "amount": {
-            "amount": 30000,
+            "amount": 35369,
             "currency": "KRW"
           },
-          "displayAmount": "₩30,000"
+          "displayAmount": "₩35,369"
         },
         {
           "id": "expense-sim",
@@ -544,17 +862,17 @@
         {
           "id": "budget-sum-total",
           "label": "총 예상",
-          "value": "₩787,033"
+          "value": "₩741,555"
         },
         {
           "id": "budget-sum-paid",
           "label": "결제 완료·접수",
-          "value": "₩514,033"
+          "value": "₩658,666"
         },
         {
           "id": "budget-sum-left",
           "label": "남은 예상",
-          "value": "₩273,000"
+          "value": "₩82,889"
         }
       ]
     },
@@ -564,7 +882,8 @@
       "navLabel": "장소",
       "eyebrow": "PLACES",
       "title": "저장한 장소",
-      "placeIds": []
+      "placeIds": ["place-manxing", "place-lianyu"],
+      "description": "다녀오거나 확인한 곳부터 추가"
     },
     {
       "id": "reference",
@@ -594,10 +913,15 @@
                 {
                   "label": "주소",
                   "value": "Tuanjie Road 79-2-2 No, 연변"
+                },
+                {
+                  "label": "객실",
+                  "value": "현장 업그레이드 (69위안 추가)"
                 }
               ],
               "points": [
-                "예약 확정서와 전자 영수증은 아고다 앱에서 받을 수 있음"
+                "예약 확정서와 전자 영수증은 아고다 앱에서 받을 수 있음",
+                "처음 배정된 방은 창문이 없고 담배 냄새가 나서, 도착 당일 69위안(13,898원)을 내고 업그레이드"
               ],
               "links": [
                 {
@@ -606,6 +930,52 @@
                   "kind": "reservation"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "ref-entry",
+          "label": "입국",
+          "description": "중국 입국 전에 할 일",
+          "items": [
+            {
+              "id": "ref-arrival-card",
+              "title": "전자 입국신고서 (Online Arrival Card)",
+              "certainty": "confirmed",
+              "summary": "2025년 11월부터 외국인은 중국 입국 전에 입국신고서를 온라인으로 낼 수 있다. 한국어를 지원하고 무료다.",
+              "steps": [
+                "공식 사이트, NIA 12367 앱, 위챗·알리페이 미니프로그램 중 하나로 들어간다",
+                "언어를 한국어로 고른다",
+                "여권 정보, 항공편, 숙소 주소를 입력한다",
+                "체류 지역은 지린성(吉林省) → 연변조선족자치주(延边朝鲜族自治州) → 연길시(延吉市)로 고른다"
+              ],
+              "facts": [
+                {
+                  "label": "비용",
+                  "value": "무료"
+                },
+                {
+                  "label": "미리 못 했을 때",
+                  "value": "공항의 작성 기기 또는 종이 신고서"
+                }
+              ],
+              "points": [
+                "연변은 지린성(Jilin)에 속한다. 주소나 지역을 고를 때 Jilin을 찾으면 된다"
+              ],
+              "caution": "돈을 받는 대행 사이트는 가짜다. 공식 사이트(s.nia.gov.cn)에서만 작성한다",
+              "links": [
+                {
+                  "label": "전자 입국신고서 공식 사이트",
+                  "href": "https://s.nia.gov.cn/ArrivalCardFillingPC/",
+                  "kind": "official"
+                },
+                {
+                  "label": "사칭 사이트 주의 안내 (NIA)",
+                  "href": "https://en.nia.gov.cn/n147418/n147463/c191530/content.html",
+                  "kind": "official"
+                }
+              ],
+              "sourceIds": ["nia-arrival-card", "nia-fraud-notice"]
             }
           ]
         },
@@ -688,7 +1058,7 @@
               "certainty": "unverified",
               "steps": [
                 "숙소 → 연길 고속철역, 택시 또는 디디",
-                "연길 → 도문 고속철 (약 17분)",
+                "연길 → 도문북역(图们北) 고속철 (약 17분)",
                 "도문 국경 관광지(图们国门)와 도문강 광장(图们江广场)에서 남양시 조망",
                 "도문 → 연길 고속철 복귀, 점심",
                 "디디로 용정 우물 → 명동촌 윤동주 생가·명동학교",
@@ -697,6 +1067,23 @@
               "points": [
                 "다음 날 백두산 투어가 새벽에 출발하므로 저녁에는 일찍 들어간다",
                 "용정을 먼저, 도문을 나중에 가도 된다. 해가 짧으니 야외 조망인 도문을 밝을 때 본다"
+              ],
+              "links": [
+                {
+                  "label": "연길 → 도문 이동 후기 1",
+                  "href": "https://m.blog.naver.com/gad03169/224469296300",
+                  "kind": "article"
+                },
+                {
+                  "label": "연길 → 도문 이동 후기 2",
+                  "href": "https://m.blog.naver.com/normalps/224503408371",
+                  "kind": "article"
+                },
+                {
+                  "label": "연길 → 도문 이동 후기 3",
+                  "href": "https://m.blog.naver.com/rakka/224305442433",
+                  "kind": "article"
+                }
               ]
             },
             {
@@ -753,7 +1140,8 @@
               "certainty": "unverified",
               "points": [
                 "알리페이 + 위챗페이에 해외결제 가능 한국 신용카드 등록. 한국에서 인증·등록 완료 권장",
-                "비상 현금 300위안 내외",
+                "비상 현금 300위안 내외 · 첫날 공항이나 은행 ATM(中国银行·工商银行)에서 미리 뽑기",
+                "시내버스는 알리페이·위챗이 안 될 수 있으니 1 ~ 2위안 잔돈 준비 (도문 9번 버스에서 결제 실패)",
                 "실물 카드와 해외 ATM 출금이 되는 체크카드도 준비",
                 "현지 도착 후 모바일 결제를 소액으로 먼저 테스트"
               ],
@@ -1029,6 +1417,10 @@
       "label": "중국 입국 요건과 입국신고 공식 확인"
     },
     {
+      "id": "yanji-arrival-card",
+      "label": "중국 전자 입국신고서 작성 (무료 · 링크는 참고 탭 '입국')"
+    },
+    {
       "id": "yanji-alipay",
       "label": "알리페이 가입, 여권 인증, 카드 등록"
     },
@@ -1071,6 +1463,22 @@
       "title": "제주항공 운송 제한 품목 안내",
       "url": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
       "publisher": "제주항공",
+      "sourceType": "official"
+    },
+    {
+      "id": "nia-arrival-card",
+      "title": "외국인 전자 입국신고서 작성 안내",
+      "url": "https://s.nia.gov.cn/ArrivalCardFillingPC/",
+      "publisher": "중국 국가이민관리국(NIA)",
+      "accessedAt": "2026-12-23",
+      "sourceType": "official"
+    },
+    {
+      "id": "nia-fraud-notice",
+      "title": "입국신고서 사칭 사이트 주의 안내",
+      "url": "https://en.nia.gov.cn/n147418/n147463/c191530/content.html",
+      "publisher": "중국 국가이민관리국(NIA)",
+      "accessedAt": "2026-12-23",
       "sourceType": "official"
     }
   ]
