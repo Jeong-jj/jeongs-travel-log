@@ -31,7 +31,7 @@ import type {
 } from './types/trip';
 import { formatMoney } from './utils/money';
 
-const APP_VERSION = '2.3.5';
+const APP_VERSION = '2.3.6';
 const ITINERARY_ID = 'itinerary';
 const CHECKLIST_ID = 'checklist';
 type BenefitView = 'store' | 'payment';
