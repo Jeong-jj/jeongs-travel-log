@@ -35,7 +35,7 @@
       {
         "id": "budget-total",
         "icon": "budget",
-        "label": "예상 ₩741,555"
+        "label": "예상 ₩746,759"
       }
     ],
     "accommodation": {
@@ -138,7 +138,7 @@
       "id": "day-2",
       "date": "2026-12-24",
       "dateLabel": "12/24 목",
-      "title": "DAY 2 · 도문 국경 / 용정 / 명동",
+      "title": "DAY 2 · 도문 국경 / 연변박물관 / 연길 시내",
       "events": [
         {
           "id": "day-2-event-0",
@@ -174,7 +174,7 @@
           "id": "day-2-event-2",
           "timeLabel": "오후",
           "title": "도문 국경 관광지 · 도문강 광장",
-          "description": "두만강 건너 북한 남양시 조망 · 입장 25위안 (이전 후기) · 국경 시설과 경비인력 촬영 금지",
+          "description": "두만강 건너 북한 남양시 조망 · 국경 시설과 경비인력 촬영 금지",
           "record": {
             "status": "visited",
             "note": "도문북역에서 9번 버스로 이동(현금이 없었는데 기사님이 그냥 태워 줌) · 두만강 광장 산책 → 두만 국문은 안에 들어가지 않고 밖에서 구경"
@@ -234,7 +234,7 @@
           "id": "day-2-event-10",
           "timeLabel": "밤",
           "title": "중조러 변경 3국 창고매장 · 선물 쇼핑",
-          "description": "JK吉克 中朝俄边境三国仓储卖场 · 러시아·북한·연변 특산 식품 · 175.6위안",
+          "description": "JK吉克 中朝俄边境三国仓储卖场 · 러시아·북한·연변 특산 식품 · 장백산 백주 69위안 포함 175.6위안",
           "record": {
             "status": "visited",
             "expenseIds": ["expense-shopping"]
@@ -273,70 +273,165 @@
           "id": "day-3-event-1",
           "timeLabel": "07:20",
           "title": "백두산 북파 투어 출발",
-          "description": "한송투어(마이리얼트립 차이나) · 코스: 천지 · 노천온천지대 · 장백폭포 · 녹연담 (천지는 정상 차량 운행과 기상에 따라)"
+          "description": "한송투어(마이리얼트립 차이나) · 코스: 천지 · 노천온천지대 · 장백폭포 · 녹연담 (천지는 정상 차량 운행과 기상에 따라)",
+          "record": {
+            "status": "visited",
+            "note": "천지는 날씨 때문에 못 봄"
+          }
+        },
+        {
+          "id": "day-3-event-1a",
+          "timeLabel": "오전",
+          "title": "휴게소 · 냉동 크레이프 케이크",
+          "description": "백두산 가는 길 휴게소 · 10위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day3-food"]
+          }
+        },
+        {
+          "id": "day-3-event-1b",
+          "timeLabel": "점심",
+          "title": "산중 쉼터 푸드코트 · 훈둔탕 + 수좌빙",
+          "description": "小馄饨(작은 훈둔탕) 20위안 · 手抓饼(겹겹이 구운 전병에 속을 싸 먹는 빵) 15위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day3-food"]
+          }
+        },
+        {
+          "id": "day-3-event-1c",
+          "timeLabel": "오후",
+          "title": "5D 플라잉 체어",
+          "description": "천지를 못 본 대신 추가금 내고 관람 · 60위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day3-tour"]
+          }
         },
         {
           "id": "day-3-event-3",
           "timeLabel": "18:30",
           "title": "연길 복귀",
-          "description": "투어 종료 후 시내로"
-        },
-        {
-          "id": "day-3-event-4",
-          "timeLabel": "저녁",
-          "title": "저녁 · 냉면 + 꿔바로우",
-          "description": "음식 후보는 먹거리 탭"
-        },
-        {
-          "id": "day-3-event-5",
-          "timeLabel": "밤",
-          "title": "발마사지",
-          "description": "투어로 지친 다리 풀기"
+          "description": "투어 종료 후 시내로",
+          "record": {
+            "status": "visited"
+          }
         },
         {
           "id": "day-3-event-6",
-          "timeLabel": "밤",
-          "title": "숙소 휴식 · 야식 배달",
-          "description": "숙소에서 쉬면서 배달 앱으로 야식 주문해 보기"
+          "timeLabel": "저녁",
+          "title": "저녁 · 배달",
+          "description": "메이퇀 배달 · 酸菜五花肉饭(절임배추 삼겹살 덮밥) 12.46위안 · 剁椒猪肘饭(다진 고추 족발 덮밥) 17.8위안",
+          "record": {
+            "status": "visited",
+            "note": "냉면 + 꿔바로우 대신 숙소에서 배달로 먹음",
+            "expenseIds": ["expense-day3-food"]
+          }
         }
       ],
-      "state": "투어 예약 접수"
+      "state": "투어 완료"
     },
     {
       "id": "day-4",
       "date": "2026-12-26",
       "dateLabel": "12/26 토",
-      "title": "DAY 4 · 시장 / 쇼핑 / 귀국",
+      "title": "DAY 4 · 냉면 / 쇼핑 / 마사지 / 귀국",
       "events": [
         {
-          "id": "day-4-event-1",
-          "timeLabel": "아침",
-          "title": "아침 · 수상시장",
-          "description": "아침 먹으러 방문 · 체크아웃 전에 다녀오기 · 영업 약 05:00 ~ 09:30 (이전 공략 기준, 시장 이전 후 바뀌었을 수 있음)"
-        },
-        {
-          "id": "day-4-event-1b",
-          "timeLabel": "오전",
-          "title": "서시장 구경·쇼핑",
-          "description": "수상시장에서 숙소로 돌아왔다가 서시장 둘러보기"
-        },
-        {
           "id": "day-4-event-0",
-          "timeLabel": "12:00 전",
+          "timeLabel": "09:30",
           "title": "CHEERMAY Hotel 체크아웃",
-          "description": "체크아웃 12:00 · 공항 가기 전 짐 보관 가능 여부 확인 필요"
+          "description": "9시 30분쯤 체크아웃 · 짐은 호텔에 맡기고 나옴",
+          "record": {
+            "status": "visited"
+          }
         },
         {
-          "id": "day-4-event-2b",
-          "timeLabel": "점심",
-          "title": "점심 · 돼지고기조림 덮밥",
-          "description": "음식 후보는 먹거리 탭"
+          "id": "day-4-event-a",
+          "timeLabel": "이른 점심",
+          "title": "은평관(恩评馆冷面) · 냉면 + 꿔바로우",
+          "description": "恩评馆冷面 中 23위안 + 长白山蜂蜜锅包肉(장백산 꿀 탕수육) 大 49위안 = 72위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day4-food"]
+          }
+        },
+        {
+          "id": "day-4-event-b",
+          "timeLabel": "오후",
+          "title": "연길백화점 지하 마트 · 과자 선물",
+          "description": "선물용 과자 46.8위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day4-shopping"]
+          }
+        },
+        {
+          "id": "day-4-event-c",
+          "timeLabel": "오후",
+          "title": "백리성(百利城) · 헤이티(喜茶)",
+          "description": "杨桃三重甘(스타프루트 재스민 과일차) 22위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day4-food"]
+          }
+        },
+        {
+          "id": "day-4-event-d",
+          "timeLabel": "오후",
+          "title": "백리성 · KKV",
+          "description": "森宝(SEMBO) 블록 9.9위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day4-shopping"]
+          }
+        },
+        {
+          "id": "day-4-event-2d",
+          "timeLabel": "오후",
+          "title": "마사지 · 옥수당(玉手堂按摩院)",
+          "description": "足疗 80분 + 전신 마사지 코스 · 메이퇀 쿠폰 80위안 (정가 160위안)",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day4-massage"]
+          }
+        },
+        {
+          "id": "day-4-event-e",
+          "timeLabel": "오후",
+          "title": "연길백화점 지하 마트 · 과자 선물 추가",
+          "description": "마사지 후 다시 들러 선물용 과자 21.6위안 추가",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day4-shopping"]
+          }
+        },
+        {
+          "id": "day-4-event-f",
+          "timeLabel": "오후",
+          "title": "연변녀동생 延家妹妹 (서시장점) · 밀크티",
+          "description": "红韵香小种(홍차 밀크티) 500ml 13위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day4-food"]
+          }
         },
         {
           "id": "day-4-event-2c",
           "timeLabel": "오후",
-          "title": "짐 정리, 카페",
-          "description": "짐 정리하고 커피 마시며 쉬다가 공항으로"
+          "title": "짐 정리",
+          "description": "호텔에 맡긴 짐 찾아 정리하고 공항으로"
+        },
+        {
+          "id": "day-4-event-g",
+          "timeLabel": "16:00 전",
+          "title": "숙소 → 연길 공항 택시",
+          "description": "디디 36.8위안 · 싼 차가 안 잡혀 비싼 차종으로 호출",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-transport"]
+          }
         },
         {
           "id": "day-4-event-3",
@@ -693,6 +788,16 @@
           "displayAmount": "₩100,000"
         },
         {
+          "id": "expense-day3-tour",
+          "category": "12/25 5D 플라잉 체어 (결제 완료)",
+          "description": "천지 관람 불가로 대신 본 추가 관람 · 60위안 · 환율 약 201원",
+          "amount": {
+            "amount": 12085,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩12,085"
+        },
+        {
           "id": "expense-lodging",
           "category": "숙소 3박 (예약 완료)",
           "description": "CHEERMAY Hotel · 12/23 ~ 26 · 예약 86,728원 + 현장 객실 업그레이드 69위안(13,898원)",
@@ -743,14 +848,34 @@
           "displayAmount": "₩53,135"
         },
         {
-          "id": "expense-food",
-          "category": "식비·주류 남은 기간 (예상)",
-          "description": "처음 예상 110,000원에서 12/23 ~ 24 실지출을 뺀 값 · 한 끼 메뉴 1 ~ 2개와 술",
+          "id": "expense-day3-food",
+          "category": "12/25 식비 (결제 완료)",
+          "description": "휴게소 크레이프 케이크 10 + 훈둔탕 20 + 手抓饼 15 + 배달 덮밥 12.46 · 17.8 = 75.26위안 · 환율 약 201원",
           "amount": {
-            "amount": 31889,
+            "amount": 15159,
             "currency": "KRW"
           },
-          "displayAmount": "₩31,889"
+          "displayAmount": "₩15,159"
+        },
+        {
+          "id": "expense-day4-food",
+          "category": "12/26 식비 (결제 완료)",
+          "description": "은평관 냉면·꿔바로우 72 + 헤이티 22 + 연변녀동생 밀크티 13 = 107위안 · 환율 약 201원",
+          "amount": {
+            "amount": 21552,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩21,552"
+        },
+        {
+          "id": "expense-food",
+          "category": "식비·주류 남은 기간 (예상)",
+          "description": "처음 예상 110,000원을 12/23 ~ 26 실지출로 모두 씀 · 남은 예상 없음",
+          "amount": {
+            "amount": 0,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩0"
         },
         {
           "id": "expense-taxi-airport",
@@ -764,33 +889,53 @@
         },
         {
           "id": "expense-transport",
-          "category": "시내 택시 2 ~ 3회 (예상)",
-          "description": "1회 약 18위안 × 3회 ≈ 54위안 · 환율 약 201원 (객실 업그레이드 69위안 = 13,898원 기준)",
+          "category": "12/26 공항 택시 (결제 완료)",
+          "description": "숙소 → 연길 공항 디디 36.8위안 · 싼 차가 안 잡혀 비싼 차종으로 호출 · 처음 예상은 시내 택시 2 ~ 3회 11,000원 · 환율 약 201원",
           "amount": {
-            "amount": 11000,
+            "amount": 7412,
             "currency": "KRW"
           },
-          "displayAmount": "₩11,000"
+          "displayAmount": "₩7,412"
+        },
+        {
+          "id": "expense-day4-massage",
+          "category": "12/26 마사지 (결제 완료)",
+          "description": "옥수당 足疗 + 전신 마사지 80분 · 메이퇀 쿠폰 80위안 · 환율 약 201원",
+          "amount": {
+            "amount": 16114,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩16,114"
         },
         {
           "id": "expense-spa",
-          "category": "온천·관광 (예상)",
-          "description": "선택",
+          "category": "온천·관광 (취소)",
+          "description": "온천은 시간상 안 감 · 5D 플라잉 체어와 마사지는 실지출 항목으로 따로 기록",
           "amount": {
-            "amount": 40000,
+            "amount": 0,
             "currency": "KRW"
           },
-          "displayAmount": "₩40,000"
+          "displayAmount": "₩0"
         },
         {
           "id": "expense-shopping",
           "category": "선물 쇼핑 (결제 완료)",
-          "description": "12/24 · 중조러 변경 3국 창고매장 175.6위안 · 환율 약 201원",
+          "description": "12/24 · 중조러 변경 3국 창고매장 175.6위안 (장백산 백주 69위안 포함) · 환율 약 201원",
           "amount": {
             "amount": 35369,
             "currency": "KRW"
           },
           "displayAmount": "₩35,369"
+        },
+        {
+          "id": "expense-day4-shopping",
+          "category": "12/26 쇼핑 (결제 완료)",
+          "description": "연길백화점 지하 마트 과자 선물 46.8 + 21.6 + KKV 블록 9.9 = 78.3위안 · 환율 약 201원",
+          "amount": {
+            "amount": 15771,
+            "currency": "KRW"
+          },
+          "displayAmount": "₩15,771"
         },
         {
           "id": "expense-sim",
@@ -818,17 +963,17 @@
         {
           "id": "budget-sum-total",
           "label": "총 예상",
-          "value": "₩741,555"
+          "value": "₩746,759"
         },
         {
           "id": "budget-sum-paid",
           "label": "결제 완료·접수",
-          "value": "₩658,666"
+          "value": "₩746,759"
         },
         {
           "id": "budget-sum-left",
           "label": "남은 예상",
-          "value": "₩82,889"
+          "value": "₩0"
         }
       ]
     },
@@ -1226,6 +1371,50 @@
               "points": [
                 "방한복 · 방한화 · 장갑 · 모자 · 넥워머 · 핫팩",
                 "귀국 위탁 15kg 기준이므로 롱패딩과 겨울 신발은 입고 탑승"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ref-xishichang",
+          "label": "서시장",
+          "description": "延吉西市场 · 엘리베이터 층별 안내 (12/26 직접 촬영)",
+          "items": [
+            {
+              "id": "ref-xishichang-floors",
+              "title": "서시장 층별 구성",
+              "certainty": "confirmed",
+              "facts": [
+                {
+                  "label": "5층",
+                  "value": "식당가 · 가구 (美食家具)"
+                },
+                {
+                  "label": "4층",
+                  "value": "잡화 · 특산품 (百货特产)"
+                },
+                {
+                  "label": "3층",
+                  "value": "원단 · 홈 · 민족 의상 (布料家居 民族服装)"
+                },
+                {
+                  "label": "2층",
+                  "value": "옷 · 신발 · 가방 · 화장품 (服装鞋包 化妆品)"
+                },
+                {
+                  "label": "1층",
+                  "value": "고기 · 채소 · 특산품 · 즉석 반찬 (肉类蔬菜 特产熟食)"
+                },
+                {
+                  "label": "B1 ~ B3",
+                  "value": "주차장 (停车场)"
+                }
+              ],
+              "points": [
+                "김치·반찬·건어물 같은 먹거리 기념품은 1층, 포장된 특산품은 4층",
+                "앉아서 먹는 식당가는 5층",
+                "12/26 오후에 5층 식당가에 가 보니 이미 마감. 늦은 오후에는 닫혀 있을 수 있음",
+                "영업시간은 후기마다 06:00 ~ 17:00, 08:00 ~ 17:00으로 달라 확인 필요"
               ]
             }
           ]
