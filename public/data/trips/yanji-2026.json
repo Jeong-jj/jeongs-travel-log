@@ -35,7 +35,7 @@
       {
         "id": "budget-total",
         "icon": "budget",
-        "label": "예상 ₩746,759"
+        "label": "예상 ₩752,802"
       }
     ],
     "accommodation": {
@@ -438,6 +438,16 @@
           "timeLabel": "16:00 전후",
           "title": "연길 차오양촨공항 도착 목표",
           "description": "마지막 날 일정보다 공항 이동을 우선"
+        },
+        {
+          "id": "day-4-event-h",
+          "timeLabel": "공항",
+          "title": "공항 백일커피 · 아이스 아메리카노",
+          "description": "아이스 아메리카노 30위안",
+          "record": {
+            "status": "visited",
+            "expenseIds": ["expense-day4-food"]
+          }
         },
         {
           "id": "day-4-event-4",
@@ -860,12 +870,12 @@
         {
           "id": "expense-day4-food",
           "category": "12/26 식비 (결제 완료)",
-          "description": "은평관 냉면·꿔바로우 72 + 헤이티 22 + 연변녀동생 밀크티 13 = 107위안 · 환율 약 201원",
+          "description": "은평관 냉면·꿔바로우 72 + 헤이티 22 + 연변녀동생 밀크티 13 + 공항 아이스 아메리카노 30 = 137위안 · 환율 약 201원",
           "amount": {
-            "amount": 21552,
+            "amount": 27595,
             "currency": "KRW"
           },
-          "displayAmount": "₩21,552"
+          "displayAmount": "₩27,595"
         },
         {
           "id": "expense-food",
@@ -963,12 +973,12 @@
         {
           "id": "budget-sum-total",
           "label": "총 예상",
-          "value": "₩746,759"
+          "value": "₩752,802"
         },
         {
           "id": "budget-sum-paid",
           "label": "결제 완료·접수",
-          "value": "₩746,759"
+          "value": "₩752,802"
         },
         {
           "id": "budget-sum-left",
