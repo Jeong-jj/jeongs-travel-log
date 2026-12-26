@@ -440,6 +440,16 @@
           "description": "마지막 날 일정보다 공항 이동을 우선"
         },
         {
+          "id": "day-4-event-i",
+          "timeLabel": "공항",
+          "title": "공항 면세점 · 수정방 임팔호 (계모임 공금)",
+          "description": "水井坊 臻酿八号 52도 500ml 470위안 · 계모임 공금으로 구매해 개인 지출에는 넣지 않음",
+          "record": {
+            "status": "visited",
+            "note": "계모임 공금"
+          }
+        },
+        {
           "id": "day-4-event-h",
           "timeLabel": "공항",
           "title": "공항 백일커피 · 아이스 아메리카노",
@@ -766,6 +776,66 @@
           "store": "현지 상점",
           "item": "포장 간식",
           "criteria": "육류·생과일·견과류·건조 버섯 등은 검역 조건 확인"
+        },
+        {
+          "id": "shopping-df-shuijingfang-8",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "水井坊 臻酿八号 수정방 임팔호 · 농향형 52도 500ml",
+          "criteria": "470위안 · 구매함 (계모임 공금, 개인 지출 제외) · 수정방 중간 등급, 중국 온라인가 약 360위안"
+        },
+        {
+          "id": "shopping-df-shuijingfang-38",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "水井坊 井台 수정방 징타이 (추정) · 농향형 38도 500ml",
+          "criteria": "450위안 · 이 면세점에서 가장 싼 수정방 · 38도 수정방은 井台·典藏에만 있어 가격대로 井台로 추정, 중국 판매가 약 470 ~ 530위안 · 井台는 임팔호보다 한 단계 위 등급이라 도수만 낮을 뿐 더 좋은 술"
+        },
+        {
+          "id": "shopping-df-moutai-100",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "贵州茅台酒 마오타이 53도 100ml",
+          "criteria": "450위안"
+        },
+        {
+          "id": "shopping-df-moutai-200",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "贵州茅台酒 마오타이 53도 200ml",
+          "criteria": "860위안"
+        },
+        {
+          "id": "shopping-df-moutai-mini5",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "贵州茅台酒 마오타이 미니 50ml × 5병 세트",
+          "criteria": "1,380위안 · 가격표 규격이 흐려 진열 상품 기준"
+        },
+        {
+          "id": "shopping-df-moutai-gold",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "贵州茅台酒 마오타이 금색 상자",
+          "criteria": "1,200위안 · 가격표 규격 안 보임"
+        },
+        {
+          "id": "shopping-df-mengzhilan-crystal",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "梦之蓝 몽지람 수정판(水晶版) · 45도 550ml",
+          "criteria": "520위안"
+        },
+        {
+          "id": "shopping-df-mengzhilan-m6",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "梦之蓝 몽지람 M6+ · 52도 550ml",
+          "criteria": "765위안"
+        },
+        {
+          "id": "shopping-df-mengzhilan-m9",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "梦之蓝 몽지람 M9 · 52도 500ml",
+          "criteria": "1,850위안"
+        },
+        {
+          "id": "shopping-df-qibao-panda",
+          "store": "연길 공항 면세점 (12/26)",
+          "item": "七宝熊猫酒 치바오 판다주 · 장향형 53도 500ml",
+          "criteria": "910위안 (이벤트가) · 상하이 기념품 디자인, 양조장·시중가 정보 없음"
         }
       ],
       "description": "최소화, 마음에 드는 것만"
